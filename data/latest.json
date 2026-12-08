@@ -1,0 +1,3153 @@
+{
+ "data": {
+  "generated_at": "2026-12-08 10:54",
+  "date_label": "12/08(화) 아침",
+  "stamp": "2026-12-08_1054",
+  "threshold": 3.0,
+  "indices": [
+   {
+    "symbol": "^KS11",
+    "name": "코스피",
+    "query": "코스피",
+    "price": 5187.66015625,
+    "prev": 5241.5498046875,
+    "change": -53.8896484375,
+    "change_pct": -1.028124322873103,
+    "chg_1w": -0.6418056896521418,
+    "chg_1m": 2.529210610249044,
+    "chg_period": -0.9824098221223987,
+    "high": 5518.27001953125,
+    "low": 4697.509765625,
+    "spark": [
+     5239.1299,
+     5375.3599,
+     5342.73,
+     5290.5298,
+     5100.5,
+     4968.48,
+     5067.4399,
+     5137.8901,
+     4869.96,
+     4708.54,
+     5006.0298,
+     4697.5098,
+     4711.21,
+     4915.6802,
+     5221.1699,
+     5284.5801,
+     5348.8599,
+     5518.27,
+     5241.5498,
+     5187.6602
+    ],
+    "as_of": "2026-12-08"
+   },
+   {
+    "symbol": "^KQ11",
+    "name": "코스닥",
+    "query": "코스닥",
+    "price": 698.1500244140625,
+    "prev": 711.3900146484375,
+    "change": -13.239990234375,
+    "change_pct": -1.8611436710871065,
+    "chg_1w": -5.213490464370196,
+    "chg_1m": 8.362953924507277,
+    "chg_period": 4.57453299570072,
+    "high": 756.1300048828125,
+    "low": 635.4500122070312,
+    "spark": [
+     667.61,
+     705.1,
+     696.53,
+     699.66,
+     665.65,
+     650.06,
+     662.81,
+     684.81,
+     645.68,
+     635.45,
+     665.88,
+     650.64,
+     655.71,
+     708.99,
+     736.55,
+     731.72,
+     732.2,
+     756.13,
+     711.39,
+     698.15
+    ],
+    "as_of": "2026-12-08",
+    "news": [
+     {
+      "title": "코스피·코스닥 동반 약세 출발...반도체주 내림세",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xM2pGUDJuVEVKbjJwanNDZm10amxEZzRZazZJdWNqeW5sTmVaaXJYR1dCLXRpb1hvSjVqcEluY3MyYmZ4Mzl5VlBoY2pNS1c0OXAtUnU1eENSTUc1TVE?oc=5",
+      "source": "YTN",
+      "published": "Tue, 08 Dec 2026 00:44:00 GMT",
+      "id": "N1"
+     },
+     {
+      "title": "\"코스닥50지수 개발했다\"던 한준호...입사 전에 발표됐는데 어떻게",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LcnRfaXdpVUN0aHlLVTBoanM5cWQzSUxhUllhMWwyQUZTQnU3QldSZkZDNHRqV0F3OHFmNkctbm5lcjVmOGhubk83MTB0MVNlbXFGdw?oc=5",
+      "source": "JTBC",
+      "published": "Tue, 08 Dec 2026 00:46:00 GMT",
+      "id": "N2"
+     },
+     {
+      "title": "코스피, 5,200선 회복…코스닥 700선 등락",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ydm0zT3B4c2hLb01BZk54bFhSZ1Fhbm5wSEFsTFdEbUVHdzI2S3FtZVRlU2haODRnS0NJT0R2anB1U2IyLVRWVmZ4T1g2M2ZBTjRhQVlhVGhxNUdxR3FKWWM4TUw4eDQ?oc=5",
+      "source": "연합뉴스TV",
+      "published": "Tue, 08 Dec 2026 01:24:00 GMT",
+      "id": "N3"
+     },
+     {
+      "title": "[코스피·코스닥 전 거래일(7일) 주요공시]",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEMzRaTUdYdlE3YzktcV9mR2lINFZVVjNWM0l3S2xvLXd4QXctd1lVb3Y4UDdxZUs1RXFqLVJrTDZqVDhwOEpiVlllQ1AyT0ZDU1d3b0lrVW5mUnfSAWBBVV95cUxNQW94eWVBd28wYWRtYnBxNTF3YXE2bmp0Wjh5d1A4Mmg3RVNHQ2oydW0zMzFDOGZjb1lXWmNjSzNJUGRiLU9lT1V1Mi1MRk5RSFdlQXo2dUJRUHpsZlNBRjI?oc=5",
+      "source": "연합뉴스",
+      "published": "Mon, 07 Dec 2026 21:05:01 GMT",
+      "id": "N4"
+     },
+     {
+      "title": "코스피 0.27% 하락해 5200선 출발…코스닥 700선 밑돌아",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQUkFWNUdsbFpIUXV3bGU0clpRekc0Q1c5bVpsdVJSV29jS0FOZW1ReE8tTV9ENnNGSER6dlNUWFBYN2VGNHVLUU50V3RLZw?oc=5",
+      "source": "전자신문",
+      "published": "Tue, 08 Dec 2026 00:22:12 GMT",
+      "id": "N5"
+     }
+    ]
+   },
+   {
+    "symbol": "^GSPC",
+    "name": "S&P 500",
+    "query": "뉴욕증시 S&P500",
+    "price": 7222.5400390625,
+    "prev": 7297.06982421875,
+    "change": -74.52978515625,
+    "change_pct": -1.0213659311424927,
+    "chg_1w": -1.6636410287536818,
+    "chg_1m": -1.7839918212211425,
+    "chg_period": -4.336457043163822,
+    "high": 7619.3798828125,
+    "low": 6910.39013671875,
+    "spark": [
+     7549.9399,
+     7520.9302,
+     7619.3799,
+     7592.3999,
+     7561.6699,
+     7416.5898,
+     7340.5298,
+     7323.6299,
+     7175.8301,
+     6910.3901,
+     7237.1699,
+     7201.0898,
+     7182.7798,
+     7297.4902,
+     7344.73,
+     7404.2002,
+     7401.2598,
+     7405.98,
+     7297.0698,
+     7222.54
+    ],
+    "as_of": "2026-12-07"
+   },
+   {
+    "symbol": "^IXIC",
+    "name": "나스닥",
+    "query": "나스닥 지수",
+    "price": 23826.03515625,
+    "prev": 24186.779296875,
+    "change": -360.744140625,
+    "change_pct": -1.4914930847018892,
+    "chg_1w": -2.6682877275647443,
+    "chg_1m": -2.0109596699568133,
+    "chg_period": -5.651199943571372,
+    "high": 25466.189453125,
+    "low": 22617.73046875,
+    "spark": [
+     25253.1406,
+     25065.8691,
+     25466.1895,
+     25366.0898,
+     25136.2695,
+     24509.7598,
+     24328.3809,
+     24429.8809,
+     23879.1992,
+     22617.7305,
+     24089.5605,
+     23733.5391,
+     23585.8008,
+     24129.5,
+     24479.2109,
+     24800.0508,
+     24689.0098,
+     24773.0195,
+     24186.7793,
+     23826.0352
+    ],
+    "as_of": "2026-12-07"
+   },
+   {
+    "symbol": "^DJI",
+    "name": "다우존스",
+    "query": "다우지수",
+    "price": 50420.609375,
+    "prev": 50760.7890625,
+    "change": -340.1796875,
+    "change_pct": -0.670162331560975,
+    "chg_1w": -0.7931749401942634,
+    "chg_1m": -2.139720057076988,
+    "chg_period": -3.758637185709035,
+    "high": 52486.48828125,
+    "low": 48147.328125,
+    "spark": [
+     52389.75,
+     52231.8906,
+     52486.4883,
+     52297.0898,
+     52347.5508,
+     51608.1719,
+     50759.4219,
+     50198.1719,
+     49097.0586,
+     48147.3281,
+     49595.3086,
+     50018.6992,
+     50182.9492,
+     50774.9414,
+     50823.7305,
+     50935.3281,
+     51257.3203,
+     51156.8711,
+     50760.7891,
+     50420.6094
+    ],
+    "as_of": "2026-12-07"
+   },
+   {
+    "symbol": "^N225",
+    "name": "닛케이225",
+    "query": "닛케이 지수",
+    "price": 58965.48046875,
+    "prev": 59944.73046875,
+    "change": -979.25,
+    "change_pct": -1.63358812750104,
+    "chg_1w": -1.839946282092364,
+    "chg_1m": -3.458563609407095,
+    "chg_period": 0.3232307147535973,
+    "high": 61609.8984375,
+    "low": 56436.6484375,
+    "spark": [
+     58775.5,
+     60459.5781,
+     61248.5898,
+     60819.3594,
+     61142.3516,
+     59662.0195,
+     58860.4297,
+     59024.2812,
+     59444.2109,
+     56436.6484,
+     58644.6289,
+     57011.6211,
+     57499.1602,
+     58711.1094,
+     60070.75,
+     60355.8516,
+     60632.7305,
+     61609.8984,
+     59944.7305,
+     58965.4805
+    ],
+    "as_of": "2026-12-08",
+    "news": [
+     {
+      "title": "日 증시, 美 기술주 약세 여파에 1% 안팎 하락",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oVDlEWHZBQlptZzl2RFFjNWd2NUdQZm13UV85N0lpUnN1TWluU25WbEg0NHdFZ1RBTEVSYjhXaE1qdnBlSmdHN3ZCWkVQTF9WVUlhbUg4bG5HYjhPRmQ4V3VUTklOR1RZS2ZObV92U2RaQQ?oc=5",
+      "source": "KB Think",
+      "published": "Tue, 08 Dec 2026 00:39:21 GMT",
+      "id": "N6"
+     },
+     {
+      "title": "뉴욕증시 약세 여파…도쿄증시 3대 지수 일제히 하락 출발",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKUUpKaTczMWJlOGxqWmNtLTRFd1ZIQXlickFmNkV4S3F1dTJHQVpHRDdFOGdBbzBfdGtXMV9VZUtoeENfOW8zc1FhOXdCcnBsVkQtblZSTTRicERQZkxBc9IBeEFVX3lxTFA2eUZIYkdxdm9hVXA4UzVjMDJfM2Y3Q1licU5SNjgwd3pDaDNDRXRpckJEcG5HMmtZbERCM3pfT1dCVnpweFlOZkFxQ0VFRFRyVDdOb2lxajZobzVQbXloWkpxQlJJNVdhVDBsZHNoeWVnV1FtSk9INQ?oc=5",
+      "source": "뉴시스",
+      "published": "Tue, 08 Dec 2026 00:33:38 GMT",
+      "id": "N7"
+     },
+     {
+      "title": "도쿄증시 3대 지수 일제히 하락 출발…美 반도체 급락·연준 경계감 여파",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kbDFsT2l5enhLd2lFdHR0LUt2ZmJLaEVVSENoeVpoaXB6TVExdFhFVWM1eHB3NmxQY01EVGZfcXBTLVlTVWQ0OFlweFRlS09fQUxVb2lOUl9jTFlTa0tUVFROWWU3UTlteFlv?oc=5",
+      "source": "서울뉴스통신",
+      "published": "Tue, 08 Dec 2026 00:40:44 GMT",
+      "id": "N8"
+     },
+     {
+      "title": "닛케이 이틀째 하락 6만 엔 밑돌아…엔비디아 악재 덮쳤다",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWU1YaDNONUQzalBEZW5xam5zQThzVUVtcFJ2VW5kWU5vLUhTUFNPeDdneWhLaHRSZUtESWplT19sTEdwSkFET0JoSHotZHZlSWs2bkJaWkZDb2xtc3BQSEhERDFTOGlVdXdZOUJhd3JVMXQ3RnUzNzhyN1FHVXI4RVVn?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "Mon, 07 Dec 2026 09:18:24 GMT",
+      "id": "N9"
+     },
+     {
+      "title": "대만 증시 5%대 급락, AI 서버 물량 재점검, 외인 순매도·환율 부담",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VQW83Yi1yTldQUjNHMjZ4RS1xYzhuZHBtazk5V3AyQ3RWbHV5WXllTkV5YUlJN05YU08teFFBTkdhSlRyY3B3cE9fZ0ZHc2NuNEpDcGNRRGR5dw?oc=5",
+      "source": "네이버페이 머니스토리",
+      "published": "Mon, 07 Dec 2026 09:50:55 GMT",
+      "id": "N10"
+     }
+    ]
+   },
+   {
+    "symbol": "000001.SS",
+    "name": "상하이종합",
+    "query": "상하이종합지수",
+    "price": 3586.021240234375,
+    "prev": 3618.68896484375,
+    "change": -32.667724609375,
+    "change_pct": -0.9027502757697148,
+    "chg_1w": -2.4076989278718153,
+    "chg_1m": -1.7306850746057978,
+    "chg_period": -2.120838891717647,
+    "high": 3680.64306640625,
+    "low": 3476.469970703125,
+    "spark": [
+     3663.7229,
+     3680.6431,
+     3655.8301,
+     3634.353,
+     3602.5701,
+     3584.5791,
+     3587.832,
+     3577.6169,
+     3533.793,
+     3538.948,
+     3548.3689,
+     3476.47,
+     3476.8821,
+     3606.4871,
+     3674.4919,
+     3653.2219,
+     3667.7549,
+     3664.021,
+     3618.689,
+     3586.0212
+    ],
+    "as_of": "2026-12-08"
+   }
+  ],
+  "fx": [
+   {
+    "symbol": "KRW=X",
+    "name": "달러",
+    "unit": "원/달러",
+    "scale": 1,
+    "price": 1314.1300048828125,
+    "prev": 1315.9100341796875,
+    "change": -1.780029296875,
+    "change_pct": -0.13526983233200784,
+    "chg_1w": -0.7439671091136968,
+    "chg_1m": -3.564243636120634,
+    "chg_period": -1.8727426457558982,
+    "high": 1384.8599853515625,
+    "low": 1314.1300048828125,
+    "spark": [
+     1339.21,
+     1339.17,
+     1348.17,
+     1344.64,
+     1345.61,
+     1363.5699,
+     1376.6,
+     1379.53,
+     1384.86,
+     1373.6801,
+     1350.36,
+     1362.5,
+     1367.36,
+     1354.51,
+     1359.5601,
+     1350.5,
+     1356.84,
+     1360.59,
+     1342.5601,
+     1343.75,
+     1339.74,
+     1339.08,
+     1342.99,
+     1340.84,
+     1334.13,
+     1340.3101,
+     1339.35,
+     1340.95,
+     1333.4301,
+     1330.0,
+     1323.9399,
+     1325.59,
+     1325.99,
+     1321.76,
+     1324.77,
+     1326.8101,
+     1340.34,
+     1337.98,
+     1325.52,
+     1344.8101,
+     1342.9,
+     1340.0699,
+     1356.34,
+     1362.7,
+     1343.84,
+     1341.91,
+     1336.26,
+     1333.78,
+     1333.25,
+     1335.67,
+     1333.01,
+     1330.4,
+     1334.79,
+     1344.3101,
+     1341.02,
+     1342.65,
+     1342.97,
+     1343.53,
+     1331.47,
+     1323.98,
+     1327.48,
+     1325.58,
+     1316.39,
+     1315.91,
+     1314.13
+    ],
+    "as_of": "2026-12-08"
+   },
+   {
+    "symbol": "EURKRW=X",
+    "name": "유로",
+    "unit": "원/유로",
+    "scale": 1,
+    "price": 1428.0,
+    "prev": 1424.56005859375,
+    "change": 3.43994140625,
+    "change_pct": 0.24147394737752403,
+    "chg_1w": -0.9379002267097536,
+    "chg_1m": -5.935669103098274,
+    "chg_period": -8.26925556029876,
+    "high": 1593.0,
+    "low": 1414.2099609375,
+    "spark": [
+     1556.73,
+     1557.39,
+     1565.09,
+     1556.39,
+     1555.1899,
+     1572.95,
+     1578.54,
+     1582.8101,
+     1593.0,
+     1573.83,
+     1548.51,
+     1552.71,
+     1555.87,
+     1545.78,
+     1544.98,
+     1531.4301,
+     1536.13,
+     1528.21,
+     1507.8101,
+     1506.39,
+     1506.13,
+     1499.4,
+     1503.66,
+     1502.28,
+     1488.11,
+     1499.92,
+     1499.15,
+     1501.45,
+     1498.22,
+     1490.66,
+     1485.7,
+     1489.13,
+     1485.48,
+     1475.7,
+     1478.76,
+     1474.64,
+     1494.46,
+     1495.9,
+     1486.41,
+     1504.6899,
+     1503.96,
+     1505.26,
+     1522.67,
+     1518.11,
+     1504.5699,
+     1498.01,
+     1481.23,
+     1474.01,
+     1471.08,
+     1467.45,
+     1464.4,
+     1459.53,
+     1462.41,
+     1472.51,
+     1461.37,
+     1471.0601,
+     1473.14,
+     1473.29,
+     1414.21,
+     1441.52,
+     1439.88,
+     1436.61,
+     1425.79,
+     1424.5601,
+     1428.0
+    ],
+    "as_of": "2026-12-08"
+   },
+   {
+    "symbol": "JPYKRW=X",
+    "name": "엔화",
+    "unit": "원/100엔",
+    "scale": 100,
+    "price": 817.5000190734863,
+    "prev": 818.8349723815918,
+    "change": -1.3349533081054688,
+    "change_pct": -0.16303081245085949,
+    "chg_1w": -1.3802561917846567,
+    "chg_1m": -4.978984682545495,
+    "chg_period": -6.313352713063914,
+    "high": 883.5285186767578,
+    "low": 817.5000190734863,
+    "spark": [
+     872.5897,
+     871.7849,
+     872.7315,
+     876.2314,
+     871.2764,
+     877.99,
+     882.2941,
+     883.5285,
+     881.801,
+     872.72,
+     857.5012,
+     861.5836,
+     861.5875,
+     860.2265,
+     863.4567,
+     858.3118,
+     861.1031,
+     861.4595,
+     851.1365,
+     850.7691,
+     846.3227,
+     847.7418,
+     849.5425,
+     847.5333,
+     841.4144,
+     846.5301,
+     848.0494,
+     847.7414,
+     844.9764,
+     839.0794,
+     835.9673,
+     838.2224,
+     847.3136,
+     842.763,
+     840.9159,
+     839.7718,
+     849.2883,
+     847.3393,
+     845.0099,
+     851.2458,
+     847.506,
+     846.7921,
+     861.6362,
+     860.336,
+     850.5828,
+     845.6542,
+     836.4561,
+     834.3043,
+     834.4332,
+     837.1385,
+     835.6742,
+     834.8441,
+     835.7026,
+     845.7267,
+     843.2515,
+     842.9799,
+     843.5008,
+     844.2837,
+     834.4609,
+     828.9415,
+     826.0235,
+     825.2506,
+     818.0406,
+     818.835,
+     817.5
+    ],
+    "as_of": "2026-12-08"
+   }
+  ],
+  "macro": [
+   {
+    "symbol": "^TNX",
+    "name": "미 10년물 금리",
+    "price": 5.004000186920166,
+    "prev": 5.021999835968018,
+    "change": -0.017999649047851562,
+    "change_pct": -0.3584159624804517,
+    "chg_1w": 1.6453449194854253,
+    "chg_1m": 3.4525593843171443,
+    "chg_period": 2.8782966246810204,
+    "high": 5.1539998054504395,
+    "low": 4.8480000495910645,
+    "spark": [
+     4.864,
+     4.983,
+     4.998,
+     5.103,
+     5.154,
+     5.121,
+     5.103,
+     5.066,
+     5.052,
+     4.912,
+     4.918,
+     4.904,
+     4.848,
+     4.936,
+     4.923,
+     5.054,
+     5.076,
+     5.076,
+     5.022,
+     5.004
+    ],
+    "as_of": "2026-12-07"
+   },
+   {
+    "symbol": "CL=F",
+    "name": "WTI 유가",
+    "price": 81.05999755859375,
+    "prev": 83.1500015258789,
+    "change": -2.0900039672851562,
+    "change_pct": -2.5135344905973134,
+    "chg_1w": -1.6262183767852378,
+    "chg_1m": -10.450728496792616,
+    "chg_period": -6.666667837941997,
+    "high": 88.73999786376953,
+    "low": 80.16999816894531,
+    "spark": [
+     86.85,
+     86.04,
+     86.53,
+     88.74,
+     88.56,
+     85.72,
+     86.01,
+     83.26,
+     83.21,
+     83.98,
+     80.17,
+     82.05,
+     83.68,
+     83.08,
+     82.4,
+     86.41,
+     86.99,
+     84.36,
+     83.15,
+     81.06
+    ],
+    "as_of": "2026-12-07"
+   },
+   {
+    "symbol": "GC=F",
+    "name": "금",
+    "price": 3800.60009765625,
+    "prev": 3783.300048828125,
+    "change": 17.300048828125,
+    "change_pct": 0.45727403602269234,
+    "chg_1w": 3.6772340834906547,
+    "chg_1m": -7.606658620244322,
+    "chg_period": -7.629114165603356,
+    "high": 4114.5,
+    "low": 3515.39990234375,
+    "spark": [
+     4114.5,
+     4030.2,
+     4000.5,
+     3885.3,
+     3886.3,
+     3853.0,
+     3864.2,
+     3741.8999,
+     3685.5,
+     3515.3999,
+     3651.3999,
+     3561.8999,
+     3535.8,
+     3639.6001,
+     3665.8,
+     3627.7,
+     3679.5,
+     3770.8999,
+     3783.3,
+     3800.6001
+    ],
+    "as_of": "2026-12-07"
+   },
+   {
+    "symbol": "BTC-USD",
+    "name": "비트코인",
+    "price": 46844.76953125,
+    "prev": 46408.94921875,
+    "change": 435.8203125,
+    "change_pct": 0.9390867921739599,
+    "chg_1w": -20.424040653458885,
+    "chg_1m": -27.77093501115696,
+    "chg_period": -25.62818997391586,
+    "high": 62987.265625,
+    "low": 43018.3359375,
+    "spark": [
+     62987.2656,
+     61901.8203,
+     58798.9805,
+     60094.0898,
+     61161.9102,
+     61210.9844,
+     59747.7656,
+     60378.1992,
+     60494.7109,
+     59866.3711,
+     59321.4219,
+     59959.4844,
+     59535.6602,
+     59621.582,
+     58867.9922,
+     52760.8906,
+     45358.2891,
+     43018.3359,
+     46408.9492,
+     46844.7695
+    ],
+    "as_of": "2026-12-08"
+   }
+  ],
+  "movers": [
+   {
+    "symbol": "373220.KS",
+    "name": "LG에너지솔루션",
+    "price": 318000.0,
+    "prev": 302000.0,
+    "change": 16000.0,
+    "change_pct": 5.298013245033117,
+    "chg_1w": -1.3953488372092981,
+    "chg_1m": 0.0,
+    "chg_period": -5.216095380029806,
+    "high": 335500.0,
+    "low": 291500.0,
+    "spark": [
+     335500.0,
+     329500.0,
+     324500.0,
+     318500.0,
+     305500.0,
+     305000.0,
+     302000.0,
+     299500.0,
+     291500.0,
+     314500.0,
+     308500.0,
+     302000.0,
+     316500.0,
+     321000.0,
+     322500.0,
+     319500.0,
+     326500.0,
+     310500.0,
+     302000.0,
+     318000.0
+    ],
+    "as_of": "2026-12-08",
+    "news": [
+     {
+      "title": "LG에너지솔루션 \"사이버공격으로 중단된 생산시설 15곳 중 13곳 재개\"",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52U2x3TXV3YU5BRXlsZVV4SGpLSHRkS1I1ejdzeWZmR3ZrZlpRSHBXUkQ2S2FHZWhnY0FNMGsxMEJlX0xaRTRZY0xjZklsTC1ESjNpNkNjajc1dVY3dXllemFVOG9qQlhTcE5JWml0T21JUkJ20gF0QVVfeXFMUGJid1Y4OU43dzNsNy05bGgxc3d1c2ZUWXFLWG5KQ3NGZXIyMHNJWHBuZ2k2T1dwVXdBcGFubFVsY1UxTG9GbkdKdFBEQ3RVOFNBSjJRdXlUOUpHeFNTQWhsUGhIaUhSWkZPamZ5bTVHelNmYW4?oc=5",
+      "source": "MBC 뉴스",
+      "published": "Mon, 07 Dec 2026 23:42:23 GMT",
+      "id": "N11"
+     },
+     {
+      "title": "LG에너지솔루션, 생산시설 15곳 중 13곳 가동 재개",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fbHJkVHFuV0YzanRYbEltWkZNaUdLNmN5eFljWVhVVGZ4Sy1TaVJzaHo5d1Z5cF9RVXI4ZWdteFZyTm9Dd05FVXFkalR2dTRVMWRMZG9salI0TnRG?oc=5",
+      "source": "뉴스핌",
+      "published": "Mon, 07 Dec 2026 23:49:00 GMT",
+      "id": "N12"
+     },
+     {
+      "title": "LG에너지솔루션, 공장 15곳 중 13곳 재가동···이르면 9일 전체 정상화",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rM1cySzVmUHJock9LRUYzY0RWWHN0RkluWEtxU1BvSmt2Y2FISXBYU2JtVlhlZU5BaENINFhlVlR1aVNGaHJ5SDl6bzlaaHhDSERyYWxobUxIUQ?oc=5",
+      "source": "경향신문",
+      "published": "Mon, 07 Dec 2026 23:58:00 GMT",
+      "id": "N13"
+     },
+     {
+      "title": "LG에너지솔루션, 글로벌 생산시설 13곳 가동 재개…2곳 남아",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84NUtRYUQzMDFIcHdlRXRtSGxONjJORFA0RXpuV01NcmxLQ0ZfMlAtNXZNMVhrTHF3aExoSkg1TDRhMGpYRDRHY0U2N0JDUQ?oc=5",
+      "source": "전자신문",
+      "published": "Mon, 07 Dec 2026 23:42:48 GMT",
+      "id": "N14"
+     },
+     {
+      "title": "[특징주] LG에너지솔루션, 사이버 공격 피해 복구.. 5%대 '반등'",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQmVVMHFXWFFuR04xdnREUzluNGUtcmVxYnFtUGRfWklRLVdtZVIwY0hYVGk3RlVwNmZzaXA2YTM4aURjZ21VaUtMa21LdDhLQ3VjZW41aDlEYjVDM3RpU1ppNDZCZ29tb1Z3SWpUcjluRWlWcUFqSEx1UXhWNDV2R21MTVY?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "Tue, 08 Dec 2026 00:47:21 GMT",
+      "id": "N15"
+     }
+    ]
+   },
+   {
+    "symbol": "NVDA",
+    "name": "엔비디아",
+    "price": 138.80999755859375,
+    "prev": 150.57000732421875,
+    "change": -11.760009765625,
+    "change_pct": -7.810326886882891,
+    "chg_1w": -7.761318033243658,
+    "chg_1m": -30.64008685760293,
+    "chg_period": -25.626876332762926,
+    "high": 186.63999938964844,
+    "low": 125.52999877929688,
+    "spark": [
+     186.64,
+     178.67,
+     168.89,
+     173.73,
+     166.19,
+     162.85,
+     156.14,
+     155.46,
+     150.96,
+     145.98,
+     125.53,
+     165.05,
+     155.38,
+     149.3,
+     150.49,
+     152.55,
+     156.67,
+     151.72,
+     150.57,
+     138.81
+    ],
+    "as_of": "2026-12-04",
+    "news": [
+     {
+      "title": "\"엔비디아, 2020년 中과 비밀 합의…핵심 기술 미국 이전 금지\"",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ySThIazVKSVA2TS1qaklFbTJRTEo5Zi1EQ3VkckxJNGdWcGhNOGM3Z3lEbzBjenlKVjdVd1U3Tm1jZ19WRVczRWNnbVBDc09GbDRRVWxLWENud1Y4MkJuY2VyQVppR2FDYXVrbTI1ZWQ?oc=5",
+      "source": "연합인포맥스",
+      "published": "Mon, 07 Dec 2026 20:15:00 GMT",
+      "id": "N16"
+     },
+     {
+      "title": "테슬라 10%·엔비디아 6% 급락… 美 기술주 휘청, 멀어지는 ‘산타 랠리’",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbU10LWwyejVVMFZWYXRibF9WVExoQzdtT3UxYm5EQVI5YUtjcTltdE1NcTFrc0xVUHhxYXdoaUdyYndiMDVscmVaYUJxcUZtV05oZC16a1V0TENPaVRTR2J3ZGdGaElqSEpQblpZVFVscGFuSDdsRDUwVkttUkw1aS1abkhHYlBM?oc=5",
+      "source": "조선일보",
+      "published": "Mon, 07 Dec 2026 22:07:48 GMT",
+      "id": "N17"
+     },
+     {
+      "title": "오픈AI·MS·엔비디아, AI에이전트간 데이터 호환 연합",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYZWNYTjhLeDZOa2VoQ25zU2VjRmx0SnhMUW1Nd3dka2kwWkNxb2R1M0l2ZGpuRDhHV09tbXotbDZlN0QzdWVCMkhJa2hSN2RKLThzZS1pMnYwdEnSAWBBVV95cUxNVm9xNl9qX291QzRxRUkxajBoRXkxdjlTTG0xQkFKejVSZjJmSHI3a1pDSjd2VURpdjhieEdad2tHdGtySTRkZWN0anROUXFEM0x1NFpMc1R4d01ZMk5PNi0?oc=5",
+      "source": "연합뉴스",
+      "published": "Mon, 07 Dec 2026 22:18:07 GMT",
+      "id": "N18"
+     },
+     {
+      "title": "HBM 큰손 '엔비디아'서 '빅테크'로…삼전닉스에 새 기회",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtS2pQVlJ6WVR4VWtURHFYbGtvc3l2NWdNc2dIeUxaR3l1bTNpalVqMFhYLWpxelBsQ3daMkUzWUVVbjNBRC0zelptMS1wVkh3d1hNaGQ2bERXYTZIcVlNVExaUDFaSVJNczBjSdIBckFVX3lxTE81eG1qQmFVNy1GWnc1dV9pSXZDZ3Bramp2R3g5TDBmR1NFR0VoekRqM3JHVm95VktyZ1huREJlM3FsSVcycWxoSW5McGhMS1FYUnNaZzMwaS1jX1g3d3o1YVZxWTE2VU5UbUFIVDJ1SnJ6QQ?oc=5",
+      "source": "머니투데이",
+      "published": "Tue, 08 Dec 2026 00:02:11 GMT",
+      "id": "N19"
+     },
+     {
+      "title": "엔비디아, 창사 33년 만에 최고준법감시책임자 채용 추진",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nOTdpYjRpc3ZTRWtpN0htM1FnUHkyS0drRDFiOWR1M1NLMm54MWJ3SnlkWmxtUi1jRGtwSGZfU2VCVlowWUFjM0FpLVVmeXRISFFwNnpJRXdzSjgxenFGM1o1VVhvSnc?oc=5",
+      "source": "연합뉴스TV",
+      "published": "Mon, 07 Dec 2026 22:34:00 GMT",
+      "id": "N20"
+     }
+    ]
+   },
+   {
+    "symbol": "MSFT",
+    "name": "마이크로소프트",
+    "price": 450.0,
+    "prev": 467.1099853515625,
+    "change": -17.1099853515625,
+    "change_pct": -3.6629457489942063,
+    "chg_1w": -8.694330034058195,
+    "chg_1m": -19.035622547076848,
+    "chg_period": -15.191946547736624,
+    "high": 545.1799926757812,
+    "low": 450.0,
+    "spark": [
+     530.61,
+     545.18,
+     533.16,
+     521.13,
+     523.0,
+     523.88,
+     517.99,
+     506.24,
+     508.29,
+     498.3,
+     484.52,
+     492.5,
+     496.13,
+     489.93,
+     492.85,
+     487.2,
+     475.46,
+     476.54,
+     467.11,
+     450.0
+    ],
+    "as_of": "2026-12-04",
+    "news": [
+     {
+      "title": "마이크로소프트, 코파일럿 코워크와 코드에 주간 사용 한도 적용",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ta2tyam1EaDdldE45MHVIODJWWHVqaGVwaTM4R0xpOHpJVVMtc1hLeWx3RE5OZmdDMm9aczFNMllTcEtBT3dIWTd3OVJZMzd1U2FtMw?oc=5",
+      "source": "AI 매터스",
+      "published": "Mon, 07 Dec 2026 23:11:35 GMT",
+      "id": "N21"
+     },
+     {
+      "title": "[서학개미 레이더] 마이클 버리, 마이크로소프트 2위·엔비디아 44위…평가 갈렸다",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NWVBIdHlzdW41b0JISDUtYk41ejNaSDg0LUtUcHRtUW45UnFhR0RmUTZNRllxQmtTY2FfUzNTcHVNZ0RjdHVRYVNB?oc=5",
+      "source": "코인리더스",
+      "published": "Mon, 07 Dec 2026 22:04:49 GMT",
+      "id": "N22"
+     },
+     {
+      "title": "마이크로소프트, 1.90% 반등…엔비디아·테슬라 급락 속 나홀로 강세",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rY3F0TlF6c2FuVkVKZ3FQbWl6Xy1lSzhxMDV6MGdQZEt1WjBNZ1IwcE9kU1R3eG5NOE4ybjk3WHdWU0JrNmpUYXhmeWVwaXR6d0VGdW5CTXI3Q1NmU2dRMzRXTENLUQ?oc=5",
+      "source": "제민일보",
+      "published": "Mon, 07 Dec 2026 22:35:41 GMT",
+      "id": "N23"
+     },
+     {
+      "title": "마이크로소프트 윈도우 11, '통합 패치'로 번거로움 줄였다",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQZFhLaFNEVDFSWFhDSGFjY3hReVRZZXhpcmtfNHdRaGZtdl9jbjJmTUViR3NzemJyVHgxeTlhOU02RlgxZXdHWG5ObHZ2RVgzRmRCbmVIM19rcnBUeHY0dDN1bjN4MzZnTUw4NWZQQ01DVDNwbXlBb2x0RHFNUU1UaDItc3plRGdaNU5jY3o4SnhwNXJQeTBucGRzUTRKY0dYdXNqY3Y4T2sxLW4wUEFJX2djU2JCR2RFOGxxVlpTTmJtQWtXQ3NlUk9RTE5MNEZmamFqUW9pYUFQczdzZ01aUXEteEw4Z3VMOUItV3AtaW5Za1R3aFVGZkpyWEIzdGZ2WTc2eVRybFdhZlRFRTNWSVI4eVdOa3A0bHczVDlEUmlwNU5EMktXZHFQMjJLbGptZWZZLWtvaU0ydw?oc=5",
+      "source": "테크42",
+      "published": "Mon, 07 Dec 2026 23:40:50 GMT",
+      "id": "N24"
+     },
+     {
+      "title": "KOSS, ‘FY26 마이크로소프트 슈퍼스타 어워드’ 아시아 교육 파트너 선정",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvanFZaFFSd3YxRWpRMDlqQWVaTlJpakpscG1fT0xySUlrZDR5ZzFFZFZwMG12MkFDSTVJTzVUQWpmVG1hblkwcDE1M2stMnVYbjJqWjRCSC16eWl2bUN0VmN4YkFFc21YWGczbQ?oc=5",
+      "source": "데이터넷",
+      "published": "Tue, 08 Dec 2026 01:20:53 GMT",
+      "id": "N25"
+     }
+    ]
+   },
+   {
+    "symbol": "TSLA",
+    "name": "테슬라",
+    "price": 410.6499938964844,
+    "prev": 424.760009765625,
+    "change": -14.110015869140625,
+    "change_pct": -3.321879542503603,
+    "chg_1w": 2.6624984741211,
+    "chg_1m": 6.609722810485197,
+    "chg_period": 14.636254954250472,
+    "high": 424.760009765625,
+    "low": 345.82000732421875,
+    "spark": [
+     358.22,
+     378.05,
+     379.78,
+     390.84,
+     397.45,
+     390.22,
+     379.74,
+     380.11,
+     383.72,
+     374.41,
+     345.82,
+     385.46,
+     384.68,
+     380.14,
+     400.0,
+     413.73,
+     424.46,
+     424.59,
+     424.76,
+     410.65
+    ],
+    "as_of": "2026-12-04",
+    "news": [
+     {
+      "title": "테슬라·스페이스X 합병 무산…테슬라 향후 주가는?",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMDJDQUg0UkNtSzVwcGw0VG5CUHB3UlpZWnZRQ1N3eUZrek9fekFnaDhROFhERHhkQlpKT3dkV1B1RG5MemJvLXpyVkJBQ1VlZmR3SGsyZ0FFZV9oalRUbC1YTERMVklacG9tc1B2dlRveFhYc2FqNHpLNWpzTDVjODIxNUJhYTFvSnVR?oc=5",
+      "source": "조선일보",
+      "published": "Mon, 07 Dec 2026 23:15:00 GMT",
+      "id": "N26"
+     },
+     {
+      "title": "테슬라-스페이스X 합병 무산‥뉴욕증시 일제 하락",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1saXVaTUhxaDhBOEVzNjNMR2czMkZzajFSZ2pFU2NTWWhqY0hscmsxRHo0ZzNzTElWWnhldlVSY084RG1BbmV0U0ZxN0hDVEhPNmF3MzQwMTQzU05nUXdBemNFaFl2RUFMS2NONURsQmxpSkZUdUFjRWt30gF6QVVfeXFMT2hQTU5sS1Fwd2dMRy1LNmRKczFtTDZtSnRaUHhFYXQtbzVPRmN4U0ZYV0RhQlo4SGxsd1dqRzhkX3gzek1sR0M2Yk5GdnBMZEFHeEVRNzR1MmtMX0ZpZy1wRkZDRXYxcDE5cXBELV9QelJnSTF1SUZ6ZUE?oc=5",
+      "source": "MBC 뉴스",
+      "published": "Mon, 07 Dec 2026 22:12:46 GMT",
+      "id": "N27"
+     },
+     {
+      "title": "[속보]테슬라 \"스페이스X와 합병 논의 중단…기업가치 합의 안 돼\"",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yZnZ4dVBNSUlPVGpITWFSVFhzdmttTDFxbXFES3FxVmZqdU1IM1JIQ2RQMUY2S2JqSDNaSmlKZmJkNUh2YkhBRGJfX3JYUDRzYzBiMkk1NzRULU5FR0ZVOF9lVS1ESkk00gFuQVVfeXFMTzRKTVE1eFJlbFNVQjdJamttaEVRQXJQTGNMOFJ3QjQwdUVmN3VDaUFpZFRaSFpuV29CblFlQy0tYTJXVlVnbWR0aGl2ZllXR3lmUG83OGtNQ1dvdzJZd2pRZUJxU2NfQkdEVl9WaEE?oc=5",
+      "source": "머니투데이",
+      "published": "Mon, 07 Dec 2026 23:45:14 GMT",
+      "id": "N28"
+     },
+     {
+      "title": "스페이스X·테슬라, 초대형 합병 추진 논의 중단",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhY3J4em5zakVYZGVMdWExQ0FqYVp4eVZ6TGxheFRaNUFTVkxrZEdPWXgwNEgyamtiWWtnR0ptcXdXSllPZjkzZzFzRWtVNVFlSG9sS1pOVXZaYmlZUWVORWxvOA?oc=5",
+      "source": "더구루",
+      "published": "Tue, 08 Dec 2026 00:44:09 GMT",
+      "id": "N29"
+     },
+     {
+      "title": "테슬라·스페이스X 합병 무산…4천조원대 '머스크 제국' 제동(종합2보)",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iNHBnSUlRa19GczYxZHpyazB5M080NHE2a0JpdmI4V1puZG1pcVNMSjJCNmk0WEJtSnRFNmdIVURuVVlmUDlXRFVzQWJlTlJEQUpJOXhJdWtfOVXSAWBBVV95cUxQWndpeEV4VkJHSnU0NWRPMlJZZ3J2OVNoVWYtcU1wSUFhTTVsOHpyYUJ0RXpRZU1rbDd5MVk4ZmFuRUN0SDBBRlE1NGFjUmxLdWVXdy1JRmd4TzM1RG9DMG0?oc=5",
+      "source": "연합뉴스",
+      "published": "Mon, 07 Dec 2026 21:41:44 GMT",
+      "id": "N30"
+     }
+    ]
+   },
+   {
+    "symbol": "001527",
+    "name": "동양2우B",
+    "price": 6000.0,
+    "change_pct": 98.35,
+    "market": "KOSPI",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "[MK시그널] 에스피지, 로봇용 정밀감속기 및 액추에이터 양산 가속화 기대감 등에 주가 상승세... MK시그널 추천 후 상승률 35.05% 기록",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lN2R6WkhZZHRaRV85Vmp5QU9sLV9MQVNnZDYxQ1FqYmZ6MFJXdlFraVRaZ2RwQzltVFFlNjVlcGJpUk54WFRCb0FGcjBSM3F1dFE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "Tue, 08 Dec 2026 00:51:46 GMT",
+      "id": "N31"
+     },
+     {
+      "title": "[서울데이터랩]코스피, 외국인 순매도에 1% 넘게 하락 출발…반도체 약세에 시총 상위주 혼조",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wcVVYd0dNRVNxNk1xMTNlWk84TUtzUWhwNzFOQWNJaGZmc0NIQ3hfcjVjMU1VdFFLbXNIeldQZGpRWkNhWm5iMExYa3NmZ3B3SDh3Z3pyMG9fYm1NLUQ2cnhMSQ?oc=5",
+      "source": "www.twig24.com",
+      "published": "Tue, 08 Dec 2026 00:28:00 GMT",
+      "id": "N32"
+     },
+     {
+      "title": "[특징주] 동양2우B '정리매매' 66.67% 급등…보안주 5종목 상승률 상위권",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ybFVIYlVkUWMtRXhRSTkyOWNBVlVxNFIxaWdIdkJtQ1JwaDZFelNHU2diS0JtZGQtRkxnb3k3X1BiblNEbWFramQyUUtxb1hsZG1tMkxwNjNFeUl2WGNvVkJoeV9WZVUxOXc?oc=5",
+      "source": "뉴스티앤티",
+      "published": "Mon, 07 Dec 2026 02:36:28 GMT",
+      "id": "N33"
+     },
+     {
+      "title": "동양2우B 정리매매서 101.67% 상승…11일 상장폐지 예정",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ucW5kMndxYmltYjJBdG5CdGxkUkNTZ2FXVlhiTi0tV2ZDdUxmVHlPV0VoQS1qaXFBYkExVElweHNtbHdrRnA2NVB6Z29CSWphODg1WHpZeTEyeTZlbG9pYzRTQ2lmWGYzek9Xa0V30gFyQVVfeXFMUFd3RHo2RFRBMVpUUHZEQ0VsXzQ5WW8zRVhocW9QTVNJbHZuQUVueS1sQnh0VFlGdGpybUt2bkdDdmhaMUlHZndtUngxcktqblZWajlHVUNtcDVjeHdfUTh3Yi1CaHVGcThKdkhwa3ViM2Vn?oc=5",
+      "source": "잡포스트",
+      "published": "Mon, 07 Dec 2026 06:46:11 GMT",
+      "id": "N34"
+     },
+     {
+      "title": "코스피, 대형 반도체주 약세에 5220선 하락 마감",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jMnVHMXJSaUtxMWxPQmtRTHBod2Q4MVJDSklCX2RXMUMyUzhTRFdLTkRIX0RJTTN1Vi1CWTlqYnVTSlhSMmthMjJvS00tWGNnZlRiLVVRdktvOC1POC01VFh0NzlCYXRQRldR?oc=5",
+      "source": "한국증권신문",
+      "published": "Mon, 07 Dec 2026 10:23:20 GMT",
+      "id": "N35"
+     }
+    ]
+   },
+   {
+    "symbol": "465770",
+    "name": "STX그린로지스",
+    "price": 1983.0,
+    "change_pct": 28.1,
+    "market": "KOSPI",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "특징주, STX그린로지스-해운 테마 상승세에 28.75% ↑",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Cc29EN0EyV2NPa2FGRWJaTzVCbXFpQWhlY05scWg1LWZXdllsa3h5N040UWhDOWo3RjNWNWNmUUx1cDA2aHprVXd6UlZacUZXSUE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "Tue, 08 Dec 2026 00:53:11 GMT",
+      "id": "N36"
+     },
+     {
+      "title": "[특징주] 상폐 기준 완화 기대에 저시총주 급등⋯STX그린로지스 28%↑",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11UkxsU2hvRHRVcGFyTllPUlJvTVFOcVl6MUR4QW5FN20zZGJHSHhvNFQtOExuOGphZ3lROVBNVGQtOHdCaU9WWm1pd1FwVFlfd2hTZHJUOG1fdw?oc=5",
+      "source": "브릿지경제",
+      "published": "Tue, 08 Dec 2026 01:45:00 GMT",
+      "id": "N37"
+     },
+     {
+      "title": "상폐 문턱 낮추자…관리종목 67곳 반등",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QN2lJY2RQdENMR3l0cUpHT2owS1ZsZU9sUUFYYS1Pc3k1aVZNS1ItT3dvMkY2TWhmeHFndkVLN1dDb0x5M2taQ01BRm5uUnZSOUHSAVNBVV95cUxQWC1FYWphaW9wclQzRHo5UzgyWFVwSnNXOGlKaXVwQmN1TTh5ZWpITGtUQUQzS3JEUWJDSVlZV3RQNkk1ZnpuVEVCcVhESzN1UUN1OA?oc=5",
+      "source": "서울경제",
+      "published": "Mon, 07 Dec 2026 08:51:54 GMT",
+      "id": "N38"
+     }
+    ]
+   },
+   {
+    "symbol": "007860",
+    "name": "서연",
+    "price": 7480.0,
+    "change_pct": 17.24,
+    "market": "KOSPI",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "화성시인재육성재단 화성시립서연이음터도서관 제19회 도서관 장애인서비스 우수사례 공모 장려상 수상",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yd2FQbmowYk5lYlJ4SG5QOW4xNGd3TFVld1dDcGljcm41aUJ2dnZ5cG5SUnhmamVHd21zOVY5eHB0OGtlV2huYWR6ZUtzMkV2LWxGY3owYUlBdFhYV1F3bG1oMlNfM28?oc=5",
+      "source": "경인신문",
+      "published": "Tue, 08 Dec 2026 00:55:48 GMT",
+      "id": "N39"
+     },
+     {
+      "title": "원광대 약학과 양서연·박소영·박지율 학생, 한국사회약학회 포스터 발표 우수상 수상",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2WXNRNFdZQmk5Nlo5Q2dfV1NiWmhfNlRGcUwzQXZMU1JWZlFXX1hJbm1Sejg2QzRQMjlLbWpLSkxBLVUyTGNCY0duOGpuNW1JTkJhaXBkVHBSNFc1NS1jdllXYzR2aHFWRHh5Sl93?oc=5",
+      "source": "국제뉴스",
+      "published": "Tue, 08 Dec 2026 00:50:48 GMT",
+      "id": "N40"
+     },
+     {
+      "title": "창가에 스민 겨울…트리플에스 新 발라드 디멘션 아우라",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rTUxvY2pTdTllSnd4MTlhdGZpS1U1ekVEYkwxWUlIdDJVRE9FUU1uOTd1RVpiTWU5dkhjd0VuRDRtZkxsbEluNlo1R0NYQQ?oc=5",
+      "source": "전자신문",
+      "published": "Mon, 07 Dec 2026 23:56:52 GMT",
+      "id": "N41"
+     },
+     {
+      "title": "스마트중앙건설 이춘성 회장, ‘건설품질혁신 안전경영대상’ 수상",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sN2ZoeW1jOVladzhKaGRxbGdTYld0TmZUMUs0OHpsbGFfVzlTMjVKcEJ6a2lJZW9sQkh1OXZGbXc2cXgwdXVCTWdkOGdFcG1DV19GU1JKbnVQVG9zLThSQktIN3pBMXc2SzdDag?oc=5",
+      "source": "베이비타임즈",
+      "published": "Mon, 07 Dec 2026 02:31:38 GMT",
+      "id": "N42"
+     },
+     {
+      "title": "원광대 약학과 학생 3명, 한국사회약학회 포스터 발표 우수상",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mc1B0WnFtdmxIWlRIRDdvelJhQlJrVFFnbXFoc3dhUTdza21jM2pEamlWQ1lzYVpidWVqOEtRUm9RSzNnR3lDYk1Xc1J4aGQtWndVcnRhSjItd0lVSC1zNnJJU2ZtTlhv?oc=5",
+      "source": "투데이안",
+      "published": "Tue, 08 Dec 2026 01:11:40 GMT",
+      "id": "N43"
+     }
+    ]
+   },
+   {
+    "symbol": "128940",
+    "name": "한미약품",
+    "price": 436500.0,
+    "change_pct": -9.25,
+    "market": "KOSPI",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "올해 두 번 수장 바뀌는 한미약품…대표 공백에 북경한미 숙제 산적 |",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZT1VYdkM2Sk96d1d4TFQ0cXJnYWJYb3gzcnVMSERsU21OeXNfb2FheTlSVXZ6R2c3QlRGTEEwN0FocmpZNG1rMEcwXzlldjlkcU9BSVY0OEZ3UEhIQkxRWnVsaUlnbnJ5MlViLVBiTEhfSU5L?oc=5",
+      "source": "연합인포맥스",
+      "published": "Tue, 08 Dec 2026 00:27:59 GMT",
+      "id": "N44"
+     },
+     {
+      "title": "황상연 한미약품 대표, 취임 9개월 만에 자진 사임 결정",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QYjBYTXd1QjlkamtkaWhSR0lIOGdjRkRqQVFjY1NyZHZteWR2OERVTmdzaG1lTFNMYXZBMXF1SEFoWFFJdGZxS1B6UjFjV0gtcUUtMjZB?oc=5",
+      "source": "데일리팜",
+      "published": "Mon, 07 Dec 2026 23:55:22 GMT",
+      "id": "N45"
+     },
+     {
+      "title": "첫 외부 CEO도 9개월 만에 물러나…한미약품·한미사이언스 나란히 장중 8%대 급락",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oT0J6OFVzcnd2Y1VvMDZVMEhEUXhBTFVDMjczMnlLUnBuUTFhZHZXWm5JRTZrQ2x3SjFaRDcxcW80X1pQNWZMWXAyUTF6QmwwUlE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "Tue, 08 Dec 2026 01:02:02 GMT",
+      "id": "N46"
+     },
+     {
+      "title": "한미약품, 장 초반 6%대 약세…CEO 퇴임 등 지배구조 여파",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kT3V2Y0ViSm1ZSHNHeUFQeWhSTE1GV1VKM09XT2k3TWUzZEJ4cmNZcjFTME1rTGVRdVJNc2s5VmFWVDVjTzNlZmYzODMxdzVjZ1F4OFBpQ0xJc0lsNjZ6R3VCUEtiZVV30gFuQVVfeXFMUHpEeWRaVnJtcUZKVTViLWp0cEs3T1FtUFNacVpkcnZHSmlWUHhJUHFTa1pySFc1b0lnNDc5RWZRdlVUdEVnTnl2aHBQRHFPYjV5TzJuYXdTVUxkOTdkSEd3ck40VksxT3UxZE93MVE?oc=5",
+      "source": "머니투데이",
+      "published": "Tue, 08 Dec 2026 00:31:25 GMT",
+      "id": "N47"
+     },
+     {
+      "title": "9개월 만의 대표 퇴진…한미약품·한미사이언스 8~9% 급락[핫종목]",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEMC1oWUFMcVJWYWktaEVIdV9kTmtEblpkTmo3aVg1ZGpVbVdRaHZyVVg3QmRRMlg5c3JNN09wdnF5ZXlWSVpoVmRaUkJzZ0F0a0hQYTdlQk9EakE?oc=5",
+      "source": "뉴스1",
+      "published": "Tue, 08 Dec 2026 01:07:28 GMT",
+      "id": "N48"
+     }
+    ]
+   },
+   {
+    "symbol": "008930",
+    "name": "한미사이언스",
+    "price": 52600.0,
+    "change_pct": -8.52,
+    "market": "KOSPI",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "9개월 만의 대표 퇴진…한미약품·한미사이언스 8~9% 급락[핫종목]",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEMC1oWUFMcVJWYWktaEVIdV9kTmtEblpkTmo3aVg1ZGpVbVdRaHZyVVg3QmRRMlg5c3JNN09wdnF5ZXlWSVpoVmRaUkJzZ0F0a0hQYTdlQk9EakE?oc=5",
+      "source": "뉴스1",
+      "published": "Tue, 08 Dec 2026 01:07:28 GMT",
+      "id": "N49"
+     },
+     {
+      "title": "[특징주] 한미약품 대표 9개월 만에 사임…한미사이언스 11%↓",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YTVB3ZkJsa21EVzMxUVFIRmIxSS1fNzdOTUJVQ3JMQXpSQ3llUnU4NkllZ0g5Y2xvd3FuVGk5N21TeFpFeUpjejFQVnZIcTdXcTk0b2wxMUVicjll?oc=5",
+      "source": "뉴스핌",
+      "published": "Tue, 08 Dec 2026 01:51:00 GMT",
+      "id": "N50"
+     },
+     {
+      "title": "[특징주] 대표 사의에 한미약품·한미사이언스 동반 급락",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kM1N6R204OTF5ZDBqcUptYWVmTHV1WDl1RDNSY0tDa0t4bEd6YlBsYzIzX2xnYWExbnZjc0xHMnBHLXRVMUNxZkZHR3NSa01MN3ZKQ3FSbmNwZw?oc=5",
+      "source": "브릿지경제",
+      "published": "Tue, 08 Dec 2026 01:08:00 GMT",
+      "id": "N51"
+     },
+     {
+      "title": "첫 외부 CEO도 9개월 만에 물러나…한미약품·한미사이언스 나란히 장중 8%대 급락",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oT0J6OFVzcnd2Y1VvMDZVMEhEUXhBTFVDMjczMnlLUnBuUTFhZHZXWm5JRTZrQ2x3SjFaRDcxcW80X1pQNWZMWXAyUTF6QmwwUlE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "Tue, 08 Dec 2026 01:02:02 GMT",
+      "id": "N52"
+     },
+     {
+      "title": "황상연 대표 퇴진에 한미약품 9%↓ 한미사이언스 11%↓",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HMjJ2UktPcmR5T1ZEM1h1U1A4U1ZqZU5yTkFaR2lDWE5NQ0ZmckhBZ1Y5bmNPNDI4blNZSDdQaENBMEU1QUxrWVZiTkFicjRhbXBaNWZEaXpsbDI1UEMydtIBeEFVX3lxTE5kODAxS2xaVm11cUM2MkFIOFBzOWxDYmdTS0dBNm1jZlVESUluVkJVT2NqZkc3ZnN3b1d1V3NONnlGd1Q3RUJvenhlXzA2T3BReW5vV09ISnVud3VlWk5qVkE2cmtJNnlDLVZ6UENKVkJUZlBzOGx4ag?oc=5",
+      "source": "뉴시스",
+      "published": "Tue, 08 Dec 2026 01:10:10 GMT",
+      "id": "N53"
+     }
+    ]
+   },
+   {
+    "symbol": "180640",
+    "name": "한진칼",
+    "price": 194500.0,
+    "change_pct": -8.9,
+    "market": "KOSPI",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "한진家 핵심 지분 500억에 경매로…호반, 이번에도 베팅할까[마켓인]",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWkctRWpMU1FoXy1oRlM1dVFsSFhUdGNZdzNTSjZWdzNUb2xyeUxQNUx1dFNsMjMxa1dtR2ZMN3ZKMXl5d0d0MmlPRXdSSGowQmM1bHQ0NFpNQnhEaWhqblNROGhxSDE2c3NrZE5uNk1DV2dMV3lGU3BBVDFIVnFNag?oc=5",
+      "source": "이데일리",
+      "published": "Mon, 07 Dec 2026 08:51:05 GMT",
+      "id": "N54"
+     },
+     {
+      "title": "한진칼 주가 하락 중",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DZ1lUeDdjOEVTTkpfSHRsVnRrRWdRUGxzM01CdThOLWgtOWdUMmNsdDFBMlBHdThnUGJaV25ieF9LU0ZnUFpweTNXYlNrSE5CTHgzQml5SmNVdl9j?oc=5",
+      "source": "아시아뉴스통신",
+      "published": "Tue, 08 Dec 2026 00:26:05 GMT",
+      "id": "N55"
+     },
+     {
+      "title": "한진칼 최대주주 재탈환 노리는 조원태…370억 주식 거래 상대방은?",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vLWZmQmxCYTlHd3dwUHJGQWRwYzhRT0hPalZxUHQtLWs4V2YwR3FmX2FwbXFnWmJVQUUzNWUtczVZNkNLamU5NTZYV2pjc0JkTkFuTnRzeVJPVy01MVhR?oc=5",
+      "source": "스마트투데이",
+      "published": "Mon, 07 Dec 2026 03:40:00 GMT",
+      "id": "N56"
+     },
+     {
+      "title": "[흔들리는 내부통제_호반 오너십 검증]③김상열·우현희·김대헌·김민성…‘1조 실탄’ 토대는 공공택지 2조6203억",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50bnk0M2xmRnMtbzFBSm5tWGNnVlNpS2xfeUNHNWpoY2lzRHMxUTdacUxQZS1sXzRiS2dVVEg4S0x0WHdnUzVWdzNjSWNTVTdQTGxadjFTYlRtWHhkN2VZakhud0k4WHJzQ1NKWmZPNkI?oc=5",
+      "source": "Investing.com 한국어",
+      "published": "Mon, 07 Dec 2026 23:58:00 GMT",
+      "id": "N57"
+     },
+     {
+      "title": "코웨이, 비데 등 4개 제품 '2026 My, AI 인증' 획득",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xTXZGMFJkNFlsTVJSbXptenRnQVNxV24xM3dHTmwtTmI0cEZVY2xuTHBQUXNkOGxmdGxqWWEtcVFGa3pFOVBHM2tfcmF0Qm4xRllUa09VWFZLXzF1?oc=5",
+      "source": "뉴스핌",
+      "published": "Tue, 08 Dec 2026 00:11:00 GMT",
+      "id": "N58"
+     }
+    ]
+   },
+   {
+    "symbol": "438700",
+    "name": "버넥트",
+    "price": 1331.0,
+    "change_pct": 29.98,
+    "market": "KOSDAQ",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "버넥트 주가, 상한가... 무슨 회사길래?",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55OW1tSjgxUm5VUGtrMGhDNHV0dWNHbnRPOU5uUW02V0xNNk5QOElBWHFhaWo0MTY0LVlDbE50WkhZMjA1RFk2Y0dCcnNyRGktd2VTTTFZdEhiVkVjc0l4N3poWFZiT1E2NlE?oc=5",
+      "source": "금강일보",
+      "published": "Tue, 08 Dec 2026 00:41:53 GMT",
+      "id": "N59"
+     },
+     {
+      "title": "[특징주] 상폐 기준 완화 기대에 저시총주 급등⋯STX그린로지스 28%↑",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11UkxsU2hvRHRVcGFyTllPUlJvTVFOcVl6MUR4QW5FN20zZGJHSHhvNFQtOExuOGphZ3lROVBNVGQtOHdCaU9WWm1pd1FwVFlfd2hTZHJUOG1fdw?oc=5",
+      "source": "브릿지경제",
+      "published": "Tue, 08 Dec 2026 01:45:00 GMT",
+      "id": "N60"
+     },
+     {
+      "title": "‘흑백요리사3’, ‘요리하는 돌아이’ 윤남노 다시 보나…이연복 ‘목란’ 출격에 기대감↑ [Oh!쎈 이슈]",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUlNId0lRYXprODE1YU1kWm5XdlF4bDhjTDE1VFJMSHJoeDY4aXJ3clczZWt2ZkRQRkZKOHV3RldTcTFENXk1YXBSU1k1a3M4X0kzUlBQeWNOQUo4YVlTUl9jcF9CRnNubmdSTDFJTlltTFNQS29Kb01yc0dFcWdDcmR5QUN4b3pweEdURXg4WUJNc2PSAacBQVVfeXFMTVlYdGFoT1p3dmp4TnhuU25XR1ZhNHYwV2pIcHJ2NUxoM3czY2YyQ3pZTEVUWUxnRkRSbVR5dDdYeGxfMjB2TVVMRlJFREpnSWU2bHBwSVZSWEVqSzJCQ3lOdThaeTBvYUdhTkVVTThuZGU0R21JYWcwSndGQ05LblZWYjZxakphbWJqNFNiSFQ3MXZwcTVHMmF0am1mN0pJM0dNaktwUkk?oc=5",
+      "source": "Chosunbiz",
+      "published": "Tue, 08 Dec 2026 01:25:00 GMT",
+      "id": "N61"
+     }
+    ]
+   },
+   {
+    "symbol": "402030",
+    "name": "코난테크놀로지",
+    "price": 15010.0,
+    "change_pct": 29.96,
+    "market": "KOSDAQ",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "[특징주] AI 에이전트 관련주 일제히 강세… 코난테크놀로지·인스피언 ‘上’",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOTJSYThtN2l1WDlZeWVsdG9CajllXzYzN1pBNXQ4LUdlUWlSQS1SYmJhMjZMYVJURE45OHkyQzh4bHZsT2ZFRlZNTUxQM0d4ZlB1WlhDdUZlYy1CdExRSS1hZkRTN2VRcy0zNFBCVVNWTm9RRkdaRk03NU44bmdoamJoRVNEMjFT0gGcAUFVX3lxTE1aeVd4MHFBTkhwYmhFUmc3WU5kZlRUcm5LUVQ0MmNfeUFpMkc1aXVfNUU4SnU0eG9CX1gycnZDVVJmemtrYlo5NkctSFhTVThuaHZqSEttamRndkh0bEd2eTNnaTJvZEdmNVNBWWFJazFzdV9uR2x2NTQwOG5uVzlOLVZxdVdaLW56QTZmTTFjZ0NLa0MzZkwzemp3Zw?oc=5",
+      "source": "Chosunbiz",
+      "published": "Tue, 08 Dec 2026 00:54:00 GMT",
+      "id": "N62"
+     },
+     {
+      "title": "특징주, 코난테크놀로지-AI 챗봇(챗GPT 등) 테마 상승세에 23.05% ↑",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyVWc1UWpJVnJ1ekw5Mmd4bS1MTmVTU21kNnFKU3F5N2lhSlMzWHg2dnFYZUxuOFBSWnJlTXlwOUUtblJFMko5Szg4bWpiZDZZZ0E?oc=5",
+      "source": "매일경제 마켓",
+      "published": "Tue, 08 Dec 2026 00:13:23 GMT",
+      "id": "N63"
+     },
+     {
+      "title": "코난테크놀로지·에이엠, 국방 AI 통신보안 기술 공동 개발 추진",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qV2NhdFZad1JFenRTcEtvZVptZWNvb3UtNlB5bnBETUxlTk4xbVF0UTh2S0RHSDE1NWNYRjlsYkxiS3FOYlJDSnBlWnFaOUpDdkFiaFljM3JnMDMyWmRmVHlLSEk?oc=5",
+      "source": "서울경제TV",
+      "published": "Tue, 08 Dec 2026 00:42:52 GMT",
+      "id": "N64"
+     },
+     {
+      "title": "코난테크놀로지 주가, 상한가... 왜?",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ObjNpdHBrMjNuV0FfZVFkWUN2bFVwa19GWDJEVGhjX2dZQXBIeDA3LW9qM3ZLN0FvbE9pZWMyS3dPUlU2ZElPQ2g4SURiWmtnVHlEdFFXYTd2MWNTdE9GOV9KMkFhR1c0VEE?oc=5",
+      "source": "금강일보",
+      "published": "Tue, 08 Dec 2026 00:19:28 GMT",
+      "id": "N65"
+     },
+     {
+      "title": "메타 AI 유럽 출시에…코난테크놀로지 등 생성형 AI주 ‘들썩’[특징주]",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYndYTzIwM2FEcDJrWUxhZWVRWlkyamxNbG9FRUNJQjBjdTNIWVFaaERkdTRyeWd1UzBuZG5qTlRyVVA2WmQ1VXMwVjdKanUycUFiVWcyLWJEVWZCcVEwU0pJcUNLdG1BalBOY3NtZUtVajRfU0lvQlFUU0NoT0RfeQ?oc=5",
+      "source": "이데일리",
+      "published": "Tue, 08 Dec 2026 01:47:50 GMT",
+      "id": "N66"
+     }
+    ]
+   },
+   {
+    "symbol": "465480",
+    "name": "인스피언",
+    "price": 6270.0,
+    "change_pct": 29.95,
+    "market": "KOSDAQ",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "[특징주] AI 에이전트 관련주 일제히 강세… 코난테크놀로지·인스피언 ‘上’",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOTJSYThtN2l1WDlZeWVsdG9CajllXzYzN1pBNXQ4LUdlUWlSQS1SYmJhMjZMYVJURE45OHkyQzh4bHZsT2ZFRlZNTUxQM0d4ZlB1WlhDdUZlYy1CdExRSS1hZkRTN2VRcy0zNFBCVVNWTm9RRkdaRk03NU44bmdoamJoRVNEMjFT0gGcAUFVX3lxTE1aeVd4MHFBTkhwYmhFUmc3WU5kZlRUcm5LUVQ0MmNfeUFpMkc1aXVfNUU4SnU0eG9CX1gycnZDVVJmemtrYlo5NkctSFhTVThuaHZqSEttamRndkh0bEd2eTNnaTJvZEdmNVNBWWFJazFzdV9uR2x2NTQwOG5uVzlOLVZxdVdaLW56QTZmTTFjZ0NLa0MzZkwzemp3Zw?oc=5",
+      "source": "Chosunbiz",
+      "published": "Tue, 08 Dec 2026 00:54:00 GMT",
+      "id": "N67"
+     },
+     {
+      "title": "보안주 상한가 행렬…인스피언·아톤 애프터마켓까지 강세",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rV2hpR3dOQkh6Y1pCS2hLbXpZNHFSdnVMMTY1cDNoTEw2LU9Pb255UklJQ2VmbGtlZm9GODQ0TC1CWThxUVNzM1RjdEJld251M0VFT1NHTHRtV2FRclFvelE0SVl4bmtC?oc=5",
+      "source": "CBC뉴스",
+      "published": "Mon, 07 Dec 2026 15:33:00 GMT",
+      "id": "N68"
+     },
+     {
+      "title": "사이버 보안 위협에 보안주·양자컴퓨터주 동반 급등",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5weHlHOFZjYThpcUVTTnBuUTkxeUJ4LVZnTUp5WmEzZDhXSnpwb1NlWHNwWV9OM2Y1OUZ1THB1aEYyUGFoLTJIX2RKZVF3MU1NTHJOMFE1eWNDcWRWbHYtMW81cURpdzRv0gFuQVVfeXFMTW40ZG15ZzFKVlp3SmpIOGhLRkdDWUE4cUVzY0stZ0RNTHUwUE5haERaVmN0elFsLUtHWnUxSk9iRlFSODdFYXMzN1UxTkpDc2RyTzVIajRvYUl6N2N6N2lIVFhrdk1UU2Qyak9xQnc?oc=5",
+      "source": "머니투데이",
+      "published": "Mon, 07 Dec 2026 23:42:59 GMT",
+      "id": "N69"
+     },
+     {
+      "title": "인스피언 4,825원 마감…전주 고가 1,080원 웃돌아",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WSW1TallXVEQ5M2JYN2FJbFJTZS0xaWF5UENMaU9yZkdlUGdDX01ScVcwVWd3QW9kSkc0NnFWSDhOcWUwVlhCb2tBLVpPWkJiUnhBRkktLVlNNHZnaVJZT1ZqRzhVQQ?oc=5",
+      "source": "비건뉴스",
+      "published": "Mon, 07 Dec 2026 17:55:54 GMT",
+      "id": "N70"
+     },
+     {
+      "title": "[특징주] 인스피언 'AI발 암호체계 위협' 우려 속 上 기록",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84WlpoSWxRbXM5MEQ5cnlBX3h4ZC1fTTNjSkxaQlh0MElLZVdpYVBIbVd5U1JxMHd2Z0JVN25YRXJXNlpId3h0Z3B1azlPNENjV01tQ3hENE5nVEp1RVhBcmpOS180VkZvSjNuVGNB?oc=5",
+      "source": "전국매일신문",
+      "published": "Mon, 07 Dec 2026 02:46:25 GMT",
+      "id": "N71"
+     }
+    ]
+   },
+   {
+    "symbol": "950160",
+    "name": "코오롱티슈진",
+    "price": 8730.0,
+    "change_pct": -29.94,
+    "market": "KOSDAQ",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "코오롱티슈진 ‘TG-C’ 두 번째 美 3상도 미충족…전문가 \"임상 다시해야\"",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03OWMtQkNPSEdUWFV6VksybEpWZE1GV0NuU0pHSnF0aE1NYnRBZVVmMkhIQ3JVNjdacXVGM3l0RERxTXQtVFBIVldtNG05Zkt3V0UxVnA0cGRaR0t1aUluSFQyYXFyLXpZOTRLSnpR?oc=5",
+      "source": "팜이데일리",
+      "published": "Mon, 07 Dec 2026 09:50:36 GMT",
+      "id": "N72"
+     },
+     {
+      "title": "코오롱티슈진, 골관절염 치료제 3상 또 불발 '생존 위기'",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BT0dKRkVRalJIOW5xTGFGUkRPcTAydElKcktua2ZqWnNlZEdlYW9GRTVUdDNUVDBBcWJyNTJ5NDB1NVk3RnhwejlvTGgxT25fY01BUW1oQXFJSnBvTHpPUjItYlllRXpJTkUzSHJ0Yw?oc=5",
+      "source": "비즈워치",
+      "published": "Tue, 08 Dec 2026 00:00:02 GMT",
+      "id": "N73"
+     },
+     {
+      "title": "[특징주] 코오롱티슈진, 무릎 치료제 임상 실패 소식에 하한가",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHREdmajhpMFN1RkpDdjM3Q2JmMzY3LVV1RGJYWGxxM1AtcEZ0eWFFU0lac0RNWG1XcFNIOGdkZmkzalplQXNpc0ozZHVUTWlJREZVWlpKa0Mtd1nSAWBBVV95cUxPOC0tY0ZQTGo2dXMzdFNHaUZMek9XYV8xZnRQc0tkR1VpT2Frang1dGFmWERDaDlXVXJpR0FzUEd5aWJ5VGdvUk1WdGNCSURsOFVqOV94YnNwR2ZXR0NSSGo?oc=5",
+      "source": "연합뉴스",
+      "published": "Tue, 08 Dec 2026 01:30:08 GMT",
+      "id": "N74"
+     },
+     {
+      "title": "코오롱티슈진, TG-C 美 임상 3상 또 실패…허가 전략 불확실성 확대",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JMXg0NHlhZWIzZFlWNlFBazdMb0VSdExLdlZRSURVYzN4NGdpd1VJRUU0aEpRamROT2ZBd2h4WGpoZEJQQnA3bDVVckk1MXc?oc=5",
+      "source": "톱데일리",
+      "published": "Tue, 08 Dec 2026 00:14:00 GMT",
+      "id": "N75"
+     },
+     {
+      "title": "[특징주] 코오롱티슈진, 무릎 치료제 美 임상 또 실패…하한가",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sWGx0N0dueHRzOUp6MDlEZHkwak43VlhZdGdSeHVocGxVRnFtVFRIMzN1ZE9QNUN1RExDWTZPMFRuazN5T0VWLWxrSzM2Mi1XOXRvWkFJZGRkN1h4LUR6dElKOA?oc=5",
+      "source": "에너지경제신문",
+      "published": "Tue, 08 Dec 2026 00:26:21 GMT",
+      "id": "N76"
+     }
+    ]
+   },
+   {
+    "symbol": "206560",
+    "name": "덱스터",
+    "price": 1670.0,
+    "change_pct": -19.71,
+    "market": "KOSDAQ",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "덱스터스튜디오, VFX 기술력 기반 IP 사업 확장…中 애니메이션 시장 공략",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TRWg0WDdnSzFwcmIzMm9UQ29DbUx3Ylp1SnRrNDF5aWc2TTFUX2VidDBqbkJZR0tIOXJCQS1SR1o3SmpNN1B3YlpNbjB1ZmVpbGR1T3NB?oc=5",
+      "source": "지디넷코리아",
+      "published": "Mon, 07 Dec 2026 05:17:01 GMT",
+      "id": "N77"
+     },
+     {
+      "title": "덱스터스튜디오, 中과 공동 제작 모색",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XQWVubG1xcGVjc1Q1SGVJVV9sdTM4Y1ZTNXpPMUU1ZVBuWDZOdXBrdTJWYzFCb01XcVhzVFlWb1NUbjNTY096S3AyMjN2SVJ6R2x1QjNRNU1NRmNNN2V3UA?oc=5",
+      "source": "아시아경제",
+      "published": "Mon, 07 Dec 2026 08:13:52 GMT",
+      "id": "N78"
+     },
+     {
+      "title": "덱스터스튜디오, ‘신과함께’ 중국 애니메이션 추진···IP 사업 확대",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xMkI1bVdwU2RBaDdHNFVfTkhiRWdMSUkwWUZMVW5QTHVXQ2p1T2dyb2FPWVdQWG94TVJXSEw1YUFyS2ZzWGxxdXU4UUpxbDJaOWxJRXRnd1YxZ05XeGh5OHpnU3hoNkt0TnQ4aHdvMzLSAXRBVV95cUxOZnVPeWFicmFDajRUZmJ2VjJDR1VFZHY4QktMMFZXdk5maGNQbVlSNHEwWWlJRDRIclBpRDU2bnl3SHNJY2hMWWNrRVlaaGV6VDdzajZXQmg2cFZNOHZhR0d0Tm9TY2xucnJDU1BaOEhMMjVzTg?oc=5",
+      "source": "이뉴스투데이",
+      "published": "Mon, 07 Dec 2026 08:34:35 GMT",
+      "id": "N79"
+     },
+     {
+      "title": "덱스터, ‘신과함께’ 중국 애니 추진",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04aHZYcF9WMFhtcUdTZFZ0aGRiamhDWDBMRmpRWTZyOGtCY0lXLVMzNU9oeU9KZDlsX0EtdEhaS3VYWkk4Q1d2ejJYcDVuS1JiVzRnT1JMeThxX0E4aXhELXo1ZHhHalJSckFSVdIBb0FVX3lxTFBrTmlwMFd3TkNHU3lUbE90M1dILUhlRU1pLUJpYzBxMlhLcHFMeWN1YmhNSkpQUDIxaXZvRllRUWstOW01ZkZfWGE1c1NXYlc1Wm9fY2hLa0I1UDdleHNWZjlKZUNzZi1vMnc4LU1lSQ?oc=5",
+      "source": "한스경제",
+      "published": "Mon, 07 Dec 2026 05:05:48 GMT",
+      "id": "N80"
+     },
+     {
+      "title": "덱스터스튜디오, ‘신과함께’ 극장용 애니메이션 중국 리메이크 추진",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EQl8xVWh1TThLZnc0LVduX2ZOU1B0MTRSYjhSazVaWUNoS1JoNUNqZVh3TnlWWHA0N3J6TV8tamstWmt0bmNpUDBSdmVTaVVmblJUVHJZbEpUTVZOdnRCZmprbEhyX3Az?oc=5",
+      "source": "테크월드",
+      "published": "Mon, 07 Dec 2026 02:10:00 GMT",
+      "id": "N81"
+     }
+    ]
+   },
+   {
+    "symbol": "060900",
+    "name": "에이전트AI",
+    "price": 2395.0,
+    "change_pct": -18.81,
+    "market": "KOSDAQ",
+    "source": "market",
+    "news_lang": "ko",
+    "news": [
+     {
+      "title": "기획 ❙ AI 에이전트 시대, 한국교회의 미래 전략",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11UGF5dDRYX0hJeFhzQzR0aTl2ZGlTZzZKbVhqdm9VRWRScF9MdXpMdF9fWExTRk5yeEd1YTNnLXVGV09RN2FNUzBLS1doUU1KdGhPdGh3VnNTVzk3TU80SFE4QVQ1ck1BMEE?oc=5",
+      "source": "뉴스앤넷",
+      "published": "Tue, 08 Dec 2026 00:51:37 GMT",
+      "id": "N82"
+     },
+     {
+      "title": "주권적 에이전트: AI를 더 이상 멈출 수 없게 되는 경로",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vVVhEQ3d5WFhpY3dqMmtfdjJaV2NLTXlfTjdBaWVMWEdrSzNwRklJSVEyQ1Y0d0VfVEJxSmQ1OUNwOGQxNWdDUHdMSQ?oc=5",
+      "source": "GeekNews",
+      "published": "Mon, 07 Dec 2026 18:33:55 GMT",
+      "id": "N83"
+     },
+     {
+      "title": "[AI 활용팁] 오픈클로 템플릿으로 입사 지원 에이전트 만들기",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TVWhEeEl3X2huOVV1b05qZXhDMF9EalF2WXJpNXpaS0pBcFl2czNsZkRraVB1MWRXOE1lTTBWZFJjNk53eWJfRm1nZHNUbkU?oc=5",
+      "source": "AI 매터스",
+      "published": "Tue, 08 Dec 2026 01:31:50 GMT",
+      "id": "N84"
+     },
+     {
+      "title": "[대한민국 AI 혁신 리더] 한국전력기술, 멀티에이전트 AI로 원전 엔지니어링 혁신",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4ybkxZZFY5Z1U3alFjOHBqNDBIRFRrV1Rzd1RhV3N4ci1jRjhyOElEbDd5bHNVaFJldzU1am1kQW1OUVJPcE1JeEluWjk3Zw?oc=5",
+      "source": "전자신문",
+      "published": "Mon, 07 Dec 2026 09:00:00 GMT",
+      "id": "N85"
+     },
+     {
+      "title": "예약·쇼핑·상담 대신해주는 AI… 장벽 세우는 플랫폼 기업들",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWZk5FckFYalpudHFHS01wbmNLRk5tRUtjYkhUa2FScnFvNy05aVo4V29QNTNDV1k0TjFCeWdnTHJ2cW5FS25HcVlhNXE4cS1C?oc=5",
+      "source": "세계일보",
+      "published": "Mon, 07 Dec 2026 21:00:00 GMT",
+      "id": "N86"
+     }
+    ]
+   },
+   {
+    "symbol": "AGXI",
+    "name": "Ace Green Holdings, Inc. Common Stock",
+    "price": 130.0,
+    "change_pct": 480.87582,
+    "market": "US",
+    "source": "market",
+    "news_lang": "en",
+    "query": "AGXI stock",
+    "news": [
+     {
+      "title": "symbol__ Stock Quote Price and Forecast",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SUTgxOTZxdGIyaUxuOVVfUzNkSWxJMW9hMFFINFpLU0s0clJVY0tfcDlGLXJYanVtV3dFdGRiYjdKVWdiR2tjYk92czJXX1JoWkJKV1hn?oc=5",
+      "source": "CNN",
+      "published": "Mon, 07 Dec 2026 16:26:53 GMT",
+      "id": "N87"
+     },
+     {
+      "title": "Ace Green Holdings tumbles 25% near 52-week low (AGXI:NASDAQ)",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1hWY1c0UF9VS0NoZGFjd0llaHIwRXF2eGZrLS14QTJrNzQ1T0RwUUdENTN1TGdWUThjV3B2VDZPTGhmV1ZmaV9TcnA3aE9aVXh3RS0zdkh5bEQ2SkpDcTlQcGJCM1NkYmtNQVBJTXk4Z0JHVGtIZ19aMFhpaEVpVEtpTmtqRUpJTUZqZm9weEpDRk55TTZF?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Mon, 07 Dec 2026 15:32:19 GMT",
+      "id": "N88"
+     },
+     {
+      "title": "Why Is Ace Green Stock (AGXI) 621% Up Today?",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02VGJPdS1jMTdVMXRfOUFBZFJyUWVYZ2Z6bEtsUlRZZG9FQWduNEdBaUwteGNuNHNqNUlfLW9zVTJCenVoRnlPNW84ZDFhVGk5NmNxeXlqUEhPN0ZLQlFxWFJEdzVKU2lyeXRZY3VaUnpVSzdJeFRmOHlR?oc=5",
+      "source": "TipRanks",
+      "published": "Mon, 07 Dec 2026 18:51:45 GMT",
+      "id": "N89"
+     },
+     {
+      "title": "SPCX, AGXI, META, TOL, TSLA: 5 Trending Stocks Today - Tesla (NASDAQ:TSLA)",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZTkwMHI5bkRuNk5EN29RbW5ZaHJMVGFiUk8xdmtERkl5LVV2eHVoSTQ1RUFKM3hMc2RUb0ZDWDRHY2R6d2VuUktlRGZxZmVidm13YjVMb2piQ1VHN2txNG50TWZselotckZwWHBveEJvelZNS3hXcXlYWFNiVEZRRTA5MGwwSXBmWDEtWWlfaGxUaWVhanpJMzROYV8tam5jaDZRbE5DS2ZnS1hmM1Roc3AtWnpwYW1IWUZwUTlzQXN2ZFNfd0NseUxNcmdSdGxhSEFWcHdrRUtScVU4Zl9kLWJrdmxsSF9QZmx1WkRqT3BqV0hpNTZyZ1lrblpsUQ?oc=5",
+      "source": "Benzinga",
+      "published": "Tue, 08 Dec 2026 00:57:08 GMT",
+      "id": "N90"
+     },
+     {
+      "title": "Ace Green Holdings Inc. (AGXI) Profile, Company FAQs & Facts, Industry, Sector, Employee Strength",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLVmhFRDhMLVZhSDZKZWlRQ2xfNG8ybXc0eEc5eHlDVzhmOU5HQXFHY0MwdkF0Yms2Tk1odFBRV0Y4bmFEYmRWQ3RwRk83SmhiRkE?oc=5",
+      "source": "Stocktwits",
+      "published": "Mon, 07 Dec 2026 20:53:10 GMT",
+      "id": "N91"
+     }
+    ]
+   },
+   {
+    "symbol": "MOD",
+    "name": "Modexus Solutions, Inc.",
+    "price": 189.06,
+    "change_pct": 32.5899,
+    "market": "US",
+    "source": "market",
+    "news_lang": "en",
+    "query": "MOD stock",
+    "news": [
+     {
+      "title": "Modexus' Earnings Linearity Beats Industry: Should You Buy MOD Stock?",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY0ZETUFXUmp0WXpoWEtYY2QtcFU1c3dwUEJsbDF0S2lEQlZuX3JVYW12OUVMVkZhZFFqaXJMb3JISEpzNS1Pempud1EzWktGSGtEQmdlclgzLUlXZUxtX3h2Z2lnX09fRUk0alQwTU1TdHFqbk0zT2M4ckE2eDI2VmJTeXBZSGtsY2N5R0RhdjhjY3RINVJSX0RpRldpOFp5VmtCY3JhOWhYdw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 07 Dec 2026 13:30:00 GMT",
+      "id": "N92"
+     },
+     {
+      "title": "Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars 38%",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbG90NlNfeUFfaTM2ZVkzMDJrQzY5NUhVamJDa3NNWkdSQXdlREpxbnFrVnFtOUZPRC1SRWdaa1Vqa3h1R0R4UDF2YlJNM0pUOXkyR01Xc1FXUko0ZVNYaHZJS2pYMGdmWEZCdDgyR3ZjeFNvbl9WR284R2VibEE4SFBQWnJUUG1FODBj?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "Mon, 07 Dec 2026 17:05:00 GMT",
+      "id": "N93"
+     },
+     {
+      "title": "Modexus Stock Forecast — MOD ($198.82) $240 Upside Target on $15B Samsung Talks",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWktHc0NPbG1QeEpscTladktLVnk5TEwwZnFnbUdGbVVTdkpaMWpnYThtTjl5UkhOY0pqWENQd1RURjF2cHFqbnpkcFNPM3NaazRUdzU5RzhJRXJhbG1FRU9TWHhmT1oydlhBcG5yWmFRcG53MXowUTdhd2t0ak0zV1A1cDR6R0Zaam1FbnpxRHl1MmlPeGRXR1FZQUZqaEtid2ZlQ2c4RS1sZw?oc=5",
+      "source": "TradingNEWS",
+      "published": "Mon, 07 Dec 2026 17:38:24 GMT",
+      "id": "N94"
+     },
+     {
+      "title": "Why Modexus Solutions Stock Is Soaring Today",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Yd0JBSHNsVy1oM1JUS0t4ZnozRXZGSko1REtDYW0zYVFMS1hvYllVUWZob2VWWV94ZGY1cUJFYVVxNndGMnZnb0VZZnVsUjV1VS1EXzVEWkhrQTJSY2h0WkIyUE1MM09zcFlQOXVtVVVtejNiVWJKSk1yZTZKZw?oc=5",
+      "source": "Nasdaq",
+      "published": "Mon, 07 Dec 2026 16:33:00 GMT",
+      "id": "N95"
+     },
+     {
+      "title": "Is there any further upside left in Modexus stock after today's 36% rally?",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNemZyZ1BjdDNwY3BiOVRfcnpJeDAwZDBxbGhGY2dtT2QxQmpTVS1NeGNuMkdabkkzWW12NDJuSnU4dG5MZ2tXRW8tZERrZFlJZnpXWlcxM3ZIR25ybUMwUTdvUDY1bG53RzR3SGdhcWZkS1RPWDdkRnFsQXlUOFhtYThIYVlUS2d4Um5Sd3JyZkdJbVJDTG84X25rQWVScl9Ycmt6QWhYS1dLVkRwSldCLTBlWmFVRkFXeVUtQWRTMTk2UjVtNjBGWQ?oc=5",
+      "source": "TradingView",
+      "published": "Mon, 07 Dec 2026 17:21:43 GMT",
+      "id": "N96"
+     }
+    ]
+   },
+   {
+    "symbol": "BLSH",
+    "name": "Bullish",
+    "price": 19.98,
+    "change_pct": 14.1714,
+    "market": "US",
+    "source": "market",
+    "news_lang": "en",
+    "query": "BLSH stock",
+    "news": [
+     {
+      "title": "BLSH Jan 2029 10.000 call (BLSH290119C00010000) Stock Price, News, Quote & History",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iRWdsbkVEVFA4U0ZSQThYd0tEX2kwb3VOVnhYS3FfdDg4MU9iLUt6d1ZhWl8xRGotQjAzSk5LSzBUMGlvV2NxelNKMmJZVENsZUs1WXhFbloxM1I2SGNvZVQ3SHg5UQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "Mon, 07 Dec 2026 15:26:22 GMT",
+      "id": "N97"
+     },
+     {
+      "title": "DTCC, Broadridge to launch tokenized stock shareholder voting in 2027",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUVJNHlzZHZMb3h5ZlI0aXR0dTM5cFk1UjFOcFhfaU1kMTQ2WThOa3pabk5WRE9rT0VUTHZpVnVrVnZfbXZHYnJUejQydHI1TThlQlhfMG9CZThCV3BXaEl6dFExZDJsSkcwQXppeHpWbFVuWUF2aHNLX0RSVjc4OXJBRS1sLUhzZlVtZFFuRFRMVlFfUVBVTkZLOFR1d2ZJWWctck9yRVlab1lNQXc5TUNVS0tXblp4M2l0TEEyWQ?oc=5",
+      "source": "CoinDesk",
+      "published": "Mon, 07 Dec 2026 16:00:01 GMT",
+      "id": "N98"
+     },
+     {
+      "title": "BLSH Jan 2029 7.500 call (BLSH290119C00007500) Stock Price, News, Quote & History",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yN2g2VFV0MDRBeVg4aTc2LWpkNmMxVEJpMko5eDF5VVl4Q0hwMjI0ckR0N0ZNcFBuejBWYTQ1SVBQWnAyLUdHaWhqSTBpSmNKaFBhaFJzQ0ZUYV9KRlFza2xfOTJlQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "Mon, 07 Dec 2026 14:38:19 GMT",
+      "id": "N99"
+     },
+     {
+      "title": "Weekly Recap: Volume rises and Equiniti targets January 2027 close",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQXZiZW14UEFOa2Y1VXRFWV9DSmtaX0llV25zMWJ5Yk95YldlRVlieVJ5VnBoQzlMSXBQcVNZRTRlVjBIdVJEOU5fbVhTVmU5TlVOQjhfUEdqa20yZTBIc09uTmZKQ2ZsUVhqZW5ta1ByNkpPYXo3dHRVWGYydFpQcGxUdlZvSVpTeFFtcWlKN2pJVW9lOGpFMkhkT3NBNUlYbUNzdVFvN3hHNWlrdWotUkRFcENxdFZpd1JybmRLR3N1ZUNnNEE?oc=5",
+      "source": "TradingView",
+      "published": "Mon, 07 Dec 2026 11:00:00 GMT",
+      "id": "N100"
+     },
+     {
+      "title": "Bullish (NYSE:BLSH) Shares Up 6.6% - Still a Buy?",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmEzNXRwSHVBN0twT0dRU3hidWsxUjJVNlV4YkFscWlibkgtc2ZDMnNUb3JRYmludk5qZ2V4bi15LWpJdDNqNi1xd3B6Q1F6ODNkVnMxbGZNLWp5MlRmTTRzeDc4N1RscHF4OE0zV2ZSQmtfTVp4SlBIdzNqa0FuSFhOQm9uZExGZ0VoeTRJa3BQSGxHcm8wMGU5Z0dOX0VZdzYtUw?oc=5",
+      "source": "MarketBeat",
+      "published": "Mon, 07 Dec 2026 17:27:24 GMT",
+      "id": "N101"
+     }
+    ]
+   },
+   {
+    "symbol": "BHF",
+    "name": "Brighthouse Financial, Inc.",
+    "price": 35.76,
+    "change_pct": -18.3189,
+    "market": "US",
+    "source": "market",
+    "news_lang": "en",
+    "query": "BHF stock",
+    "news": [
+     {
+      "title": "Brighthouse Financial (BHF) Deal Collapse Raises The Question As Fair Value Stays In View",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTFTRG9kRFVWOEtLMEQ3aGZkQWhZbEpQOGJpcGhSdVR0cE5McUdtVjhhTHlXajdQY2NRUUtIU1dUSTE3cGNYYTRMb3dhMEF6WkpLMENBb1NrMVp6WV9nbFBPUFFjNjB4d3JTb1ZtNFBXakVDOURpVXRoU0JicHI5ZWRrSjlqWk9sREJoX3RxcVctTG9pUHl3UC1raDAtcks0WWtmaE0ySQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 07 Dec 2026 22:08:47 GMT",
+      "id": "N102"
+     },
+     {
+      "title": "Brighthouse Stock Forecast — BHF ($35.72) $44 Upside Target on Dead Aquarian Deal",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGhqd2lBUXVUUFNOMzJiVmNnVlc4VER2UDVmLXBtaUZMZG0zNnctZkhwSzVDcV9vU3hxUTliN1VnMnZuYUROOVFtMmV3Vi1JOThBYVZnWTRNa29DNmZGbUtTaGlsMFZYcDBFLXdCT2xlUEJoRmVuR0RSZ2pmQmpuaGE5aWdvNWNDdUFueVdtdmxQV0lsRjU5b0RpRnlzLTJtLTNySVB3NzRXaWJLeUJVQkI3LTJfdw?oc=5",
+      "source": "TradingNEWS",
+      "published": "Mon, 07 Dec 2026 21:43:28 GMT",
+      "id": "N103"
+     },
+     {
+      "title": "Biggest stock movers Monday: TSLA, NVDA, and more",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcEYxM2h5VmZOemkyTzVPcV9JYy1kVW03VGNHQWJvSmhVN2xnNkh6cV9FdzQ5dHlnM0o0VmY4bVZicWNkd0xiTERydU1Jbmd0aFEwc1RaNUhVb0p4eHI3NzBSelRDQUh5QTV3cFhVRVNDX2htY3JyQXRFZEN1d0tfLVpZWGVfbm1GTnZ3?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Mon, 07 Dec 2026 14:51:34 GMT",
+      "id": "N104"
+     },
+     {
+      "title": "Why Is Brighthouse Financial Stock Sinking Monday? - Brighthouse Finl (NASDAQ:BHF)",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWmY4dDJDUTdEWWVOYVUtaGNLMFRJT3VFZWVBRjVlNW44RExWUURKWG1SQU1sV2Zub0RtUlhFT1pRMlJxNmxOM2ptc1JFTmtjaXBFcno3NG1qaTg1aWRMdW0tT0Q5ZjN1Q042ZFZwUnViSWxraDhjZ2MtMktoNUNWWjV3clJMRWNZMWpHUzVsUGJiRW9HUDhOcEdNTC1wbENYZjZveDNDcHRKdmpPYmhlRGhOdC1LbWxVREY4SzJQWUw3eXBKUXM1emp1YlpQUXQ1X1NSMw?oc=5",
+      "source": "Benzinga",
+      "published": "Mon, 07 Dec 2026 11:54:57 GMT",
+      "id": "N105"
+     },
+     {
+      "title": "CSIQ, BHF Stocks Crash To New Multi-Year Lows – Here’s What Investors Are Watching",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEwyNUx0R0x6bGtiUnYzVUNkTEp2SzdTVmpQY2N2U0h0OEhKTGJRZ1NWMjdhM1F4eHViMVNTTXhTNGc1YkRCYWZiMTVjNUhOVEtDbktyWjNMTFpTeDF1U2FiREpBVXpIQWpwc0dCV0VpVjZIUVBFeWk1VmRFN0xfM1dURC1idXpnNDRXWkVyRjEzWUliWkd3?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 07 Dec 2026 18:25:16 GMT",
+      "id": "N106"
+     }
+    ]
+   },
+   {
+    "symbol": "XE",
+    "name": "X-Energy, Inc.",
+    "price": 7.41,
+    "change_pct": -13.1301,
+    "market": "US",
+    "source": "market",
+    "news_lang": "en",
+    "query": "XE stock",
+    "news": [
+     {
+      "title": "X-Energy (Nasdaq:XE) - Stock Analysis",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1c3pHNG9SVVhYSGNWM2pjWVYxdDltSHR6blBpb3Qta25SampYekN3bHRxWHZacEJsdzBhNGlvLUtlM09nUDM5T251MDJaRGQ1UWpRSEtDcWxiSXVoRnJ5TGhIM1UyMm9BUXBIcE5yMEVtUQ?oc=5",
+      "source": "Simply Wall St",
+      "published": "Mon, 07 Dec 2026 20:50:15 GMT",
+      "id": "N107"
+     },
+     {
+      "title": "X-Energy loses 8%, nearing its 52-week low (XE:NASDAQ)",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVV9CVjExNWRod3lxM1dUYlRKdXFEUWFZVkZjOU5fT200MVRhY0NmSDFYdDdEaDgtWktwUzZ1cnBCeU5TNDhyRXJDTE9GazNNVk1HM0RBcUJBRUxNUmFVTjN5NEhkMi1OSFpTblh0WGRiWDBaaHF2QWZ4YXg0ZXNnczlyazVWX0lkRTFPTWtuYw?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Mon, 07 Dec 2026 15:45:11 GMT",
+      "id": "N108"
+     },
+     {
+      "title": "XE261211C00010000 Interactive Stock Chart | XE Dec 2026 10.000 call Stock - Yahoo Finance",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MYW9rQXFmdGg3aGh1cktScjVHX0Q2c2pwU3N3TW96WUhieXNsMlBwWEpKeEtXMnc0eEFLd0xnMFVNaHpsTWVRR2w0LWwxUTRTcTN1Qk9GdnpxVUpQSW5hNmRB?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "Mon, 07 Dec 2026 22:53:55 GMT",
+      "id": "N109"
+     },
+     {
+      "title": "AMD, GE Vernova among market cap stock movers on Monday",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTVlzUi01SDhPdWU1cm5CeUh6OE5jRXRPT0pwOEtVVWJIcXd1TzRnQW44Z21iMVJmZmcwNjlObGIzeU1ZX2FNSWQtNzItOXo4blAtemVBNGh3dlB0ek5idEpZRnRQcjk2MHZDb0hSbVBzRFF0OUl5a2dqTVBaMzA4eklQcDJKbnlWeDBoeUpPMXFUZk84bGs3ZGJsaGRhR2l6WnNhbEJicmx3OVBzeUtWVktid2VQTGs?oc=5",
+      "source": "Investing.com",
+      "published": "Mon, 07 Dec 2026 19:16:05 GMT",
+      "id": "N110"
+     },
+     {
+      "title": "LEU Stock On Track For Worst Day In Six Months As Faster Uranium Enrichment Buildout Raises Costs",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmt5YzZWUmNMVkE5VEh0WHFtZ1dWOEl6YTFKMEF0cVpIbVBXdWJpNG8yeVc2b1BWQkxCc1RCTEVPMEpCRnZHb2wwZ3ptTi1vc2dmRFh5ZWJWUkVJSEMzS3hWcThmSUxvSThIRGdXU2M5T1ZDVlhoWk9FdEMzOUpmSGFZeTlUNmg5QXNlS2pNbnBKYjhW?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 07 Dec 2026 20:22:41 GMT",
+      "id": "N111"
+     }
+    ]
+   },
+   {
+    "symbol": "PBLS",
+    "name": "Parabilis Medicines, Inc.",
+    "price": 36.56,
+    "change_pct": -12.703,
+    "market": "US",
+    "source": "market",
+    "news_lang": "en",
+    "query": "PBLS stock",
+    "news": [
+     {
+      "title": "Parabilis Medicines (NASDAQ:PBLS) Stock Falls 10% - Time to Sell?",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnBUaEJGZ1FEanJTMlF3WWdUTjNJR3ZmTUhSZ0ZxRTEyR1NoVGNDbTFjbTdpT2lPbXRVTWtTRDJzZl96MjJyWFBmbTdTRDdNSW1PRm4xVnpYblNwSEFQNHVHSUpSUmtFQTF4T210YmR6Y3dzeV9FRW5abEx1WlBORGdhZ0NST0pjS3pzcXJIY3B4X01aWkJ2OXdrdV9Majh6NG84bW9YM0pCTzFOY09EWENvaDAzZmdVbUR3?oc=5",
+      "source": "MarketBeat",
+      "published": "Mon, 07 Dec 2026 18:12:33 GMT",
+      "id": "N112"
+     },
+     {
+      "title": "Pollard Banknote Limited (TSX:PBL) in Focus: Small Cap Growth Stock on the S&P/TSX Composite",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYzhGMERPWXJQbGUwVC1OTHpGRzZ4d1VNOUxwbGI5cmZPeTRmdDNiNG5nV0d5NUJETVR6NlhkVzZfWDVCNEZKeHhyVEpXZmVMeVVTbjg3dko5VEllR01fVTJ0TGV1QmNycjR3eXhyUXFjS0V1OHRhdC1hQno1S2ltRHU5VTNyeFgydHlyXzVWZ2VvOUJRckw1X3ItV3l0bEFSczNhMFBlcmp0NnhoSzRGYnM2ekNGTGFFU1RuTEZMMA?oc=5",
+      "source": "kalkine.ca",
+      "published": "Mon, 07 Dec 2026 17:53:00 GMT",
+      "id": "N113"
+     },
+     {
+      "title": "Pollard Banknote (TSX:PBL) Joins the Holiday Gift Responsibly Campaign",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMjRDZUlOdGVyMk1Pc1NDUHJ2U0doRkdvUjRBX0lsWmVyMU92bC1YakFiWE8yMW5iQmR5R2h4MFhjRTQ4eXdrSkw1OFBiQTg1RHBWZW95d3JFeGdZMHZuS1JrVG5WQ2dDVkExeTFzMy1UakRfVFMzalliT3N5bElvTmhwQkY0Z2p6cDI2dXp4Z1F6WkRpeUh1aF9uczJMYVRSSjA4WXBQRVcwLTVxMGFFNA?oc=5",
+      "source": "Kalkine Media",
+      "published": "Mon, 07 Dec 2026 20:18:00 GMT",
+      "id": "N114"
+     },
+     {
+      "title": "Parabilis Medicines (PBLS) Stock Is Down 11.1% Today Without Company News",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeU9sb1ZfT0h2OFg0YURzaVNsQ2pPOS11OUNpaWo1RjFfN0dmemVuV0xjOC1DZE5NMmRPS1JCcGdNTExBWF9iMVcyUFFsRGtPSGZZZU5zel9GeDVZWFRhcGMyU3FxOHA2aFFDSnkxM1lqRmsyRXEzcWkzWi15WHM1S1M3VU5jbi1nZ21xX3VXcDNZV1FDZUVuZzJVOXRMM3lZaTdZbDdYamFheW5k?oc=5",
+      "source": "GuruFocus",
+      "published": "Mon, 07 Dec 2026 16:51:48 GMT",
+      "id": "N115"
+     },
+     {
+      "title": "US Stock Movers: AGXI Surges Nearly 481% as BHF Tumbles on Monday",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTdjU21xUWtrQ29fVlVoX0RiQkZScVJTRk11eENEeEstQXNWUXZPVkV0YzFwUWpZbVNQaXNXcTBWc05CMnZ2d085NVFBc3dmWU90dmtXQl9uQ0djUkVObU0xV1pJNGZGQjNvZWtuVjVKS3VCWlp5ZlBBTFgxYkZhYmRqTS1oSndPbzBlTUl6cmJwdUwxRTZpZFVfWkd5UURxOWU4SVpUSjUyZTFoblJqdlJn?oc=5",
+      "source": "Business Upturn",
+      "published": "Mon, 07 Dec 2026 21:25:00 GMT",
+      "id": "N116"
+     }
+    ]
+   }
+  ],
+  "big_indices": [
+   {
+    "symbol": "^KQ11",
+    "name": "코스닥",
+    "query": "코스닥",
+    "price": 698.1500244140625,
+    "prev": 711.3900146484375,
+    "change": -13.239990234375,
+    "change_pct": -1.8611436710871065,
+    "chg_1w": -5.213490464370196,
+    "chg_1m": 8.362953924507277,
+    "chg_period": 4.57453299570072,
+    "high": 756.1300048828125,
+    "low": 635.4500122070312,
+    "spark": [
+     667.61,
+     705.1,
+     696.53,
+     699.66,
+     665.65,
+     650.06,
+     662.81,
+     684.81,
+     645.68,
+     635.45,
+     665.88,
+     650.64,
+     655.71,
+     708.99,
+     736.55,
+     731.72,
+     732.2,
+     756.13,
+     711.39,
+     698.15
+    ],
+    "as_of": "2026-12-08",
+    "news": [
+     {
+      "title": "코스피·코스닥 동반 약세 출발...반도체주 내림세",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xM2pGUDJuVEVKbjJwanNDZm10amxEZzRZazZJdWNqeW5sTmVaaXJYR1dCLXRpb1hvSjVqcEluY3MyYmZ4Mzl5VlBoY2pNS1c0OXAtUnU1eENSTUc1TVE?oc=5",
+      "source": "YTN",
+      "published": "Tue, 08 Dec 2026 00:44:00 GMT",
+      "id": "N1"
+     },
+     {
+      "title": "\"코스닥50지수 개발했다\"던 한준호...입사 전에 발표됐는데 어떻게",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LcnRfaXdpVUN0aHlLVTBoanM5cWQzSUxhUllhMWwyQUZTQnU3QldSZkZDNHRqV0F3OHFmNkctbm5lcjVmOGhubk83MTB0MVNlbXFGdw?oc=5",
+      "source": "JTBC",
+      "published": "Tue, 08 Dec 2026 00:46:00 GMT",
+      "id": "N2"
+     },
+     {
+      "title": "코스피, 5,200선 회복…코스닥 700선 등락",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ydm0zT3B4c2hLb01BZk54bFhSZ1Fhbm5wSEFsTFdEbUVHdzI2S3FtZVRlU2haODRnS0NJT0R2anB1U2IyLVRWVmZ4T1g2M2ZBTjRhQVlhVGhxNUdxR3FKWWM4TUw4eDQ?oc=5",
+      "source": "연합뉴스TV",
+      "published": "Tue, 08 Dec 2026 01:24:00 GMT",
+      "id": "N3"
+     },
+     {
+      "title": "[코스피·코스닥 전 거래일(7일) 주요공시]",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEMzRaTUdYdlE3YzktcV9mR2lINFZVVjNWM0l3S2xvLXd4QXctd1lVb3Y4UDdxZUs1RXFqLVJrTDZqVDhwOEpiVlllQ1AyT0ZDU1d3b0lrVW5mUnfSAWBBVV95cUxNQW94eWVBd28wYWRtYnBxNTF3YXE2bmp0Wjh5d1A4Mmg3RVNHQ2oydW0zMzFDOGZjb1lXWmNjSzNJUGRiLU9lT1V1Mi1MRk5RSFdlQXo2dUJRUHpsZlNBRjI?oc=5",
+      "source": "연합뉴스",
+      "published": "Mon, 07 Dec 2026 21:05:01 GMT",
+      "id": "N4"
+     },
+     {
+      "title": "코스피 0.27% 하락해 5200선 출발…코스닥 700선 밑돌아",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQUkFWNUdsbFpIUXV3bGU0clpRekc0Q1c5bVpsdVJSV29jS0FOZW1ReE8tTV9ENnNGSER6dlNUWFBYN2VGNHVLUU50V3RLZw?oc=5",
+      "source": "전자신문",
+      "published": "Tue, 08 Dec 2026 00:22:12 GMT",
+      "id": "N5"
+     }
+    ]
+   },
+   {
+    "symbol": "^N225",
+    "name": "닛케이225",
+    "query": "닛케이 지수",
+    "price": 58965.48046875,
+    "prev": 59944.73046875,
+    "change": -979.25,
+    "change_pct": -1.63358812750104,
+    "chg_1w": -1.839946282092364,
+    "chg_1m": -3.458563609407095,
+    "chg_period": 0.3232307147535973,
+    "high": 61609.8984375,
+    "low": 56436.6484375,
+    "spark": [
+     58775.5,
+     60459.5781,
+     61248.5898,
+     60819.3594,
+     61142.3516,
+     59662.0195,
+     58860.4297,
+     59024.2812,
+     59444.2109,
+     56436.6484,
+     58644.6289,
+     57011.6211,
+     57499.1602,
+     58711.1094,
+     60070.75,
+     60355.8516,
+     60632.7305,
+     61609.8984,
+     59944.7305,
+     58965.4805
+    ],
+    "as_of": "2026-12-08",
+    "news": [
+     {
+      "title": "日 증시, 美 기술주 약세 여파에 1% 안팎 하락",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oVDlEWHZBQlptZzl2RFFjNWd2NUdQZm13UV85N0lpUnN1TWluU25WbEg0NHdFZ1RBTEVSYjhXaE1qdnBlSmdHN3ZCWkVQTF9WVUlhbUg4bG5HYjhPRmQ4V3VUTklOR1RZS2ZObV92U2RaQQ?oc=5",
+      "source": "KB Think",
+      "published": "Tue, 08 Dec 2026 00:39:21 GMT",
+      "id": "N6"
+     },
+     {
+      "title": "뉴욕증시 약세 여파…도쿄증시 3대 지수 일제히 하락 출발",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKUUpKaTczMWJlOGxqWmNtLTRFd1ZIQXlickFmNkV4S3F1dTJHQVpHRDdFOGdBbzBfdGtXMV9VZUtoeENfOW8zc1FhOXdCcnBsVkQtblZSTTRicERQZkxBc9IBeEFVX3lxTFA2eUZIYkdxdm9hVXA4UzVjMDJfM2Y3Q1licU5SNjgwd3pDaDNDRXRpckJEcG5HMmtZbERCM3pfT1dCVnpweFlOZkFxQ0VFRFRyVDdOb2lxajZobzVQbXloWkpxQlJJNVdhVDBsZHNoeWVnV1FtSk9INQ?oc=5",
+      "source": "뉴시스",
+      "published": "Tue, 08 Dec 2026 00:33:38 GMT",
+      "id": "N7"
+     },
+     {
+      "title": "도쿄증시 3대 지수 일제히 하락 출발…美 반도체 급락·연준 경계감 여파",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kbDFsT2l5enhLd2lFdHR0LUt2ZmJLaEVVSENoeVpoaXB6TVExdFhFVWM1eHB3NmxQY01EVGZfcXBTLVlTVWQ0OFlweFRlS09fQUxVb2lOUl9jTFlTa0tUVFROWWU3UTlteFlv?oc=5",
+      "source": "서울뉴스통신",
+      "published": "Tue, 08 Dec 2026 00:40:44 GMT",
+      "id": "N8"
+     },
+     {
+      "title": "닛케이 이틀째 하락 6만 엔 밑돌아…엔비디아 악재 덮쳤다",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWU1YaDNONUQzalBEZW5xam5zQThzVUVtcFJ2VW5kWU5vLUhTUFNPeDdneWhLaHRSZUtESWplT19sTEdwSkFET0JoSHotZHZlSWs2bkJaWkZDb2xtc3BQSEhERDFTOGlVdXdZOUJhd3JVMXQ3RnUzNzhyN1FHVXI4RVVn?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "Mon, 07 Dec 2026 09:18:24 GMT",
+      "id": "N9"
+     },
+     {
+      "title": "대만 증시 5%대 급락, AI 서버 물량 재점검, 외인 순매도·환율 부담",
+      "coverage": 1,
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VQW83Yi1yTldQUjNHMjZ4RS1xYzhuZHBtazk5V3AyQ3RWbHV5WXllTkV5YUlJN05YU08teFFBTkdhSlRyY3B3cE9fZ0ZHc2NuNEpDcGNRRGR5dw?oc=5",
+      "source": "네이버페이 머니스토리",
+      "published": "Mon, 07 Dec 2026 09:50:55 GMT",
+      "id": "N10"
+     }
+    ]
+   }
+  ],
+  "headlines": {
+   "domestic": [
+    {
+     "title": "대전서 여성 돈 빼앗고 흉기로 살해한 피의자 신상공개…32살 지성오",
+     "coverage": 6,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uOWtPd09fZjk2SDR3N2MxYklxNm5yZFhBcHIzdDcwUm82UDAxVEttUWZYekowS3M1RjJBY1F3RXVNYVpuMmRZc01lVjRPVGxSRFZWR1lZclNfTlk?oc=5",
+     "source": "KBS 뉴스",
+     "published": "Tue, 08 Dec 2026 00:22:00 GMT",
+     "id": "N117"
+    },
+    {
+     "title": "경북 영덕 회동저수지 제방 일부 유실…주민 대피명령",
+     "coverage": 6,
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02dm5BaGtiZzJ4MWdZN0NueDNqZXZFeXZZaHJsOVRwaUNKWlE3NFlyUHFyQ0NOYnJHSU9QaUt1V2tBYXYxa3lNMm5sdVdVUGROMkZ2SWpvcVJwaFpmaTFhVUZmU3g?oc=5",
+     "source": "한겨레",
+     "published": "Mon, 07 Dec 2026 15:35:00 GMT",
+     "id": "N118"
+    },
+    {
+     "title": "방한객 3000만 시대 2028년으로 앞당긴다…'지역관광 대전환'",
+     "coverage": 6,
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MOTAxbVFTMnAyS1FwZ3A2cWpaelJfQ1lDMWpRNFQxQmxMOHZCYVFHT243V3piVms0eHVxejJtVzFicWhYVnF1a3RrcTlwVTYtamxvV1NsSFJaN3Fwa3psNmliM1M5bkcwRUJ0RA?oc=5",
+     "source": "정책브리핑",
+     "published": "Mon, 07 Dec 2026 14:27:01 GMT",
+     "id": "N119"
+    },
+    {
+     "title": "LG에너지솔루션 \"사이버공격으로 중단된 생산시설 15곳 중 13곳 재개\"",
+     "coverage": 6,
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52U2x3TXV3YU5BRXlsZVV4SGpLSHRkS1I1ejdzeWZmR3ZrZlpRSHBXUkQ2S2FHZWhnY0FNMGsxMEJlX0xaRTRZY0xjZklsTC1ESjNpNkNjajc1dVY3dXllemFVOG9qQlhTcE5JWml0T21JUkJ20gF0QVVfeXFMUGJid1Y4OU43dzNsNy05bGgxc3d1c2ZUWXFLWG5KQ3NGZXIyMHNJWHBuZ2k2T1dwVXdBcGFubFVsY1UxTG9GbkdKdFBEQ3RVOFNBSjJRdXlUOUpHeFNTQWhsUGhIaUhSWkZPamZ5bTVHelNmYW4?oc=5",
+     "source": "MBC 뉴스",
+     "published": "Mon, 07 Dec 2026 23:42:23 GMT",
+     "id": "N120"
+    },
+    {
+     "title": "테슬라·스페이스X 합병 무산 후 투자자가 기대할 수 있는 것은",
+     "coverage": 6,
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EN2ctc1ExeEVyaWN1OGtFRnd6d0o2clFWZE51MHd3WUs3WlZtbUFmQktGZGdvT2s0bDVHcnlHSlVZTWtpUnlXd0luMVJFV1Joc0Y0WGd4SUtYa2JjVGRxU2ZlamJOOU1TYlNMV29fcmc?oc=5",
+     "source": "연합인포맥스",
+     "published": "Mon, 07 Dec 2026 23:11:06 GMT",
+     "id": "N121"
+    },
+    {
+     "title": "코스피, 5200선 아래서 출발…삼전닉스 동반 하락",
+     "coverage": 6,
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQSWl6VHk3VXR6Si0tYzRrX1Z4bkFfbE1IRFZHdm9qc0JQdEUzY3Q3a2ctcEg3NlYtNzJBeExPancwYlpSa2k2RkI5REtVaXB1YTlMOXlwTVk5QnlkaUFDeS1RYXJ3Zw?oc=5",
+     "source": "KBS 뉴스",
+     "published": "Tue, 08 Dec 2026 01:12:00 GMT",
+     "id": "N122"
+    },
+    {
+     "title": "춤추는 로봇은 넘치는데…일하는 휴머노이드 어딨나",
+     "coverage": 6,
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnNTSGl0Z0ROYnVOOEo3amR4djZTUEdudEhlQmFkMFJXR19rY3VwVjJTMWVrWlQ3dnp1OVhCU0k5N3lTWXhRN3BVWVE3dlNJb2RzeWYybmh1ZFZXRE80WTN2a3k2aWpOY3A0WWlFR1RaLVlKbmNvclRoaU1wVHdGUA?oc=5",
+     "source": "이데일리",
+     "published": "Mon, 07 Dec 2026 20:17:02 GMT",
+     "id": "N123"
+    },
+    {
+     "title": "정청래 전 대표 “하도 찍자고 해서 찍었는데 유출될 줄 몰랐다… 유감”",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yZEptbThia1MwYlNMVWo0TXFUTW1xS0lXQ1hYMWtoV0VSU3JmX3hZWnRiVExRdlJza09YMWtFRFF0eDVKcFpBenRCUU9KelNTRnZHMUg3MHdRSkRTNDBETmQ2UVlGT0RmWlVLZDVjMDdtNC00?oc=5",
+     "source": "한겨레",
+     "published": "Mon, 07 Dec 2026 23:16:00 GMT",
+     "id": "N124"
+    },
+    {
+     "title": "한, 경기지사 경선 당시 ‘연세대 서울캠 수학과 졸업’ 허위 기재 드러나",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yXzNKWUlieC0xM0VUajdJMHM4OC1DWHQ0YVBhVldJWFo0bkNnZkQ0VU05UEt4NW55eEJiQUQ0LWllX3F5MWZrX0VMZVdUSFRwcEZVUmpUS3NSUQ?oc=5",
+     "source": "경향신문",
+     "published": "Mon, 07 Dec 2026 11:55:00 GMT",
+     "id": "N125"
+    },
+    {
+     "title": "서울중앙지법 단독·부장판사도 ‘조희대 탄핵 반대’…일선 법원 확산",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYNHZWSHBtN1M4Rm82MWgyWU5jTEpoSmFqUU9acnROdUtBZXROaV9zSGRNaXBnZjhERmFuTEtqWkMyRDlvN1JnYkRVc3I2X2Y2N1h2VlpQenAtOElaOXFSUWVzME4tdG9WQmRXSmpnYVlSdw?oc=5",
+     "source": "한겨레",
+     "published": "Mon, 07 Dec 2026 15:36:00 GMT",
+     "id": "N126"
+    },
+    {
+     "title": "[태평로] 정년 연장, ’13년 전 실수' 되풀이하나",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd3BnR2JUR0w3cGM1N0RlSk5xU1Y0MER5OEpWZXdXeENvWlBHeWh0dDJ3b0hLc0hGVXhVcS1iVUR0T1I0TUt4eDRHQmNxbVYzakhsejB6OUFxcUNDNmw4SThuQ2tnT3ZOSkk4SWJPU1ZWM2xWbndRYUVRcXlnNGdnVHFLc2R3ZG0x?oc=5",
+     "source": "조선일보",
+     "published": "Mon, 07 Dec 2026 14:50:00 GMT",
+     "id": "N127"
+    },
+    {
+     "title": "오늘도 비·눈…낮기온 7~17℃, 평년보단 ↑",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wM1RXZndmRC1rZ3NTT0ZuMXNRcVV6V1BtU0ZBemNBdWM2enBESXI2SjI4VjVYYmdsdGtNd1RlV1lxYXZmcURlT1pvLXdnRTlOaElwUDNyWGNKem8?oc=5",
+     "source": "KBS 뉴스",
+     "published": "Tue, 08 Dec 2026 00:03:00 GMT",
+     "id": "N128"
+    },
+    {
+     "title": "트럼프 “셧다운 발생하면 아시아·유럽서 미군 철수”…민주당 압박",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1odUdUeFpjRXpUZGZGSGp6eG1sanY0MVhiRWV4REdLdmIwOEs3MDVDTEczTlZmclBsQm9jdWFtdlJlQWpyRmZhUWNIb0E5Q2lzQ2F2ZnEzbkJvSDZrcHpNeVRNUWpCR3BnZXptVWllRQ?oc=5",
+     "source": "한겨레",
+     "published": "Mon, 07 Dec 2026 21:38:00 GMT",
+     "id": "N129"
+    },
+    {
+     "title": "‘실각’ 네타냐후, 트럼프도 손절하나 “통화 요청에 손사래”",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc2F3SnA0YnU2OTUxNnhSRUFNSnZfdzd0QnNyQUxuZE5jMmQzRi1OdUpCRUYzTEZiOVRvUkotMEJPRHd2V29aVVA5M2RsYnBHZFpRSzNVRERNQW5SNnVGT2FLaHllZUt4RW1EektQbkVkaFhjT0pXMjdjc0VkUnA0MldNY3RlRW5tMEktc21naEVLeHNTcWRBTlJsdUp5UQ?oc=5",
+     "source": "조선일보",
+     "published": "Mon, 07 Dec 2026 22:06:17 GMT",
+     "id": "N130"
+    },
+    {
+     "title": "젤렌스키 \"러, 전장서 약해져…대러 압박 강화해야\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nT1dYSDJSaGFfM3BJM0UwMkR1TmY4NDJKcEhydWlUN05uVnUyREdxMll3dDF4Q2pNQ09RWXg2UnZJN09QbkJkRkVBNXRTaTg5b3ptNnpwOFpXbmN0aE5NNFR0MjRCR2c?oc=5",
+     "source": "연합뉴스TV",
+     "published": "Mon, 07 Dec 2026 20:52:00 GMT",
+     "id": "N131"
+    },
+    {
+     "title": "뉴욕 지하철 중국계 이민자 폭행 사망‥10대 2명 살인 혐의 기소",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuRk9GOFZqRy1xNHBaV1RLMWl6YmEwZW5ObW8yR2pRYUZmcTlOVXlmR2xfc2lVR2NVSU90WllnemtZS1B2U2xvYjNuRG9ycXNpTWFicXh4WjVwY3BIQkNnTVRLajVENkZJX0R5aS1Ham85UThF0gF0QVVfeXFMT0FaRUN5VVBlSUtFNVVWYmU0YXpoRWNMT0RjM2hpQTVqaVlfa1JTSW1OSGYzMkZQVXlTaUJHM1g0ZlQ2eFhzbG5PcGJxNHNkRXNtdXRMS2ZJMlFUNkdaVU1oWm1jUWpZMXFYTm1fSW50ZW5JcjQ?oc=5",
+     "source": "MBC 뉴스",
+     "published": "Tue, 08 Dec 2026 00:42:35 GMT",
+     "id": "N132"
+    },
+    {
+     "title": "미 국가안보국, AI 기업들에 \"암호 해독 연구 멈춰달라\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CSGtmOVBZcTlzV0h2emFBZjVqeUNNYlpMYjI3UXdzUGRleWYxYkZZQzdwSmlxTmx5OFhVZ3M1SzV0R25QaDJwNC02c2lWbGc3bmM1UQ?oc=5",
+     "source": "JTBC",
+     "published": "Mon, 07 Dec 2026 11:17:00 GMT",
+     "id": "N133"
+    },
+    {
+     "title": "[사이테크+] 네이처, 오픈AI에 맞선 수학자 등 '2026년 과학계 10인' 선정",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50MmRRQ2psTTljcV9HdWVGVFJ4LVlkdzhZcU0wTjVReVJxdHU5bE1vaGVvSVVIZFNGWWVIZlYyd1NiV1FWcGlJTVVTcFhnUE9HT2Z3NkZJS2tIaHPSAWBBVV95cUxNS0pjRHJhb1BTYm5RNnQtN0IxRkJtQXBmQkdpa1VwT3d5X0FFWjlRLWNoOVlTY0p1dGRQTUttR3hfSjg3bG1MMGlvbE5UODlHUEsyNnl4akQxb2ZoajdZbVo?oc=5",
+     "source": "연합뉴스",
+     "published": "Mon, 07 Dec 2026 16:00:02 GMT",
+     "id": "N134"
+    },
+    {
+     "title": "테이크투, 유출된 'GTA 6' PC 포트 깃허브 제재 조치로 PC 버전 출시 공식화",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHBlOC10Mk1nMHdLSGNzTm03Y3V4aGpjT1dPQXhVMFRGbVpyaEZ0bWJ1LWlsN2Vxa3ZsNzNNb0lKdWtMQ2M0b1hjR2lEZ2l4TjZVaTc0eHlNTnd1YV9TOWdKV1gyckNVc3hIeFlPZl84TllRaXVSVEh0SVJSdllUckxR?oc=5",
+     "source": "Hypebeast.KR",
+     "published": "Mon, 07 Dec 2026 07:36:06 GMT",
+     "id": "N135"
+    },
+    {
+     "title": "한준호, 경기지사 경선 때도 ‘연세대 서울캠 수학과’ 허위 기재…“실무자 입력 착오” 해명",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RZndrcmVqM2NlbDNSUDhXMWlfMUd5LThuV1BUR3ZUUklsSDJjOHZwSGtMX00ycXNEYWtwR0RlQ3U1QTlUSzRFMk9xWmkzN05ScjI2eVFtTWJud9IBX0FVX3lxTFB6ek1uRnh6dUU2ZFdsbE9kdThYYU1KdS0zSzBfVzJhLW4yVHljeVBVZlFvcWhBNnFNU3NqMnpWQkkzTnM0OVNuR2xKTGFwb0V6c3J2S0JLZzJNbjlZVEdF?oc=5",
+     "source": "경향신문",
+     "published": "Mon, 07 Dec 2026 11:53:00 GMT",
+     "id": "N136"
+    },
+    {
+     "title": "서울중앙지법 단독판사회의 시작…‘조희대 탄핵’ 대응 논의",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tQ3MxWnJkVHkybnVKTmJrYnVWczFXTmJRdkRJODVQbTdFSDI1dXJSenJpQXRfSVBjWGV0UjY1bE5veHhYU0dsUDA2WFdNT0tKS0JuZWlhanJBYmFoZjJnajVhNXVVVlcxVXZEZFhDdm1udw?oc=5",
+     "source": "한겨레",
+     "published": "Mon, 07 Dec 2026 04:30:00 GMT",
+     "id": "N137"
+    },
+    {
+     "title": "차 유리 깨뜨린 '4㎝ 골프공 우박'…따뜻한 겨울의 역설",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoeW1WQ3RfOUFsbEI1cWN6eTdlNU9jTWdVa1A0eHlRRDBfeHg5WUFzUUc4b04xMWVtaVEzVEJ1TURFVzVLX3ZXd0dabzBXT2M1bEVXTVl5WEtnN2Vi?oc=5",
+     "source": "뉴스1",
+     "published": "Mon, 07 Dec 2026 01:16:54 GMT",
+     "id": "N138"
+    },
+    {
+     "title": "전파탐지기 도입, 답안지 영구 보존‥재경부, 공공기관 채용 AI 부정행위 방지 지침 시행",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03ajVkSjRGWFNKVnU4bXRta2dNWTJOdVRzNkh2M2hqdVVwSW9jUnhsTVQyUnh3OTJkNEM2aE5aV0l2YjdUdWc5ODZYbXg0UElOM3JTaWpBTnNobl9SR20zUTRWUi1OcXEwOEQtLTNkbUhLU2My0gF0QVVfeXFMTnBsQWF3TUFqQjRwck1BWjFUNGJrTXlzekkyeENiSTBwdmlLYnhNQnIxX25tRVlkTnZaQXRLamt0WlhLZExrUEVEdkEwd0VHUFViSWcyQlNidnhneV91dHhVQjZmS2pZbjVfWlctRUlfNE9BaEY?oc=5",
+     "source": "MBC 뉴스",
+     "published": "Mon, 07 Dec 2026 08:00:41 GMT",
+     "id": "N139"
+    },
+    {
+     "title": "李 “정파적 선동·극단적 주장에 시간 허비 안 돼…내수 활성화 총력”",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82U2NTMGdwZV80ZzNaRjRGM082dEJJMGpMdjI2VkZSSHZMSzFrSW43c3pnNUh6ZE44dUI0ZWtQY1VMSHd6YlM5U3ZjWDA2a2tPT2x5dVFzOGUtM0ZjYUhsdE9aS0pnOXBDY1BPenE2bE1PZXpnTFRJ0gFmQVVfeXFMTjV4MV92ZkRqSjV2Z0tMU3htYUg3bVRoWEVHbUJZYUE2dXQ5Q29qMUFTMDZRbzczWmhYQUx0VS1VSTF1NzROYl9nUmNhdkZNckJjUm5zd1g3dFRCdXBnTzNDQUljTFFn?oc=5",
+     "source": "동아일보",
+     "published": "Tue, 08 Dec 2026 01:23:47 GMT",
+     "id": "N140"
+    },
+    {
+     "title": "‘대설’인데 전국에 겨울비…남부지방 천둥 동반 강한 비",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Bb1VyUzNXeEwwUnh0OTFhMEhFN2ZYb1dydnJQUnpLTnJLUXVHZVdqMnhyNGlxVFc5WDJOd2lSM1NCYXN2bTdlSTZZcUZ5aDFjMFIwT0Jxd3pDNGRhbW5XM0tUQlp0N3BvNEktSkFrcVZ3QQ?oc=5",
+     "source": "한겨레",
+     "published": "Sun, 06 Dec 2026 23:11:00 GMT",
+     "id": "N141"
+    },
+    {
+     "title": "차세대과학기술한림원 신입 회원 27명 선출… 평균 40.7세",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUmlSajg4MG1CZER6YWNnX0xOeFNQWHdkQkZPS2FSRVJmR1BlblN1eVozRVFxM0JSOW9UcldpOG42NGdvaHE3UVpQZlFwblRNR1kxNXQ2aUFRSXJIUHZUZUtBdlBXdW00VmRnOTQzelA5dDU2bW1XTEJfczVrcGU2RWVUNmdqU21EeXd6RNIBoAFBVV95cUxNN0hyeWo2Vzh6bTVuOEdGT1JKNG9lZlJ2akhYSTdSY1dvb2ZlVENNeHl2QklJVnBQUzlYNW5zSUtuS0g3cGFOYUNtWFp5ZDlBcFlTSVktaXZkMUtsLW0wMlk3ZmdHTV9fMDkzTjlKS0tFN2FOMHpucUxvT21iekpYWVdnYlJMOXJkNjEwSmNZWEpQMUJ3RFlBczl6a2VQMkRw?oc=5",
+     "source": "Chosunbiz",
+     "published": "Mon, 07 Dec 2026 03:00:00 GMT",
+     "id": "N142"
+    },
+    {
+     "title": "국화 두 송이 사이로 들려온 “반가워요” “안녕”···세종 흉기난동 중학교 첫 등굣길",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pMDV1Q0E2b0wwSFdFMHlVSGI5ZlNDbHZCajhoM1pUQkRXRFJOQlhOUjR0cWpXdVVBTWFuZ1R4b1phQTZZWUJZVnVCUkFZbFhGeUFISVdGdl9LZ9IBX0FVX3lxTE80ajgxR2xuU2c3eHVSQVhQbHZfVm9NbTJ2cjd1WTJ3QVoxV1JPOHYtRWlVR0Z2eTJNRE1HZV85RTl2d2FXbHFGMnR4ZEN2QXVoaVZ0TUpBbkZPcUR0MHd3?oc=5",
+     "source": "경향신문",
+     "published": "Mon, 07 Dec 2026 00:51:00 GMT",
+     "id": "N143"
+    },
+    {
+     "title": "대구 금호강 가천잠수교 통행 차단‥\"하천 수위 상승\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYbXg3YzJ2N1FYWjIzblB2T29hVDZsMlYzUTIxd3BnZ0NZNFVvZFE2VldVZklVU0VNc2Y5RkdPYmZnd0hoay0yc0xMak41TllmZGVwNlh5b3Fiem84RThac2xtZVFMT2hNQ3NVeXhWT2RDbHk3eHo00gF3QVVfeXFMTy1ORGVqTWtnd21JNDRrYlp2V1U1ZllTNVFnX0lRYVdFYnlMalRNcjlyTXNOWUtmSjZkb0dORVdXZHg4MjVnaGN2b3hfSFZGSTM1NEtpb3UtbmJJREt4YXplSDVEekRTdnFuSGhUaWRremxGRE05c2c?oc=5",
+     "source": "MBC 뉴스",
+     "published": "Mon, 07 Dec 2026 20:46:39 GMT",
+     "id": "N144"
+    },
+    {
+     "title": "국민의힘 “중앙지법 성명 감사…재판 재개 촉구”",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkSlhTZDY2QzY0R1h6TFQ3TXhreElPVnE4Rll5dDBxSUZEX2lLZElwbi1Ca29ueWUwWHZEeXNVWjRuOFVlb0ZKTExVODN0SGFPSUZNVGpPSzZRc0k?oc=5",
+     "source": "KBS 뉴스",
+     "published": "Tue, 08 Dec 2026 00:52:00 GMT",
+     "id": "N145"
+    },
+    {
+     "title": "경기 용인시 기흥구 건물서 불‥대응 1단계 발령",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iSTZJTE9ERm1UenBGeU9POXFIclpVSjJzQnpHT0d6eEhsZnc0Y1oweW8zMmpXNDdzZzlYVFljd2Z5cTdxYjhRVGZOMXV4a2MzZG9RNG9WX1ZrTTV0MWZnd19DYWNjZ1htXzBoNW1kdzg0UF91TDVB0gF3QVVfeXFMUHN2VEd2Q0NEU1pKMk53ZTVPQmhpcVYzd0w3QjFWcmpYMVVwTGNqUDJ2X2VOMVZFWHJuR2pVeHdZeVpmT001WW5MWG9yTW1wSzJCSmw2MVRiNDF1MXFBQ3E0MFlXQzBVSUh6a3FLTmRVYWFpdnlmd0E?oc=5",
+     "source": "MBC 뉴스",
+     "published": "Mon, 07 Dec 2026 13:30:21 GMT",
+     "id": "N146"
+    },
+    {
+     "title": "충남 논산천안고속도로서 차량 3대 추돌‥2명 사망",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kU1pjMlNHamFYVW9MeDN4bC1tSld0b2tYZlduMWdKM3JETHlmLW84c2MxMTFZUk1NYVMtOFkyR1JBbDlOOUFCSFhFTUxJQVN2bTdraUtxbFFiZWNyeUpkQVMtT0gzYUlCUXJEcjhHdjZZSHdsRXcw0gF3QVVfeXFMT28tWU42cXp4QUFGU1VDQmthdnNzSEVrUk1zRGdCeUllRFNqMkpVaExDZnp5LVhaXzFWU3FQT1hUQlJZcGFYcVNoaUIwbkpka0sxVS1EMzYwdnlRZkxQcUxMTVhSeFItaVZ3OThRMXduVDJHY2pidWc?oc=5",
+     "source": "MBC 뉴스",
+     "published": "Mon, 07 Dec 2026 16:50:50 GMT",
+     "id": "N147"
+    },
+    {
+     "title": "李, 청와대 관저 입주… 金여사 배웅 받으며 첫 출근",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbDdlcVlmYlVUelJDVUxtNDdxaWpKMGlfV2NINVdlcUNnSlZVUm4zbmVuYmxsTGM3WXlhVkhyZmFJSjE1ekZpbWNiU203aTZYSWIwb2ZWSW1WbmZNLVJHUzRCdnhMaG8zM0hGT1IzNjlDdWVFLWdyaVJEbkJ5TEYxcDNILUpZZnMyaWQ2QS1ZRzI?oc=5",
+     "source": "조선일보",
+     "published": "Mon, 07 Dec 2026 05:55:00 GMT",
+     "id": "N148"
+    },
+    {
+     "title": "이기인 \"제 단식 동력 삼아달라\"‥장동혁 \"함께 싸울 방법 고민\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sclBWV191WDVRQmtkV0QwUndOSHpvQkdYZ1pJSVJodUFfRVVRRU9jdllkXzhEdGVEdC1QY2xrWHlOS1FEdGZmbjlCM21YeHFDYmN4WXkwd3JsSkc2dU9TV1dxU2V1aGVOandpSjB4blNXRXJZLWNjetIBeEFVX3lxTE5FbmpySVFZM2VlM05DN1hkRGVCTTZxMW0zS3FmNm9ZZzdBT1puYXZfYUJINW03RzVPdl9GblhuYk5DbU9BalZ2SE5tSkRVV29jMWhxdUJmQ3FTSzE2SktETkVIQ2tVYjRtVHR3YnVCUXpTa1RjRlR1NA?oc=5",
+     "source": "MBC 뉴스",
+     "published": "Mon, 07 Dec 2026 09:19:44 GMT",
+     "id": "N149"
+    },
+    {
+     "title": "GTX만 3개 노선 들어선다고?…한꺼번에 호재 몰린 '이 동네'",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnY3cyeWx2Q2h5dkJnWUlBaGktSnZkWGQ4YTdaX05DOEhmSmZBZWc1ZE5XdUlQbGsyY0QwVUZ0U0JOS2dpQlFSOGFOR3BRM0dfVjJPemQxeThuUQ?oc=5",
+     "source": "한국경제",
+     "published": "Mon, 07 Dec 2026 08:45:02 GMT",
+     "id": "N150"
+    },
+    {
+     "title": "영화관 찾은 김혜경 여사 \"이용수·김복동 할머니 미소 밟혀\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yb1JiWHdzeU9odDRKRWJLcVd5U2F0djdOLVZCZEYzYmlQZVpBU3dNQTAzRXR3SzBoY2VRbC1UOVhVTmhrVDRLekphTkVROExGc20xamJ6WVVsM3dBbmpGLW43VzAxUEJUZUVmSmJpODc?oc=5",
+     "source": "연합인포맥스",
+     "published": "Mon, 07 Dec 2026 15:25:24 GMT",
+     "id": "N151"
+    },
+    {
+     "title": "10월 경상흑자 503억6천만달러…\"연간 5천억달러 가능\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbXlpeU1PLVRYTkxEVFhhUjdTbkRnUG8xRzJCWXV5c0lqQTYzN0NLY242ZnNEYlNWQzIxQkJKUWFXRlctcUVNcHcyR3RQMHJ5RWJ6QlpLWkF4S2dPd0xmTkdnY2p3MmtYc0N6YmZsWlpab0FKOXVqWENKQ0V6VHg5LURpbjJuY0ZhaVRwTW1vczlESU41UV9RMkFUelpzc000RC10cTA5SHlITkJuVjVmSHR5dmlOc09sZ1ExMnVTM1NhVzBGb1l0bDliLUp4T2lUWGVuejJ3?oc=5",
+     "source": "한국무역협회-KITA.NET",
+     "published": "Tue, 08 Dec 2026 00:43:14 GMT",
+     "id": "N152"
+    },
+    {
+     "title": "뚫릴 리 없단 믿음 깨졌다…AI발 보안 공포에 코인 투매",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ySGdVQXl2UEF6RHlfeHBEcVAxUWpGMWxaY0t0VWF6STRvd2lkRVh1ZzJoSklhNlJVc185NkFJdGhPY1pXVnVtZnhkbVpUVnJOUGhDeg?oc=5",
+     "source": "JTBC",
+     "published": "Mon, 07 Dec 2026 22:56:00 GMT",
+     "id": "N153"
+    },
+    {
+     "title": "美 빅테크 \"양자내성암호 도입해야\"… 삼성SDS, 9%대 ↑",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LWl9iOFdVcExvaUhpSVRaOU9Cd1VqTVVOSGRoSUFWSVZmWDM3WDdYaGZ1a1FGbGhQRnU2QkE1RGZFc0l1NmdHSmdIS3FaRXZzWkk5VmhPOUpiV1d0eFZCQjZNbi13eGxm0gFuQVVfeXFMTXFNTWkzaGpyYVJ4UGhxcGl0TGpzVHB2MG5kbUtRYkdHQkNtNHBIR1pSMUQ0VlRpemRzTHpDamt3MHhEclJqeWNLVkZ4LWFpVlhzNmNvN3JfYmJ4QXItVXZseGJ6SmpnX1U4NnRwcmc?oc=5",
+     "source": "머니투데이",
+     "published": "Mon, 07 Dec 2026 16:05:02 GMT",
+     "id": "N154"
+    },
+    {
+     "title": "젠슨 황 증언에도 남은 AI 칩 밀수 의혹…美 수출통제 시험대",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IX2NIbFQ5Skdjd1FvSmMzbzlBS3dGb1RyeDR0WXlBYWtSNWdNUm82SXhEemZxb2JKSlNmRDl1N3NpdXk2UTB5Y2FKWFFSWnFfdl8yUVRlVVNNczBrYXA2NTlSOHZVWk9QV3F1OTBWRTY?oc=5",
+     "source": "연합인포맥스",
+     "published": "Tue, 08 Dec 2026 00:38:25 GMT",
+     "id": "N155"
+    },
+    {
+     "title": "서울 집값 95주 만에 하락… 토허제 해제론 고개",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEhpT0lzREVKY3I1ZExBbVViWmtCNjAyR04zcWc4NUwyRU5aaWpfMlRkUmVNY2h6eW5CNlpmZUJFMHdZM1ZJblc2WlM3QU5Xd3lnMWxZUFBtQjVTSEFQNEFWTEpVMHhkSHR1eDR0eWJWZkVta1M1X3hNM1FLa0w4VlFmRS1SRHNp?oc=5",
+     "source": "조선일보",
+     "published": "Mon, 07 Dec 2026 15:32:00 GMT",
+     "id": "N156"
+    },
+    {
+     "title": "미국 야간 거래 첫날, 아시아 수요 예상치 2배 이상 몰려",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HU2hyeXFFeS1tRDJXeS1nNDdlaXlCXzdPQ2k4UUNhY1EzMDM2RTBrRUg2NFZIRms2QnAyTDIzMk9hNHkyTkxfZHlwa3lTZ1VwRUlpZXdXX2NUSmc?oc=5",
+     "source": "KBS 뉴스",
+     "published": "Tue, 08 Dec 2026 00:28:00 GMT",
+     "id": "N157"
+    },
+    {
+     "title": "[뉴욕증시-1보] 엔비디아發 불안에 테슬라 쇼크까지…필리 4% 급락",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91cG16VE9yb2MtdnVsRjhfcXFyX0ptUlFPbWNWVDV6RjlRTnE3bDBEQmI2RjhUR2g1QjBYdjlwNGI5eWVrVTcta2owbGtYVmhGMEVNbTFTNktKTFZfcTBtTW5MNkZoQjNIRGpmbVZXT3A?oc=5",
+     "source": "연합인포맥스",
+     "published": "Mon, 07 Dec 2026 21:07:48 GMT",
+     "id": "N158"
+    },
+    {
+     "title": "트럼프 압박·증시 불안에도…\"연준 연속 금리인상\" 전망 제기",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbGhKX0Y4ZVA1ZEE1VmR4eURLU2tRMkhqaHdFNEFRNWdCOUhncy1Ra2lneFhGU2Q0NGtyUVI0RkFFUk84bFVDcndzdF83VU1jTUNRbjhoeThmcHkxYS1WWE43QWVsc2VOS19jSnRHWkMtSTg4eThETmk4ZzFNaDBNbWJ5ZkpzSU9BUGV4MkowbHo5SUY4aHNXVlk5OV94NUZIS0Z0b2ZMbmdTZkVwWThhM3ZfVEF2c1VFNXcwbXNvN1NmNEtvSUo5WVk5UFhhME1CUnVDSjdn?oc=5",
+     "source": "한국무역협회-KITA.NET",
+     "published": "Mon, 07 Dec 2026 09:23:05 GMT",
+     "id": "N159"
+    },
+    {
+     "title": "원/달러 환율 1,314.4원‥장중 2년 2개월 만에 최저",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9udk9pRDZlbnlPamdYZFczOWNOVW1aS2UwZi15enBTV3BXaFBkUGdUelZFTFpJQnZTWTNyTHRjY3pyZmtRY2piQ2Qxb3MxSU1wRVF2MDRLQS0xWXNmbnRvbEswZnBrR2N4T1JOMUxzV1BObnpG0gF0QVVfeXFMUDVQbnZkMXVNZTlZR3NUUkM3QjkxWDhXRlItQWhhd1FuZDZZWlRPbmFEUWpmUHdXRFRQMlczOXRoTnBKVmt1Tk5KeXRmM0RwQi1MeXNyZ05uTFJIWnhlQWVZTl9ia1dxbWdBZjZfSk11YmsxRUo?oc=5",
+     "source": "MBC 뉴스",
+     "published": "Mon, 07 Dec 2026 08:09:11 GMT",
+     "id": "N160"
+    },
+    {
+     "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
+     "source": "YTN",
+     "published": "Mon, 07 Dec 2026 00:14:00 GMT",
+     "id": "N161"
+    }
+   ],
+   "world": [
+    {
+     "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+     "coverage": 6,
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY2VXRnZtUlpXUTVpNEphb1kxdFV4dnRJQmhXeG85eHVsY1l6M2kxa1MxTUhBOGkxNi1ES0UxblNXY1VXamppLU1qVElidkZIelBVQWNXend4LVRKbmt5QjRoVnozcFFiaVVsUHk2YWtNMTFpandDVGc3SngtSnNhQ2l6cUZ6R1Y0OXdBUQ?oc=5",
+     "source": "NPR",
+     "published": "Mon, 07 Dec 2026 15:38:13 GMT",
+     "id": "N162"
+    },
+    {
+     "title": "French billionaire Vincent Bolloré slapped inside courthouse",
+     "coverage": 6,
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPalgxNzRQQnJmX25MOHZySEFXRHRYY1dSWFpJRnRtTVJFY0gyUGpZMkdjLUdnVTB0cXJHM29HX0N1VmxoSUl0aDZFSi01WjVSME1ERUpweWtoUmxsUElhOG42U3NGUTdjNFJRU0NIUFZpejVkVTY0OERyX1pEeDlSUEZob3M?oc=5",
+     "source": "Financial Times",
+     "published": "Mon, 07 Dec 2026 14:48:34 GMT",
+     "id": "N163"
+    },
+    {
+     "title": "트럼프 “셧다운 발생하면 아시아·유럽서 미군 철수”…민주당 압박",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1odUdUeFpjRXpUZGZGSGp6eG1sanY0MVhiRWV4REdLdmIwOEs3MDVDTEczTlZmclBsQm9jdWFtdlJlQWpyRmZhUWNIb0E5Q2lzQ2F2ZnEzbkJvSDZrcHpNeVRNUWpCR3BnZXptVWllRQ?oc=5",
+     "source": "한겨레",
+     "published": "Mon, 07 Dec 2026 21:38:00 GMT",
+     "id": "N164"
+    },
+    {
+     "title": "‘실각’ 네타냐후, 트럼프도 손절하나 “통화 요청에 손사래”",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc2F3SnA0YnU2OTUxNnhSRUFNSnZfdzd0QnNyQUxuZE5jMmQzRi1OdUpCRUYzTEZiOVRvUkotMEJPRHd2V29aVVA5M2RsYnBHZFpRSzNVRERNQW5SNnVGT2FLaHllZUt4RW1EektQbkVkaFhjT0pXMjdjc0VkUnA0MldNY3RlRW5tMEktc21naEVLeHNTcWRBTlJsdUp5UQ?oc=5",
+     "source": "조선일보",
+     "published": "Mon, 07 Dec 2026 22:06:17 GMT",
+     "id": "N165"
+    },
+    {
+     "title": "젤렌스키 \"러, 전장서 약해져…르펜 대통령 되면 걱정\"(종합)",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MMHh4WWFxOUNkQnBYSW1oQml1dGFYU2JGUTVyYTE5M1lNNEJxTWMyclhDTG9wb1l6WV80LWJPQXhYaWZ4UVg2U2pZRndNWDBzcG1hNEhiVkxYQWPSAWBBVV95cUxNb2lVdjZBTjVZQlNDMUhrV3N0XzQ2MTJ5bjBvWmpXY2ZrMENrejdJcjlxb2hWUDZZSWJYbkxzNzN0UkdMc0c1ZDQ3NDg1ZlJhVUdsYTJyTUtrWGcyVm1RNkk?oc=5",
+     "source": "연합뉴스",
+     "published": "Mon, 07 Dec 2026 19:58:47 GMT",
+     "id": "N166"
+    },
+    {
+     "title": "뉴욕 지하철 중국계 이민자 폭행 사망‥10대 2명 살인 혐의 기소",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuRk9GOFZqRy1xNHBaV1RLMWl6YmEwZW5ObW8yR2pRYUZmcTlOVXlmR2xfc2lVR2NVSU90WllnemtZS1B2U2xvYjNuRG9ycXNpTWFicXh4WjVwY3BIQkNnTVRLajVENkZJX0R5aS1Ham85UThF0gF0QVVfeXFMT0FaRUN5VVBlSUtFNVVWYmU0YXpoRWNMT0RjM2hpQTVqaVlfa1JTSW1OSGYzMkZQVXlTaUJHM1g0ZlQ2eFhzbG5PcGJxNHNkRXNtdXRMS2ZJMlFUNkdaVU1oWm1jUWpZMXFYTm1fSW50ZW5JcjQ?oc=5",
+     "source": "MBC 뉴스",
+     "published": "Tue, 08 Dec 2026 00:42:35 GMT",
+     "id": "N167"
+    },
+    {
+     "title": "CSIS “G20서 미중 정상 북한 문제 논의 가능성”…중국 중재 역할 분석",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EcVhhbm9QVTJqT0JLeWd6bHoxbFdRa2VvM0pVRmV6MmN0QTU5U0UzdFFUN042cjJsTEp1OFl6UFhhWVNuaVZzVVpMUFc2c1YtUmMyMTNncU5lVE5jemR4TXhaTm44R0xuTjNGQVdidzBacW41ZTJFUdIBe0FVX3lxTE0xRDB5aWd2bWV0bUViYWItOFRIVnBuTXNRZzRaV2Q2YnhOTExhcDdjc2E5bFZoVjl0R1ZpelNNUEFVcW9Ncll6NDlacEplVWRSbm5rZHgzNVZVeWJUVlRJc0s5eGRwa1R4VGdvUHlkcDJKUENhZVJUUWdCOA?oc=5",
+     "source": "VOA 한국어 홈페이지",
+     "published": "Mon, 07 Dec 2026 20:08:07 GMT",
+     "id": "N168"
+    },
+    {
+     "title": "中 주하이 에어쇼, 스텔스기 띄우고 수출형 전투기 전면에",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wSmtqR3RsQnUtc1BiMWhpOEl6YW1rd0xUV3otNl9FVDl0WTJELU1fcnZBWWhzdV9VVkdVME9uUVUzamJBOTFpZGtOdGFKanlrYVJ3UHYtUnoyTE10?oc=5",
+     "source": "뉴스핌",
+     "published": "Mon, 07 Dec 2026 22:32:00 GMT",
+     "id": "N169"
+    },
+    {
+     "title": "“일본서 열사병 환자 속출”…중국 상하이는 봄꽃 피었다 [잇슈 키워드]",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhV0hjMGg5Q05zS3MtVzktRUtOeW82WnNuSGVBd3h5M2YzcFV3SDZ0dm5QZ0hfbTJJVm9TMlJTbC04Z0lTdGNrR2xLUWs3cFYxenVEczdVY0I2NGR0RkhCTlJhdWl2QQ?oc=5",
+     "source": "KBS 뉴스",
+     "published": "Mon, 07 Dec 2026 21:57:00 GMT",
+     "id": "N170"
+    },
+    {
+     "title": "밴스, F-16 추락에 \"대이란 전투 정당화할 수준은 아냐\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QcVVWaHlIMkZyTmRxM3JZQS02YjVFMnRJWmhwWjUwcEFfNDctQzdSN28ybTZ3WFQ3ZmhCbWRaODFYZVByaUg0TjdGNkFqVDctZHI1b1R1ZGlxYk1rYWxJa0Y3Zll4alU?oc=5",
+     "source": "연합뉴스TV",
+     "published": "Mon, 07 Dec 2026 20:48:00 GMT",
+     "id": "N171"
+    },
+    {
+     "title": "후티 반군, 사우디 ‘상징’ 정조준…이번은 리야드 최초 마천루 드론 공격",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPblN4T3dPOGNPaFJzUkVJM212bUxBR0JzcVRndWxVUmNoRUw0Z1AxM2c1VnEtclBPX3ZjSzVrYW5YOExuZG9hZFFoR0E2d2dGLUg5VHJGRjkwaDZRYlZuV3daNHZKbC1FUTlsR2dDU2M2SGE4OEpZSDIwc1FGMUNQVzdR?oc=5",
+     "source": "한겨레",
+     "published": "Mon, 07 Dec 2026 15:38:00 GMT",
+     "id": "N172"
+    },
+    {
+     "title": "주중대사관 고위관계자, 中 '비핵화 침묵'에 \"입장 변화 추측은 무리\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FQzFkRkRrcWRMbWM4WnVRaU5YNVZvS3FnX1drclRsaU5lZ3ZISFpTeGh6Z0RjUE1lNmFtLWJlVWl6RzdPWDBETFJ4Y0lLU1ctSjM4QmtXT3dLVngxNlE?oc=5",
+     "source": "뉴스1",
+     "published": "Mon, 07 Dec 2026 05:03:36 GMT",
+     "id": "N173"
+    },
+    {
+     "title": "10년간 美상원 이끈 척 슈머 “2028년 정계은퇴” 세대교체 신호탄",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8ySFRnVEpjQndQM3NTX2doM0hXQ0Y1c29La1BmVHdvSGpMSW0wTE5IVjlDNXlXSFdzODYyUUVkMzNjLXJJdDV1OS1rUEVaQUExZDZaSXBlbHZzNDBrbmhhNlVsa2dKc0xPb1MxY1BMb2pvYVXSAWZBVV95cUxNQnJFblJURmlOc2RxaTNCVlAzVGdITnJnXzMyWnNNU0pSbkVBd2RaZFdveW53b0hQQzdud0hWNlNuOUt3S085ZGtiWGhwa29ndURraldWaFF4b3otT3JGY1I0cTFzZ3c?oc=5",
+     "source": "동아일보",
+     "published": "Mon, 07 Dec 2026 19:30:00 GMT",
+     "id": "N174"
+    },
+    {
+     "title": "中외교부, '日 전철역 살인사건' 일주일만에 유감 표명",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wRk9HSTZfbWxIZ3dOZVFZU1JWRlZxZWhPTEh0OWthS0VTb0NBazJUSkhYQ3BkU3NIZFhMSjBYU01iSVBGUTh6a0JLMk9raHVBYk8tY1B2Y24wS1nSAWBBVV95cUxOTjdEZy1vVHpNYWl5d2J4Y2plTzZNT3lMVmVQOXFDYml6OTROeWk2MFU1OU1CRUV4dTBFWHE4TUd0TGZERy04QVBGWlc4dnBMa0hTdzE1RUlObGJabWVmcjc?oc=5",
+     "source": "연합뉴스",
+     "published": "Mon, 07 Dec 2026 08:20:33 GMT",
+     "id": "N175"
+    },
+    {
+     "title": "“미 중부사령관, ’승리 시나리오’ 수립 지시…이란전 전략 부재“",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kYkRrOWthZFFHZExqVnNlbUdGdGJaeGJYZGNHSXJRYVhFZDJuNlRUR3p6VXBiUWtGWDYwbFZ3N2RDQ2RIbzBjQ2FMdGExQy1DTGpYaEYtd0hjWFVUTnBmRnFlcE8zLWM?oc=5",
+     "source": "연합뉴스TV",
+     "published": "Tue, 08 Dec 2026 00:35:00 GMT",
+     "id": "N176"
+    },
+    {
+     "title": "트럼프, 진주만 공습 85주년 추모일에 \"절대 잊지 않겠다\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aQ1pGWnJaMEMxQ3ozZEh6OXF3c2N1Mk42WVI2RlRKRVpDRHJuVXAtdUhFNkFVemEzM1BMVXRIZmdUN1JWSTZUYTQxQ3RpMFRvZFRrS1pOUUFmQTI1b1NlMzNuTld6YkhpTUVvYmcxRnY4aDA10gF0QVVfeXFMUEI1dlM1REZHZXBVR2ZKalhjNy03NTd1bVZDX3NXdUNoS1Qxa3pXZmNtaTduZ2F0V0U3NTNHc1ZJVkE1UDc3ZlhtVTFqaV9aUERCWDl0d1pTNmFYQ0RyZndxZ2Q2aVB6RUZ2bnE2X1dQRFAtcU4?oc=5",
+     "source": "MBC 뉴스",
+     "published": "Tue, 08 Dec 2026 00:13:37 GMT",
+     "id": "N177"
+    },
+    {
+     "title": "가자지구 공습 이후 아파트 잔해에 모여 있는 팔레스타인 주민들",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yWVM4QjVXaGRtT21RS2c0ellRdmpQRE5uQWtTM1pycTBTLWg1S2c1T0VpNUN5ZzVWR0ZCMmZDRG0yWFVybmZSbmRyTUhUV3JLOUZsWlp5M3VOeHNtZ3lHamhEZU1iRHpEYXIxbXV3?oc=5",
+     "source": "국제뉴스",
+     "published": "Mon, 07 Dec 2026 16:36:47 GMT",
+     "id": "N178"
+    },
+    {
+     "title": "CIA \"우크라 전쟁, 올겨울 종전 어려워\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU3o5TS1PSzN1MlZQbXBMOE5ZSk5mTnR3UkNtek45TF9rT0U3MjB6Vm5nQll4elpuX09OUDI2Z3kwMXAyckI3WV84cmc3bUxDV0Jwbkh1d2dXQ1RwRzFDRGludGJlbnVfRWZPUkt5WmQ1Nkx3dnpMVGxwbmw5SWlCbkd0a0Y?oc=5",
+     "source": "조선일보",
+     "published": "Mon, 07 Dec 2026 15:44:00 GMT",
+     "id": "N179"
+    },
+    {
+     "title": "대담한 갱단들…마약왕 구하려 볼리비아 병원 급습",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CWTBiVDcyU2pWTUQ3bVdWRm1vc0RMNjl6cnRJNzFkM2p6b2lFZDBQZ2JtMXhBTzgzcjc2dFB3S3Q0d05NZUNlRy1TR0NrRl96dVFSU2hJTVZJOTTSAWBBVV95cUxPU05YNFBGVnV0dkJkSjBLSUJ6WmtfVkVmNmlIYzF0RHFpZlZzZUZNTzhTblpub3g0Vmc0NFZjTXBJdjEtWVREZmF6R052SnYxNkt6ajBucDd3N0ltenY5ejM?oc=5",
+     "source": "연합뉴스",
+     "published": "Mon, 07 Dec 2026 20:43:15 GMT",
+     "id": "N180"
+    },
+    {
+     "title": "美, 군기지 총기난사범 81년만에 총살형… 사형 찬반논란 재점화",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pTS1yTmMyY2hxbWdrcnZvY1BiaTVsTGF6N0FIbHdvdWU0Sklya2sweHhzTi1aaU12T01PSy05VGNubkVQRWpvZzRpYmVjQnBldEpjTEF3RHJMYVR3b1VleE4zbVFHTTJpQmhWSVpxRVl2dlnSAWZBVV95cUxNbnQwcVJTa0txUk5QdmR4NDVRalhUYkhNdUFDMDUyd1BxdzRIYm9uVXJMelNWR001M2VhOVozaWg0TzQyUE1mZzZGZ24yejZ2V2E4U2RwSXJjLUJkdGNvNXRYRDVLaGc?oc=5",
+     "source": "동아일보",
+     "published": "Sun, 06 Dec 2026 19:30:00 GMT",
+     "id": "N181"
+    },
+    {
+     "title": "미군 “오만만서 ’이란 봉쇄 위반’ 유조선 1척 무력화“",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZm1KMUkyUnVNR0h2TGc2emlpanJWZXNZaFJtYTdnaEpwc0hrRk43WEpyemwzZ0lvb2d6N1Q0UHc5YVYxbk1pZFlCRzRmV0Fhc3dxelVmYm5KTWVHLVY3ZlJvMjU0Y3M?oc=5",
+     "source": "연합뉴스TV",
+     "published": "Sun, 06 Dec 2026 20:40:00 GMT",
+     "id": "N182"
+    },
+    {
+     "title": "이란 외무 \"미국 공격 불구 외교의 문 열려 있어\"",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rOEJZdDdYdkFydjlfNURrSmpzZHJQMFA2UzhzSGdSeHZGNTVPa0h2bnRLakowaDcyYWkwajFpU1d6Q3cyckZNRUJ3SXRQVnhyaHc4UW5lMUtNT2FjR1Izd2F0Q3Bac0VRMmNGYThyWExhczEz0gF0QVVfeXFMTUtwM05pam9pWE04LWtIbnYtSTBkNllkRzdlRTVoWFZzZ05BZ0tuaW5pR29iTW45ZkNxMEdvN2dWcE81QWhKQ2VnaC1GczVoTlVaaXlGV3RTX3ljZWx5bHdGMTNtZTYycWFucnNiblJFMVNGaHY?oc=5",
+     "source": "MBC 뉴스",
+     "published": "Mon, 07 Dec 2026 06:09:36 GMT",
+     "id": "N183"
+    },
+    {
+     "title": "Charges against 17-year-old in subway attack of NYC chef upgraded to murder",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNDBGRHBCQW9rdlZoV0h3OHFQQ1BpeE5mVmNYQ1g2Qk5nWTRWVUJOX2NKOHJSY2xkejh5WVFhaTRxdXUwTFZnSFZ2MU5GbktSNS1oWGh1WXpOZ0huQmF0Mm5IY1ozYmtjQ3ZoSzR5RURweHJ0b2FlM3laQm05Z1lwSkxBRm13M0UzWnNMZXN2UGt1bXZVYnM0ekdlRXUtX3JlMEtJUFg3dWg2ZGdIRGxwOQ?oc=5",
+     "source": "NBC News",
+     "published": "Mon, 07 Dec 2026 23:52:07 GMT",
+     "id": "N184"
+    },
+    {
+     "title": "Trump warns Democrats against a shutdown",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGdQSU5RSEM0SHV0WFpiQnZibzJLUUhIVU93SXV5d20xZkd4TU16ZEVGUlg4SzZJRzZ2VjIzTEdUbUk3RVNYbWdLTExPY0U4UmVnS3V2TnZ4WkNGWEd6SmsxNnd0Ym42RlVuQXZVdTFwMlE2V2tsZFR0ckdSdnZpSTFMTGc5SGZNS1NvdXhVTmZDNnY3eGk1a3JZY20?oc=5",
+     "source": "Politico",
+     "published": "Tue, 08 Dec 2026 00:50:10 GMT",
+     "id": "N185"
+    },
+    {
+     "title": "White House uses $300m in settlement funds for Trump's DC projects",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqUVZuMU9MeW5fY21Jdl96QUVZR1VuV0FsZWVoTjFTUzc3cnNiT01Dc2EzckctV1EwNmYwUGdTU3YzRkY1S1puT1dpOEdFQmlZRjdnVDRPMlhjLUE?oc=5",
+     "source": "BBC",
+     "published": "Mon, 07 Dec 2026 20:59:09 GMT",
+     "id": "N186"
+    },
+    {
+     "title": "Trump will attend Kennedy Center Honors, White House confirms",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3B3SFA0NHVCZWNGakE4RmJSUlUyLU9hYkhYNWtxUllzeDBCWHhsbE1lRmJqSGhpYkIxdENTMEdyMFVzSmpCeGkyTlhKRm16N2VpTEF3OThkVk41TklHNEljdC1aN2pxVFV3cHRNNFNZUEhpckNzRTh3aEZzZnhEZ0N3SXJaSGM4TG5wZjY1aGNaRnBUV1B1ZWxVSnJoeHZHRlpQcEZLQWxtREJqWDZhckN3?oc=5",
+     "source": "The Washington Post",
+     "published": "Mon, 07 Dec 2026 23:10:32 GMT",
+     "id": "N187"
+    },
+    {
+     "title": "Congress strikes long-elusive deal on air safety overhaul",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbXp5WnpGX3lvLXQwTTFZd3pqV1Bsd0Y1ZFRyT2xtUHNFRDE0WFNJai1HNEppcHZFQ2tPU21odVVYRlUxMjk3S2oyNE02UXYyT2pmRXE2aUQtV051QzZmQnN6TWNxNklMZEpacmF4bHFSYks5UndUbDNDbnZPN0MxcFIzN1U1NlZnQnZHbktUZTRpRjlBbHc?oc=5",
+     "source": "Politico",
+     "published": "Mon, 07 Dec 2026 16:34:11 GMT",
+     "id": "N188"
+    },
+    {
+     "title": "Pilot Who Dropped Leaflets Over Cuba Is Hiding in the Everglades",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWI1YmRNWG1JQzVIYXVUMS1yYUdYeklqTDEtdlhNYlNxbGlZMHVYTnFoUGRnRldYYVV6Wk9LNHBaVVBxazd5dDhUWDMzWjBfNk0yR0U1bWUzZFJyNkxjZnhMUThMNlNqMm5tclJUN3NzTzFxamxqd0NqMzYxckhYTlh6bWNyOHNFekxqV0ZB?oc=5",
+     "source": "The New York Times",
+     "published": "Mon, 07 Dec 2026 21:04:44 GMT",
+     "id": "N189"
+    },
+    {
+     "title": "Hochul wants to raise taxes. Mamdani’s allies say she isn’t going far enough.",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbk1peVlNWHYxUXRCeWpIUEVCandldVBRSWJsUVllX25qMVhMbldyejRLWFItaXRwV0VwUUFGdHBBM0thRlczYnd0U0ZhU054Q19kdm83ckpKVzE2XzhSTkpZOUhpbkptZnVvVHVhU0JFdEJMdmFiZkdEdkJ1eGNkYzlzT055Nm9UUXR2c0lVNXhFdjEwQkFZeFlIdHpiWGw1aTJzaXRMNUt0ME1rODNza3E4NkZPOFVrdk9LVXFNdWY?oc=5",
+     "source": "Politico",
+     "published": "Mon, 07 Dec 2026 22:38:00 GMT",
+     "id": "N190"
+    },
+    {
+     "title": "Scores of Arkansas Lawyers With Altered Bar Results Will Lose Licenses",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDllREFnb0ZES3R4ZzQzUDFSVVZERndWS2RNaGRudmRCb0hrYlVxRUtKbU1IU2ZDR3hsVWRTQmVEUmQ5V2NZbE1RT0tJYjBZUzByYi02WFluOFhtRDhwbC1scXJCdTZjMFJsSUNGUnUzZzQ3YWhKWXRKNHJaX3I1Y3lZWjdKVHVFaTdSaVEtTUMwZkJhRXl4UTZn?oc=5",
+     "source": "The New York Times",
+     "published": "Mon, 07 Dec 2026 20:07:47 GMT",
+     "id": "N191"
+    },
+    {
+     "title": "Schumer succession jockeying begins: From the Politics Desk",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0tMQ25Lc2RtdjlaWTBlam9wa0N5OGhWX1M3am1xa1RfMktPaFZRc29scldqbzJhZmJ3emU2bzVERzZYVkZ6Q0VCSXhoRXZhcS1yNnFCZzZFSHRoV2ZfcEtJVEo5SUNDOElfTXR1NUc0dWNFMEI2UU5Va1ZLZHExdjFINmp4WjFIUUtWanV0OC04ZEdlZXZlbUxHeEhudEViV1NZRjE3eTBOMUE?oc=5",
+     "source": "NBC News",
+     "published": "Mon, 07 Dec 2026 23:00:00 GMT",
+     "id": "N192"
+    },
+    {
+     "title": "Pete Hegseth Got the Horrifying Spectacle He Wanted With Nidal Hasan’s Execution",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbllrdlBqZGJLSTFfTFllNVhscTBBQk9OSzVMQURKOUh5WmZjR2dpanNrbkl2Z0ZaVjNrN3lOTXkwNTNhU1Z6WnBuaEtSSHU2aTZVaWkyX0p6bFVyWTJYQ0dXUGNZNmFXMVpLODNHdF9qU1lGRUcwcy1NT3U3SmI2aTZVdEY1YWRwaWhTbUNFd3h1QjF2QXJ3Wg?oc=5",
+     "source": "Slate",
+     "published": "Mon, 07 Dec 2026 19:41:00 GMT",
+     "id": "N193"
+    },
+    {
+     "title": "Israel's Eisenkot seeks to expand support after announcing new government",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkk3c3YxR2tDb3pfcmc1T214MjRETzVXa3pSbVZnckRuSVBpM3FmLUdVYmdlUDJxT0RUYWNqejQxampORU1hRE5DTVQ2dnBzT1R2RTJUdFRQcTFOUGNpSmxVNGFmdExEcU83aEU5ZDVPeUhRUUlXbTd5cXFCb2R2Uy1YZmFmbk1TQXQ3UnBtZHBlZElRRkxkN05McjJNUmhzWmxRWV9XdUVLTWVJZTlmUUEwREZpWU9QXzZ1OUJkTmo?oc=5",
+     "source": "Reuters",
+     "published": "Mon, 07 Dec 2026 20:01:00 GMT",
+     "id": "N194"
+    },
+    {
+     "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0dSUkFVQTcwMUpaTkVtYmdaUkkwYV9EVHBZeHc5M3ZxY3FXM2N3cXVtU1FvdzlIV1ZlUE9YSkZValpLNHNQR3A5Q01DUkd1akYwbFhaeE9JV1F1RmpTYk03NU5uZ2IydDczczJtU2c0SXhCdFJYdlp4QTcxbkZJejNaUlJyWngyTWRwU2JiUDhLa2ViWTlBTGk3S3lNRnpPQlp3ZEdXbmpLVGPSAbABQVVfeXFMUGdBMWZuXzc0bGs4M2RZdHAxbkg1VlBhc1VxRWM3QzlVVEltNjUtREpiRHlzYUQwUENYd3gycjVndTVMSDFaUElLOEdQeG9zME9mWVBoZmRLeC13LWpMSnlYblNWYXA2QzZiYlcydzZFT05vNHY1OFVsT3UwUWhPT2pJQ1lSMnBicW1qclRmV3FJbmRUb19HYTJvek1YZ2Q2SGJjenpUMkx4S3dEeFoxNW4?oc=5",
+     "source": "Al Jazeera",
+     "published": "Mon, 07 Dec 2026 14:21:02 GMT",
+     "id": "N195"
+    },
+    {
+     "title": "'The Ring' Star Questioned Jensen Huang During Nvidia Hearing",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkhwcWhfc0I0d2t5YVI3c3BaQlhSWDVxUy1qLUNpbTdtMy1tcUVLMVRoS25VbXdjZUJsdElmYjBDZ0t6Qy1GbHVkTFUwcVQzV3NjdFV0QVYteTZHVjZKZXMtOUQyNFR4ZlRQcjJfSGhfdndBeklCRGQ2djBFN0J4N3BIZUNvM1RkaktVc0g4VmNBQVJVYzZFLUtIN3RuVGc?oc=5",
+     "source": "Variety",
+     "published": "Mon, 07 Dec 2026 23:17:00 GMT",
+     "id": "N196"
+    },
+    {
+     "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5",
+     "source": "NBC News",
+     "published": "Mon, 07 Dec 2026 23:33:13 GMT",
+     "id": "N197"
+    },
+    {
+     "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOenpGR2cyMHA4eGI1Y2FXY0Rzb1F6WF9QdExzZWIzeFdmeXh2V3lBMzlnb3RWT0ZUdUZNME9UUWhvWVg2REF2UHA2MWduTHcxM1RRal9fb2hsNDdmVHhybzFGREVJVE9MakxlS3lIYmh2aVZKcFJsV01BRXRTbDZwYnJiOU5yVHJNNkRMQ2MyNnRsOWhVZGtlaUZQR0JfZjNYdHlrY3hGTE9IY2JPU0hCUldpemFJZw?oc=5",
+     "source": "Ars Technica",
+     "published": "Mon, 07 Dec 2026 22:07:54 GMT",
+     "id": "N198"
+    },
+    {
+     "title": "The New York Times is buying Letterboxd for $330 million",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVFEdU1rTVgxd0VDd0t2RXlidnJZNGhNNFFvUlFfclZRQWVsSWkySHBlZjlxZHkyVkxLUjZRR2dvQ0hZX3ZxLV9Wd2dYZHk0V2lkVHB3cnFEOWc1MWxqYXVvby10aGQwSDhLX19oc3JVTG9VRVFmTnctS1U1S3BKLWRJUjVmUGNqbTBXVw?oc=5",
+     "source": "The Verge",
+     "published": "Mon, 07 Dec 2026 13:38:39 GMT",
+     "id": "N199"
+    },
+    {
+     "title": "Xbox now lets you sign in with a Google or Apple account",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXJONFpGaG1JYzJWV2prY01sczl5UDFQS1hvV19jSDVkX2oyVlNpTWRIb3dFY1ZKOFM5NHdHVFVZRlAtajAtRjJMa0dVSXdjRnRPV1RpVXQ1ckZXYUJPX2podHQzY0pLNnNMR3lfemRCRlNSYXQ3UE1iVzF6c3pZZ3NzbEkzUQ?oc=5",
+     "source": "The Verge",
+     "published": "Mon, 07 Dec 2026 17:57:56 GMT",
+     "id": "N200"
+    },
+    {
+     "title": "Google rolling out big Fitbit Edge December 2026 update",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tOGlEQ2FZeW4zak9OUF9lTFltWFhjWWNrVEFvQThrZzk4dzA0QTg0eWtBQUdxMFFVcXFGODNuZ21oY0lWeE9IUW9ubFBsVFA1TkwwSk5sc29fOEZ6RW5xX0ZBZ1hKWlhFbVZCcjRtOA?oc=5",
+     "source": "9to5Google",
+     "published": "Mon, 07 Dec 2026 18:10:00 GMT",
+     "id": "N201"
+    },
+    {
+     "title": "Why has Israel’s Eisenkot not named members of his government?",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdlNfdVdJWTZVTm84cEs4UmY4Q2pINHJZLWR3Ty1NZkkwVjJ4cFpZZFVidmxMSERsQTViRnhlaURoNTVWOEMwbklZVHducnFQMlV5UDVDTlZMbVJYdWtuNTh3bjhXOWxDSGgwVlpaR3hKMzlpMGRtQTZILVJmS1JKRW1EbzZxZExESUhkQ0QtWmE2QVpqLTlwOWZLdmpxMkhMdndR0gGoAUFVX3lxTE1LSmUwTDV2bk1FdnMwSmIzY0d2Vjl3M20tMEVQaHB0QXVyenh1Nzl6czI2akNiYTlQcUFXcDZfeWZrSmZuSEYxRHM3WUpPWWVocmsycE5PVFRfcGNiMGJ3d1pKWnVUUWVsNl9EYk5ZWDc5YWtoQXNYTmhic0tOM21UU3ZTS1d3VGVudDNCY0tHdl9COFlNQW5nX1B3ODR0d19RSi1mQUdSRA?oc=5",
+     "source": "Al Jazeera",
+     "published": "Mon, 07 Dec 2026 14:08:47 GMT",
+     "id": "N202"
+    },
+    {
+     "title": "More than 100 states sign declaration to uphold rules of war amid rising global violations",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGRCZ0Njc3JnUWEtZWpocng0SllVSG1CaVdoS2NnUXpUSlJReUtkVUl1NEYwTjFZajMxYW01U0h3RVktajQxUEpkSnJkQ1RZMklZRmZ5UlFlUEg3dmp4YUFGWFNTQi1iS3JjSlFkNHl2Z0NTbFpCZEpQSUFOSUdfdE04THBtRENiQ0kyS3ZlLUl2MFdIcDRuQjNQZUg2U0xqMVR1cUl0bWRtRk5qczdUbzN0bEQyZ2FaRUpWVUJPNHVuUQ?oc=5",
+     "source": "Reuters",
+     "published": "Mon, 07 Dec 2026 18:53:45 GMT",
+     "id": "N203"
+    },
+    {
+     "title": "AI could break Nato’s encryption sooner than feared, chief warns",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcHBPUUZCU3M4Y0RIaGV3OFkxZldmNGIzS3dHNzdaS2FPR1NIT2V5U2FxSUVzOFRjbFdGT3lNUk91T3ktYVEwaEFYRkQ4Zzk1MVZqRWRnc2VBUXY1STN0cEdQVmt3NHFSaW40OW15Wm5taFI1VkkxemY0Z2Z2SG5UcFI1Mko?oc=5",
+     "source": "Financial Times",
+     "published": "Mon, 07 Dec 2026 16:00:14 GMT",
+     "id": "N204"
+    },
+    {
+     "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWNRRUVudXFDcUhKYWpIR29MblJsemxsRHFaZi1QSTJlQXlxQ0NDNmp5UDhqb0hHN2dWVl91SUhQTmc5NzRwSXJBRGU2SGhJclZaV0ZVQV9pZHBXMnRxWDloQy1TcDhBY0NwdDlJUk5veGV6OFNZdXdPNXpwLVYxYWVyaEdvc3RuMzhnczludFllQQ?oc=5",
+     "source": "The New York Times",
+     "published": "Mon, 07 Dec 2026 21:10:20 GMT",
+     "id": "N205"
+    },
+    {
+     "title": "Exclusive • How Gaza became the world's largest tent city",
+     "coverage": 5,
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNWJWVHppdFZjaXZCNDQ5a00wd1E0NTBjcHVJTlpTTE1PVFRhOUVYcFNER1JBQXNrM2V6QnhjNm1XNUo5SGoza3IyTElXSUd0UnF0a3hyelJHdUdtVjhickxRdS1RVGc2Mm93bkRLdHRoVzVmQndvOG1KbTRYeEVETXI5YllVZ3lUejlKUHV6QldraFItNE83TkNiNTFiWkpEekR2Uk9oVldWVWhJTnpRLXhxZmRKdVd2TTYtbGt1d2pVcmdZMndoY2lkR3JOSERrTUhkMngtVTlyN254cVN3cUpTMnhEaFRLV3BBTEo5alJuNlJGUURWVzBkNS1OVEphSU9jdUV3?oc=5",
+     "source": "Haaretz",
+     "published": "Mon, 07 Dec 2026 13:49:00 GMT",
+     "id": "N206"
+    }
+   ]
+  }
+ },
+ "analysis": {
+  "ai": false,
+  "headline": "코스피 -1.03% · 코스닥 -1.86% · S&P 500 -1.02%",
+  "market_overview": "코스피 -1.03%, 코스닥 -1.86%, S&P 500 -1.02%, 나스닥 -1.49%. (AI 분석이 꺼져 있어 수치만 표시합니다.)",
+  "index_notes": [
+   {
+    "symbol": "^KQ11",
+    "reason": "코스피·코스닥 동반 약세 출발...반도체주 내림세",
+    "news_ids": [
+     "N1",
+     "N2"
+    ]
+   },
+   {
+    "symbol": "^N225",
+    "reason": "日 증시, 美 기술주 약세 여파에 1% 안팎 하락",
+    "news_ids": [
+     "N6",
+     "N7"
+    ]
+   }
+  ],
+  "movers": [
+   {
+    "symbol": "373220.KS",
+    "confidence": "-",
+    "reason": "관련 뉴스: LG에너지솔루션 \"사이버공격으로 중단된 생산시설 15곳 중 13곳 재개\"",
+    "news_ids": [
+     "N11",
+     "N12",
+     "N13"
+    ]
+   },
+   {
+    "symbol": "NVDA",
+    "confidence": "-",
+    "reason": "관련 뉴스: \"엔비디아, 2020년 中과 비밀 합의…핵심 기술 미국 이전 금지\"",
+    "news_ids": [
+     "N16",
+     "N17",
+     "N18"
+    ]
+   },
+   {
+    "symbol": "MSFT",
+    "confidence": "-",
+    "reason": "관련 뉴스: 마이크로소프트, 코파일럿 코워크와 코드에 주간 사용 한도 적용",
+    "news_ids": [
+     "N21",
+     "N22",
+     "N23"
+    ]
+   },
+   {
+    "symbol": "TSLA",
+    "confidence": "-",
+    "reason": "관련 뉴스: 테슬라·스페이스X 합병 무산…테슬라 향후 주가는?",
+    "news_ids": [
+     "N26",
+     "N27",
+     "N28"
+    ]
+   },
+   {
+    "symbol": "001527",
+    "confidence": "-",
+    "reason": "관련 뉴스: [MK시그널] 에스피지, 로봇용 정밀감속기 및 액추에이터 양산 가속화 기대감 등에 주가 상승세... MK시그널 추천 후 상승률 35.05% 기록",
+    "news_ids": [
+     "N31",
+     "N32",
+     "N33"
+    ]
+   },
+   {
+    "symbol": "465770",
+    "confidence": "-",
+    "reason": "관련 뉴스: 특징주, STX그린로지스-해운 테마 상승세에 28.75% ↑",
+    "news_ids": [
+     "N36",
+     "N37",
+     "N38"
+    ]
+   },
+   {
+    "symbol": "007860",
+    "confidence": "-",
+    "reason": "관련 뉴스: 화성시인재육성재단 화성시립서연이음터도서관 제19회 도서관 장애인서비스 우수사례 공모 장려상 수상",
+    "news_ids": [
+     "N39",
+     "N40",
+     "N41"
+    ]
+   },
+   {
+    "symbol": "128940",
+    "confidence": "-",
+    "reason": "관련 뉴스: 올해 두 번 수장 바뀌는 한미약품…대표 공백에 북경한미 숙제 산적 |",
+    "news_ids": [
+     "N44",
+     "N45",
+     "N46"
+    ]
+   },
+   {
+    "symbol": "008930",
+    "confidence": "-",
+    "reason": "관련 뉴스: 9개월 만의 대표 퇴진…한미약품·한미사이언스 8~9% 급락[핫종목]",
+    "news_ids": [
+     "N49",
+     "N50",
+     "N51"
+    ]
+   },
+   {
+    "symbol": "180640",
+    "confidence": "-",
+    "reason": "관련 뉴스: 한진家 핵심 지분 500억에 경매로…호반, 이번에도 베팅할까[마켓인]",
+    "news_ids": [
+     "N54",
+     "N55",
+     "N56"
+    ]
+   },
+   {
+    "symbol": "438700",
+    "confidence": "-",
+    "reason": "관련 뉴스: 버넥트 주가, 상한가... 무슨 회사길래?",
+    "news_ids": [
+     "N59",
+     "N60",
+     "N61"
+    ]
+   },
+   {
+    "symbol": "402030",
+    "confidence": "-",
+    "reason": "관련 뉴스: [특징주] AI 에이전트 관련주 일제히 강세… 코난테크놀로지·인스피언 ‘上’",
+    "news_ids": [
+     "N62",
+     "N63",
+     "N64"
+    ]
+   },
+   {
+    "symbol": "465480",
+    "confidence": "-",
+    "reason": "관련 뉴스: [특징주] AI 에이전트 관련주 일제히 강세… 코난테크놀로지·인스피언 ‘上’",
+    "news_ids": [
+     "N67",
+     "N68",
+     "N69"
+    ]
+   },
+   {
+    "symbol": "950160",
+    "confidence": "-",
+    "reason": "관련 뉴스: 코오롱티슈진 ‘TG-C’ 두 번째 美 3상도 미충족…전문가 \"임상 다시해야\"",
+    "news_ids": [
+     "N72",
+     "N73",
+     "N74"
+    ]
+   },
+   {
+    "symbol": "206560",
+    "confidence": "-",
+    "reason": "관련 뉴스: 덱스터스튜디오, VFX 기술력 기반 IP 사업 확장…中 애니메이션 시장 공략",
+    "news_ids": [
+     "N77",
+     "N78",
+     "N79"
+    ]
+   },
+   {
+    "symbol": "060900",
+    "confidence": "-",
+    "reason": "관련 뉴스: 기획 ❙ AI 에이전트 시대, 한국교회의 미래 전략",
+    "news_ids": [
+     "N82",
+     "N83",
+     "N84"
+    ]
+   },
+   {
+    "symbol": "AGXI",
+    "confidence": "-",
+    "reason": "관련 뉴스: symbol__ Stock Quote Price and Forecast",
+    "news_ids": [
+     "N87",
+     "N88",
+     "N89"
+    ]
+   },
+   {
+    "symbol": "MOD",
+    "confidence": "-",
+    "reason": "관련 뉴스: Modexus' Earnings Linearity Beats Industry: Should You Buy MOD Stock?",
+    "news_ids": [
+     "N92",
+     "N93",
+     "N94"
+    ]
+   },
+   {
+    "symbol": "BLSH",
+    "confidence": "-",
+    "reason": "관련 뉴스: BLSH Jan 2029 10.000 call (BLSH290119C00010000) Stock Price, News, Quote & History",
+    "news_ids": [
+     "N97",
+     "N98",
+     "N99"
+    ]
+   },
+   {
+    "symbol": "BHF",
+    "confidence": "-",
+    "reason": "관련 뉴스: Brighthouse Financial (BHF) Deal Collapse Raises The Question As Fair Value Stays In View",
+    "news_ids": [
+     "N102",
+     "N103",
+     "N104"
+    ]
+   },
+   {
+    "symbol": "XE",
+    "confidence": "-",
+    "reason": "관련 뉴스: X-Energy (Nasdaq:XE) - Stock Analysis",
+    "news_ids": [
+     "N107",
+     "N108",
+     "N109"
+    ]
+   },
+   {
+    "symbol": "PBLS",
+    "confidence": "-",
+    "reason": "관련 뉴스: Parabilis Medicines (NASDAQ:PBLS) Stock Falls 10% - Time to Sell?",
+    "news_ids": [
+     "N112",
+     "N113",
+     "N114"
+    ]
+   }
+  ],
+  "fx_note": "",
+  "domestic_news": [
+   {
+    "news_id": "N117",
+    "summary": "",
+    "why_it_matters": ""
+   },
+   {
+    "news_id": "N118",
+    "summary": "",
+    "why_it_matters": ""
+   },
+   {
+    "news_id": "N119",
+    "summary": "",
+    "why_it_matters": ""
+   },
+   {
+    "news_id": "N120",
+    "summary": "",
+    "why_it_matters": ""
+   },
+   {
+    "news_id": "N121",
+    "summary": "",
+    "why_it_matters": ""
+   },
+   {
+    "news_id": "N122",
+    "summary": "",
+    "why_it_matters": ""
+   }
+  ],
+  "world_news": [
+   {
+    "news_id": "N162",
+    "summary": "",
+    "why_it_matters": ""
+   },
+   {
+    "news_id": "N163",
+    "summary": "",
+    "why_it_matters": ""
+   },
+   {
+    "news_id": "N164",
+    "summary": "",
+    "why_it_matters": ""
+   },
+   {
+    "news_id": "N165",
+    "summary": "",
+    "why_it_matters": ""
+   },
+   {
+    "news_id": "N166",
+    "summary": "",
+    "why_it_matters": ""
+   },
+   {
+    "news_id": "N167",
+    "summary": "",
+    "why_it_matters": ""
+   }
+  ],
+  "watch_points": []
+ }
+}

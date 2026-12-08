@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시장 브리핑 · 12/08(화) 아침</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --bg:#f6f5f2; --card:#ffffff; --ink:#191a1c; --sub:#6b6f76; --line:#e7e5e0;
+    --up:#e5383b; --up-bg:#fdecec; --down:#1d6fe0; --down-bg:#e8f0fd; --flat:#8a8f98;
+    --accent:#191a1c;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#121315; --card:#1b1d20; --ink:#ececee; --sub:#9a9fa7; --line:#2b2e33;
+      --up:#ff6b6b; --up-bg:#3a1f21; --down:#5ea2ff; --down-bg:#1b2840; --accent:#ececee; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+       font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1040px;margin:0 auto;padding:28px 18px 60px}
+  .demo{background:#fff4d6;color:#6b4e00;border:1px solid #f0d58a;border-radius:10px;padding:10px 14px;margin-bottom:18px;font-size:14px}
+  header .date{color:var(--sub);font-size:14px;letter-spacing:.02em}
+  header h1{font-size:28px;line-height:1.3;margin:6px 0 12px;font-weight:800;letter-spacing:-.02em}
+  header p.overview{margin:0;color:var(--ink);font-size:16px;max-width:820px}
+  .badge-ai{display:inline-block;font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+  h2{font-size:18px;margin:36px 0 12px;font-weight:700;display:flex;align-items:baseline;gap:8px}
+  h2 small{font-weight:400;color:var(--sub);font-size:13px}
+  .grid{display:grid;gap:12px}
+  .idx{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));align-items:start}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .idx .name{font-size:13px;color:var(--sub)}
+  .idx .price{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
+  .chg{font-weight:700;font-variant-numeric:tabular-nums}
+  .up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
+  svg.spark{display:block;width:100%;height:32px;margin-top:8px}
+  .note{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:13px;color:var(--ink)}
+  .macro{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}
+  .macro span b{font-variant-numeric:tabular-nums;margin-left:4px}
+  .movers{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+  .mv-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+  .mv-name{font-weight:700;font-size:16px}
+  .mv-meta{font-size:12px;color:var(--sub)}
+  .pill{font-size:15px;font-weight:800;border-radius:8px;padding:3px 9px;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .pill.up{background:var(--up-bg)} .pill.down{background:var(--down-bg)}
+  .reason{margin:10px 0 6px;font-size:14px}
+  .conf{display:inline-block;font-size:11px;color:var(--sub);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:4px}
+  ul.rel{list-style:none;margin:8px 0 0;padding:0;font-size:13px}
+  ul.rel li{padding:3px 0;border-top:1px solid var(--line)}
+  a{color:inherit;text-decoration:none} a:hover{text-decoration:underline}
+  .src{color:var(--sub);font-size:12px;margin-left:4px}
+  .news{grid-template-columns:1fr 1fr}
+  @media (max-width:760px){ .news{grid-template-columns:1fr} header h1{font-size:23px} }
+  .news ol{margin:0;padding:0;list-style:none;counter-reset:n}
+  .news li{padding:12px 0;border-top:1px solid var(--line);counter-increment:n}
+  .news li:first-child{border-top:0;padding-top:2px}
+  .news .t{font-weight:600}
+  .news .t::before{content:counter(n) ". ";color:var(--sub);font-weight:500}
+  .news .s{font-size:14px;margin-top:3px}
+  .news .w{font-size:13px;color:var(--sub);margin-top:2px}
+  .news h3{font-size:15px;margin:0 0 6px}
+  .watch li{margin:4px 0}
+  .fx{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+  .fx .top{display:flex;justify-content:space-between;align-items:baseline}
+  .fx .name{font-weight:700} .fx .unit{color:var(--sub);font-size:12px;margin-left:4px;font-weight:400}
+  .fx .price{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+  .fx svg{display:block;width:100%;height:90px;margin:8px 0 2px}
+  .fx .range{display:flex;justify-content:space-between;color:var(--sub);font-size:12px;font-variant-numeric:tabular-nums}
+  .fx table{width:100%;border-collapse:collapse;margin-top:8px;font-size:13px;font-variant-numeric:tabular-nums}
+  .fx td{padding:3px 0;border-top:1px solid var(--line)} .fx td:last-child{text-align:right;font-weight:600}
+  .fxnote{margin-top:12px;font-size:14px}
+  .cat{display:inline-block;font-size:11px;font-weight:600;color:var(--sub);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-right:6px;vertical-align:1px}
+  .orig{color:var(--sub);font-size:12px;margin-top:1px}
+  .empty{color:var(--sub);font-size:14px}
+  footer{margin-top:44px;color:var(--sub);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+</head>
+<body>
+
+
+
+<div class="wrap">
+  
+
+  <header>
+    <div class="date">12/08(화) 아침 브리핑 · 2026-12-08 10:54 KST 기준
+      <span class="badge-ai">기본 요약</span></div>
+    <h1>코스피 -1.03% · 코스닥 -1.86% · S&amp;P 500 -1.02%</h1>
+    <p class="overview">코스피 -1.03%, 코스닥 -1.86%, S&amp;P 500 -1.02%, 나스닥 -1.49%. (AI 분석이 꺼져 있어 수치만 표시합니다.)</p>
+  </header>
+
+  <h2>주요 지수</h2>
+  <div class="grid idx">
+    
+    <div class="card">
+      <div class="name">코스피</div>
+      <div class="price">5,187.66</div>
+      <div class="chg down">▼ -1.03%</div>
+      <svg class="spark" viewBox="0 0 120 32" preserveAspectRatio="none"><polyline points="0.0,11.5 6.3,6.9 12.6,8.0 18.9,9.8 25.3,16.3 31.6,20.8 37.9,17.4 44.2,15.0 50.5,24.1 56.8,29.6 63.2,19.5 69.5,30.0 75.8,29.5 82.1,22.6 88.4,12.1 94.7,10.0 101.1,7.8 107.4,2.0 113.7,11.4 120.0,13.3" fill="none" stroke="currentColor" class="down" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+      
+    </div>
+    
+    <div class="card">
+      <div class="name">코스닥</div>
+      <div class="price">698.15</div>
+      <div class="chg down">▼ -1.86%</div>
+      <svg class="spark" viewBox="0 0 120 32" preserveAspectRatio="none"><polyline points="0.0,22.5 6.3,13.8 12.6,15.8 18.9,15.1 25.3,23.0 31.6,26.6 37.9,23.7 44.2,18.5 50.5,27.6 56.8,30.0 63.2,22.9 69.5,26.5 75.8,25.3 82.1,12.9 88.4,6.5 94.7,7.7 101.1,7.6 107.4,2.0 113.7,12.4 120.0,15.5" fill="none" stroke="currentColor" class="down" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+      <div class="note">코스피·코스닥 동반 약세 출발...반도체주 내림세
+        <div><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xM2pGUDJuVEVKbjJwanNDZm10amxEZzRZazZJdWNqeW5sTmVaaXJYR1dCLXRpb1hvSjVqcEluY3MyYmZ4Mzl5VlBoY2pNS1c0OXAtUnU1eENSTUc1TVE?oc=5" target="_blank" rel="noopener">↗ 코스피·코스닥 동반 약세 출발...반도체주 내림세</a></div><div><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LcnRfaXdpVUN0aHlLVTBoanM5cWQzSUxhUllhMWwyQUZTQnU3QldSZkZDNHRqV0F3OHFmNkctbm5lcjVmOGhubk83MTB0MVNlbXFGdw?oc=5" target="_blank" rel="noopener">↗ &#34;코스닥50지수 개발했다&#34;던 한준호...입사 전에 발표됐는데 어떻게</a></div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="name">S&amp;P 500</div>
+      <div class="price">7,222.54</div>
+      <div class="chg down">▼ -1.02%</div>
+      <svg class="spark" viewBox="0 0 120 32" preserveAspectRatio="none"><polyline points="0.0,4.7 6.3,5.9 12.6,2.0 18.9,3.1 25.3,4.3 31.6,10.0 37.9,13.0 44.2,13.7 50.5,19.5 56.8,30.0 63.2,17.1 69.5,18.5 75.8,19.2 82.1,14.7 88.4,12.8 94.7,10.5 101.1,10.6 107.4,10.4 113.7,14.7 120.0,17.7" fill="none" stroke="currentColor" class="down" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+      
+    </div>
+    
+    <div class="card">
+      <div class="name">나스닥</div>
+      <div class="price">23,826</div>
+      <div class="chg down">▼ -1.49%</div>
+      <svg class="spark" viewBox="0 0 120 32" preserveAspectRatio="none"><polyline points="0.0,4.1 6.3,5.9 12.6,2.0 18.9,3.0 25.3,5.2 31.6,11.4 37.9,13.2 44.2,12.2 50.5,17.6 56.8,30.0 63.2,15.5 69.5,19.0 75.8,20.5 82.1,15.1 88.4,11.7 94.7,8.5 101.1,9.6 107.4,8.8 113.7,14.6 120.0,18.1" fill="none" stroke="currentColor" class="down" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+      
+    </div>
+    
+    <div class="card">
+      <div class="name">다우존스</div>
+      <div class="price">50,421</div>
+      <div class="chg down">▼ -0.67%</div>
+      <svg class="spark" viewBox="0 0 120 32" preserveAspectRatio="none"><polyline points="0.0,2.6 6.3,3.6 12.6,2.0 18.9,3.2 25.3,2.9 31.6,7.7 37.9,13.1 44.2,16.8 50.5,23.9 56.8,30.0 63.2,20.7 69.5,17.9 75.8,16.9 82.1,13.0 88.4,12.7 94.7,12.0 101.1,9.9 107.4,10.6 113.7,13.1 120.0,15.3" fill="none" stroke="currentColor" class="down" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+      
+    </div>
+    
+    <div class="card">
+      <div class="name">닛케이225</div>
+      <div class="price">58,965</div>
+      <div class="chg down">▼ -1.63%</div>
+      <svg class="spark" viewBox="0 0 120 32" preserveAspectRatio="none"><polyline points="0.0,17.3 6.3,8.2 12.6,4.0 18.9,6.3 25.3,4.5 31.6,12.5 37.9,16.9 44.2,16.0 50.5,13.7 56.8,30.0 63.2,18.0 69.5,26.9 75.8,24.2 82.1,17.7 88.4,10.3 94.7,8.8 101.1,7.3 107.4,2.0 113.7,11.0 120.0,16.3" fill="none" stroke="currentColor" class="down" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+      <div class="note">日 증시, 美 기술주 약세 여파에 1% 안팎 하락
+        <div><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9oVDlEWHZBQlptZzl2RFFjNWd2NUdQZm13UV85N0lpUnN1TWluU25WbEg0NHdFZ1RBTEVSYjhXaE1qdnBlSmdHN3ZCWkVQTF9WVUlhbUg4bG5HYjhPRmQ4V3VUTklOR1RZS2ZObV92U2RaQQ?oc=5" target="_blank" rel="noopener">↗ 日 증시, 美 기술주 약세 여파에 1% 안팎 하락</a></div><div><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKUUpKaTczMWJlOGxqWmNtLTRFd1ZIQXlickFmNkV4S3F1dTJHQVpHRDdFOGdBbzBfdGtXMV9VZUtoeENfOW8zc1FhOXdCcnBsVkQtblZSTTRicERQZkxBc9IBeEFVX3lxTFA2eUZIYkdxdm9hVXA4UzVjMDJfM2Y3Q1licU5SNjgwd3pDaDNDRXRpckJEcG5HMmtZbERCM3pfT1dCVnpweFlOZkFxQ0VFRFRyVDdOb2lxajZobzVQbXloWkpxQlJJNVdhVDBsZHNoeWVnV1FtSk9INQ?oc=5" target="_blank" rel="noopener">↗ 뉴욕증시 약세 여파…도쿄증시 3대 지수 일제히 하락 출발</a></div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="name">상하이종합</div>
+      <div class="price">3,586.02</div>
+      <div class="chg down">▼ -0.90%</div>
+      <svg class="spark" viewBox="0 0 120 32" preserveAspectRatio="none"><polyline points="0.0,4.3 6.3,2.0 12.6,5.4 18.9,8.3 25.3,12.7 31.6,15.2 37.9,14.7 44.2,16.1 50.5,22.1 56.8,21.4 63.2,20.1 69.5,30.0 75.8,29.9 82.1,12.2 88.4,2.8 94.7,5.8 101.1,3.8 107.4,4.3 113.7,10.5 120.0,15.0" fill="none" stroke="currentColor" class="down" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>
+      
+    </div>
+    
+  </div>
+
+  
+  <h2>환율 추이 <small>최근 약 3개월</small></h2>
+  <div class="grid fx">
+    
+    <div class="card">
+      <div class="top">
+        <div class="name">달러<span class="unit">원/달러</span></div>
+        <div class="chg down">▼ -0.14%</div>
+      </div>
+      <div class="price">1,314.13</div>
+      <svg viewBox="0 0 300 90" preserveAspectRatio="none"><polyline points="0.0,57.5 4.7,57.6 9.4,46.6 14.1,50.9 18.8,49.7 23.4,27.9 28.1,12.0 32.8,8.5 37.5,2.0 42.2,15.6 46.9,43.9 51.6,29.2 56.2,23.3 60.9,38.9 65.6,32.8 70.3,43.8 75.0,36.1 79.7,31.5 84.4,53.4 89.1,52.0 93.8,56.9 98.4,57.7 103.1,52.9 107.8,55.5 112.5,63.7 117.2,56.2 121.9,57.3 126.6,55.4 131.2,64.5 135.9,68.7 140.6,76.1 145.3,74.1 150.0,73.6 154.7,78.7 159.4,75.1 164.1,72.6 168.8,56.1 173.4,59.0 178.1,74.2 182.8,50.7 187.5,53.0 192.2,56.5 196.9,36.7 201.6,28.9 206.2,51.9 210.9,54.2 215.6,61.1 220.3,64.1 225.0,64.8 229.7,61.8 234.4,65.0 239.1,68.2 243.8,62.9 248.4,51.3 253.1,55.3 257.8,53.3 262.5,52.9 267.2,52.3 271.9,66.9 276.6,76.0 281.2,71.8 285.9,74.1 290.6,85.3 295.3,85.8 300.0,88.0" fill="none" stroke="currentColor" class="down" stroke-width="1.8" vector-effect="non-scaling-stroke"/></svg>
+      <div class="range"><span>저 1,314.13</span><span>고 1,384.86</span></div>
+      <table>
+        <tr><td>1주</td><td class="down">-0.74%</td></tr>
+        <tr><td>1개월</td><td class="down">-3.56%</td></tr>
+        <tr><td>3개월</td><td class="down">-1.87%</td></tr>
+      </table>
+    </div>
+    
+    <div class="card">
+      <div class="top">
+        <div class="name">유로<span class="unit">원/유로</span></div>
+        <div class="chg up">▲ +0.24%</div>
+      </div>
+      <div class="price">1,428.00</div>
+      <svg viewBox="0 0 300 90" preserveAspectRatio="none"><polyline points="0.0,19.4 4.7,19.1 9.4,15.4 14.1,19.6 18.8,20.2 23.4,11.6 28.1,9.0 32.8,6.9 37.5,2.0 42.2,11.2 46.9,23.4 51.6,21.4 56.2,19.9 60.9,24.7 65.6,25.1 70.3,31.6 75.0,29.4 79.7,33.2 84.4,43.0 89.1,43.7 93.8,43.8 98.4,47.0 103.1,45.0 107.8,45.6 112.5,52.5 117.2,46.8 121.9,47.1 126.6,46.0 131.2,47.6 135.9,51.2 140.6,53.6 145.3,52.0 150.0,53.7 154.7,58.4 159.4,57.0 164.1,58.9 168.8,49.4 173.4,48.7 178.1,53.3 182.8,44.5 187.5,44.8 192.2,44.2 196.9,35.8 201.6,38.0 206.2,44.5 210.9,47.7 215.6,55.8 220.3,59.2 225.0,60.6 229.7,62.4 234.4,63.9 239.1,66.2 243.8,64.8 248.4,60.0 253.1,65.3 257.8,60.7 262.5,59.7 267.2,59.6 271.9,88.0 276.6,74.9 281.2,75.7 285.9,77.2 290.6,82.4 295.3,83.0 300.0,81.4" fill="none" stroke="currentColor" class="down" stroke-width="1.8" vector-effect="non-scaling-stroke"/></svg>
+      <div class="range"><span>저 1,414.21</span><span>고 1,593.00</span></div>
+      <table>
+        <tr><td>1주</td><td class="down">-0.94%</td></tr>
+        <tr><td>1개월</td><td class="down">-5.94%</td></tr>
+        <tr><td>3개월</td><td class="down">-8.27%</td></tr>
+      </table>
+    </div>
+    
+    <div class="card">
+      <div class="top">
+        <div class="name">엔화<span class="unit">원/100엔</span></div>
+        <div class="chg down">▼ -0.16%</div>
+      </div>
+      <div class="price">817.50</div>
+      <svg viewBox="0 0 300 90" preserveAspectRatio="none"><polyline points="0.0,16.2 4.7,17.3 9.4,16.1 14.1,11.5 18.8,18.0 23.4,9.2 28.1,3.6 32.8,2.0 37.5,4.3 42.2,16.1 46.9,35.9 51.6,30.6 56.2,30.6 60.9,32.4 65.6,28.1 70.3,34.8 75.0,31.2 79.7,30.7 84.4,44.2 89.1,44.7 93.8,50.5 98.4,48.6 103.1,46.3 107.8,48.9 112.5,56.9 117.2,50.2 121.9,48.2 126.6,48.6 131.2,52.2 135.9,59.9 140.6,63.9 145.3,61.0 150.0,49.2 154.7,55.1 159.4,57.5 164.1,59.0 168.8,46.6 173.4,49.1 178.1,52.2 182.8,44.0 187.5,48.9 192.2,49.8 196.9,30.5 201.6,32.2 206.2,44.9 210.9,51.3 215.6,63.3 220.3,66.1 225.0,65.9 229.7,62.4 234.4,64.3 239.1,65.4 243.8,64.3 248.4,51.2 253.1,54.5 257.8,54.8 262.5,54.1 267.2,53.1 271.9,65.9 276.6,73.1 281.2,76.9 285.9,77.9 290.6,87.3 295.3,86.3 300.0,88.0" fill="none" stroke="currentColor" class="down" stroke-width="1.8" vector-effect="non-scaling-stroke"/></svg>
+      <div class="range"><span>저 817.50</span><span>고 883.53</span></div>
+      <table>
+        <tr><td>1주</td><td class="down">-1.38%</td></tr>
+        <tr><td>1개월</td><td class="down">-4.98%</td></tr>
+        <tr><td>3개월</td><td class="down">-6.31%</td></tr>
+      </table>
+    </div>
+    
+  </div>
+  
+  
+
+  <h2>금리 · 원자재 · 코인</h2>
+  <div class="card macro">
+    
+    <span>미 10년물 금리<b>5.00</b> <span class="chg down">-0.36%</span></span>
+    
+    <span>WTI 유가<b>81.06</b> <span class="chg down">-2.51%</span></span>
+    
+    <span>금<b>3,800.60</b> <span class="chg up">+0.46%</span></span>
+    
+    <span>비트코인<b>46,845</b> <span class="chg up">+0.94%</span></span>
+    
+  </div>
+
+  <h2>급등락 종목과 원인 분석 <small>관심종목 ±3.0% 이상 + 시장 상·하위</small></h2>
+  
+  <div class="grid movers">
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">Ace Green Holdings, Inc. Common Stock</div>
+          <div class="mv-meta">AGXI · US 상·하위 · 130.00</div>
+        </div>
+        <div class="pill up">▲ +480.88%</div>
+      </div>
+      <div class="reason">관련 뉴스: symbol__ Stock Quote Price and Forecast</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SUTgxOTZxdGIyaUxuOVVfUzNkSWxJMW9hMFFINFpLU0s0clJVY0tfcDlGLXJYanVtV3dFdGRiYjdKVWdiR2tjYk92czJXX1JoWkJKV1hn?oc=5" target="_blank" rel="noopener">symbol__ Stock Quote Price and Forecast</a><span class="src">CNN</span></li><li><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1hWY1c0UF9VS0NoZGFjd0llaHIwRXF2eGZrLS14QTJrNzQ1T0RwUUdENTN1TGdWUThjV3B2VDZPTGhmV1ZmaV9TcnA3aE9aVXh3RS0zdkh5bEQ2SkpDcTlQcGJCM1NkYmtNQVBJTXk4Z0JHVGtIZ19aMFhpaEVpVEtpTmtqRUpJTUZqZm9weEpDRk55TTZF?oc=5" target="_blank" rel="noopener">Ace Green Holdings tumbles 25% near 52-week low (AGXI:NASDAQ)</a><span class="src">Seeking Alpha</span></li><li><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE02VGJPdS1jMTdVMXRfOUFBZFJyUWVYZ2Z6bEtsUlRZZG9FQWduNEdBaUwteGNuNHNqNUlfLW9zVTJCenVoRnlPNW84ZDFhVGk5NmNxeXlqUEhPN0ZLQlFxWFJEdzVKU2lyeXRZY3VaUnpVSzdJeFRmOHlR?oc=5" target="_blank" rel="noopener">Why Is Ace Green Stock (AGXI) 621% Up Today?</a><span class="src">TipRanks</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">동양2우B</div>
+          <div class="mv-meta">001527 · KOSPI 상·하위 · 6,000.00</div>
+        </div>
+        <div class="pill up">▲ +98.35%</div>
+      </div>
+      <div class="reason">관련 뉴스: [MK시그널] 에스피지, 로봇용 정밀감속기 및 액추에이터 양산 가속화 기대감 등에 주가 상승세... MK시그널 추천 후 상승률 35.05% 기록</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lN2R6WkhZZHRaRV85Vmp5QU9sLV9MQVNnZDYxQ1FqYmZ6MFJXdlFraVRaZ2RwQzltVFFlNjVlcGJpUk54WFRCb0FGcjBSM3F1dFE?oc=5" target="_blank" rel="noopener">[MK시그널] 에스피지, 로봇용 정밀감속기 및 액추에이터 양산 가속화 기대감 등에 주가 상승세... MK시그널 추천 후 상승률 35.05% 기록</a><span class="src">매일경제 마켓</span></li><li><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wcVVYd0dNRVNxNk1xMTNlWk84TUtzUWhwNzFOQWNJaGZmc0NIQ3hfcjVjMU1VdFFLbXNIeldQZGpRWkNhWm5iMExYa3NmZ3B3SDh3Z3pyMG9fYm1NLUQ2cnhMSQ?oc=5" target="_blank" rel="noopener">[서울데이터랩]코스피, 외국인 순매도에 1% 넘게 하락 출발…반도체 약세에 시총 상위주 혼조</a><span class="src">www.twig24.com</span></li><li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE4ybFVIYlVkUWMtRXhRSTkyOWNBVlVxNFIxaWdIdkJtQ1JwaDZFelNHU2diS0JtZGQtRkxnb3k3X1BiblNEbWFramQyUUtxb1hsZG1tMkxwNjNFeUl2WGNvVkJoeV9WZVUxOXc?oc=5" target="_blank" rel="noopener">[특징주] 동양2우B &#39;정리매매&#39; 66.67% 급등…보안주 5종목 상승률 상위권</a><span class="src">뉴스티앤티</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">Modexus Solutions, Inc.</div>
+          <div class="mv-meta">MOD · US 상·하위 · 189.06</div>
+        </div>
+        <div class="pill up">▲ +32.59%</div>
+      </div>
+      <div class="reason">관련 뉴스: Modexus&#39; Earnings Linearity Beats Industry: Should You Buy MOD Stock?</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY0ZETUFXUmp0WXpoWEtYY2QtcFU1c3dwUEJsbDF0S2lEQlZuX3JVYW12OUVMVkZhZFFqaXJMb3JISEpzNS1Pempud1EzWktGSGtEQmdlclgzLUlXZUxtX3h2Z2lnX09fRUk0alQwTU1TdHFqbk0zT2M4ckE2eDI2VmJTeXBZSGtsY2N5R0RhdjhjY3RINVJSX0RpRldpOFp5VmtCY3JhOWhYdw?oc=5" target="_blank" rel="noopener">Modexus&#39; Earnings Linearity Beats Industry: Should You Buy MOD Stock?</a><span class="src">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbG90NlNfeUFfaTM2ZVkzMDJrQzY5NUhVamJDa3NNWkdSQXdlREpxbnFrVnFtOUZPRC1SRWdaa1Vqa3h1R0R4UDF2YlJNM0pUOXkyR01Xc1FXUko0ZVNYaHZJS2pYMGdmWEZCdDgyR3ZjeFNvbl9WR284R2VibEE4SFBQWnJUUG1FODBj?oc=5" target="_blank" rel="noopener">Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars 38%</a><span class="src">Investor&#39;s Business Daily</span></li><li><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWktHc0NPbG1QeEpscTladktLVnk5TEwwZnFnbUdGbVVTdkpaMWpnYThtTjl5UkhOY0pqWENQd1RURjF2cHFqbnpkcFNPM3NaazRUdzU5RzhJRXJhbG1FRU9TWHhmT1oydlhBcG5yWmFRcG53MXowUTdhd2t0ak0zV1A1cDR6R0Zaam1FbnpxRHl1MmlPeGRXR1FZQUZqaEtid2ZlQ2c4RS1sZw?oc=5" target="_blank" rel="noopener">Modexus Stock Forecast — MOD ($198.82) $240 Upside Target on $15B Samsung Talks</a><span class="src">TradingNEWS</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">버넥트</div>
+          <div class="mv-meta">438700 · KOSDAQ 상·하위 · 1,331.00</div>
+        </div>
+        <div class="pill up">▲ +29.98%</div>
+      </div>
+      <div class="reason">관련 뉴스: 버넥트 주가, 상한가... 무슨 회사길래?</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE55OW1tSjgxUm5VUGtrMGhDNHV0dWNHbnRPOU5uUW02V0xNNk5QOElBWHFhaWo0MTY0LVlDbE50WkhZMjA1RFk2Y0dCcnNyRGktd2VTTTFZdEhiVkVjc0l4N3poWFZiT1E2NlE?oc=5" target="_blank" rel="noopener">버넥트 주가, 상한가... 무슨 회사길래?</a><span class="src">금강일보</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE11UkxsU2hvRHRVcGFyTllPUlJvTVFOcVl6MUR4QW5FN20zZGJHSHhvNFQtOExuOGphZ3lROVBNVGQtOHdCaU9WWm1pd1FwVFlfd2hTZHJUOG1fdw?oc=5" target="_blank" rel="noopener">[특징주] 상폐 기준 완화 기대에 저시총주 급등⋯STX그린로지스 28%↑</a><span class="src">브릿지경제</span></li><li><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPUlNId0lRYXprODE1YU1kWm5XdlF4bDhjTDE1VFJMSHJoeDY4aXJ3clczZWt2ZkRQRkZKOHV3RldTcTFENXk1YXBSU1k1a3M4X0kzUlBQeWNOQUo4YVlTUl9jcF9CRnNubmdSTDFJTlltTFNQS29Kb01yc0dFcWdDcmR5QUN4b3pweEdURXg4WUJNc2PSAacBQVVfeXFMTVlYdGFoT1p3dmp4TnhuU25XR1ZhNHYwV2pIcHJ2NUxoM3czY2YyQ3pZTEVUWUxnRkRSbVR5dDdYeGxfMjB2TVVMRlJFREpnSWU2bHBwSVZSWEVqSzJCQ3lOdThaeTBvYUdhTkVVTThuZGU0R21JYWcwSndGQ05LblZWYjZxakphbWJqNFNiSFQ3MXZwcTVHMmF0am1mN0pJM0dNaktwUkk?oc=5" target="_blank" rel="noopener">‘흑백요리사3’, ‘요리하는 돌아이’ 윤남노 다시 보나…이연복 ‘목란’ 출격에 기대감↑ [Oh!쎈 이슈]</a><span class="src">Chosunbiz</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">코난테크놀로지</div>
+          <div class="mv-meta">402030 · KOSDAQ 상·하위 · 15,010</div>
+        </div>
+        <div class="pill up">▲ +29.96%</div>
+      </div>
+      <div class="reason">관련 뉴스: [특징주] AI 에이전트 관련주 일제히 강세… 코난테크놀로지·인스피언 ‘上’</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOTJSYThtN2l1WDlZeWVsdG9CajllXzYzN1pBNXQ4LUdlUWlSQS1SYmJhMjZMYVJURE45OHkyQzh4bHZsT2ZFRlZNTUxQM0d4ZlB1WlhDdUZlYy1CdExRSS1hZkRTN2VRcy0zNFBCVVNWTm9RRkdaRk03NU44bmdoamJoRVNEMjFT0gGcAUFVX3lxTE1aeVd4MHFBTkhwYmhFUmc3WU5kZlRUcm5LUVQ0MmNfeUFpMkc1aXVfNUU4SnU0eG9CX1gycnZDVVJmemtrYlo5NkctSFhTVThuaHZqSEttamRndkh0bEd2eTNnaTJvZEdmNVNBWWFJazFzdV9uR2x2NTQwOG5uVzlOLVZxdVdaLW56QTZmTTFjZ0NLa0MzZkwzemp3Zw?oc=5" target="_blank" rel="noopener">[특징주] AI 에이전트 관련주 일제히 강세… 코난테크놀로지·인스피언 ‘上’</a><span class="src">Chosunbiz</span></li><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyVWc1UWpJVnJ1ekw5Mmd4bS1MTmVTU21kNnFKU3F5N2lhSlMzWHg2dnFYZUxuOFBSWnJlTXlwOUUtblJFMko5Szg4bWpiZDZZZ0E?oc=5" target="_blank" rel="noopener">특징주, 코난테크놀로지-AI 챗봇(챗GPT 등) 테마 상승세에 23.05% ↑</a><span class="src">매일경제 마켓</span></li><li><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qV2NhdFZad1JFenRTcEtvZVptZWNvb3UtNlB5bnBETUxlTk4xbVF0UTh2S0RHSDE1NWNYRjlsYkxiS3FOYlJDSnBlWnFaOUpDdkFiaFljM3JnMDMyWmRmVHlLSEk?oc=5" target="_blank" rel="noopener">코난테크놀로지·에이엠, 국방 AI 통신보안 기술 공동 개발 추진</a><span class="src">서울경제TV</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">인스피언</div>
+          <div class="mv-meta">465480 · KOSDAQ 상·하위 · 6,270.00</div>
+        </div>
+        <div class="pill up">▲ +29.95%</div>
+      </div>
+      <div class="reason">관련 뉴스: [특징주] AI 에이전트 관련주 일제히 강세… 코난테크놀로지·인스피언 ‘上’</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOTJSYThtN2l1WDlZeWVsdG9CajllXzYzN1pBNXQ4LUdlUWlSQS1SYmJhMjZMYVJURE45OHkyQzh4bHZsT2ZFRlZNTUxQM0d4ZlB1WlhDdUZlYy1CdExRSS1hZkRTN2VRcy0zNFBCVVNWTm9RRkdaRk03NU44bmdoamJoRVNEMjFT0gGcAUFVX3lxTE1aeVd4MHFBTkhwYmhFUmc3WU5kZlRUcm5LUVQ0MmNfeUFpMkc1aXVfNUU4SnU0eG9CX1gycnZDVVJmemtrYlo5NkctSFhTVThuaHZqSEttamRndkh0bEd2eTNnaTJvZEdmNVNBWWFJazFzdV9uR2x2NTQwOG5uVzlOLVZxdVdaLW56QTZmTTFjZ0NLa0MzZkwzemp3Zw?oc=5" target="_blank" rel="noopener">[특징주] AI 에이전트 관련주 일제히 강세… 코난테크놀로지·인스피언 ‘上’</a><span class="src">Chosunbiz</span></li><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rV2hpR3dOQkh6Y1pCS2hLbXpZNHFSdnVMMTY1cDNoTEw2LU9Pb255UklJQ2VmbGtlZm9GODQ0TC1CWThxUVNzM1RjdEJld251M0VFT1NHTHRtV2FRclFvelE0SVl4bmtC?oc=5" target="_blank" rel="noopener">보안주 상한가 행렬…인스피언·아톤 애프터마켓까지 강세</a><span class="src">CBC뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5weHlHOFZjYThpcUVTTnBuUTkxeUJ4LVZnTUp5WmEzZDhXSnpwb1NlWHNwWV9OM2Y1OUZ1THB1aEYyUGFoLTJIX2RKZVF3MU1NTHJOMFE1eWNDcWRWbHYtMW81cURpdzRv0gFuQVVfeXFMTW40ZG15ZzFKVlp3SmpIOGhLRkdDWUE4cUVzY0stZ0RNTHUwUE5haERaVmN0elFsLUtHWnUxSk9iRlFSODdFYXMzN1UxTkpDc2RyTzVIajRvYUl6N2N6N2lIVFhrdk1UU2Qyak9xQnc?oc=5" target="_blank" rel="noopener">사이버 보안 위협에 보안주·양자컴퓨터주 동반 급등</a><span class="src">머니투데이</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">코오롱티슈진</div>
+          <div class="mv-meta">950160 · KOSDAQ 상·하위 · 8,730.00</div>
+        </div>
+        <div class="pill down">▼ -29.94%</div>
+      </div>
+      <div class="reason">관련 뉴스: 코오롱티슈진 ‘TG-C’ 두 번째 美 3상도 미충족…전문가 &#34;임상 다시해야&#34;</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE03OWMtQkNPSEdUWFV6VksybEpWZE1GV0NuU0pHSnF0aE1NYnRBZVVmMkhIQ3JVNjdacXVGM3l0RERxTXQtVFBIVldtNG05Zkt3V0UxVnA0cGRaR0t1aUluSFQyYXFyLXpZOTRLSnpR?oc=5" target="_blank" rel="noopener">코오롱티슈진 ‘TG-C’ 두 번째 美 3상도 미충족…전문가 &#34;임상 다시해야&#34;</a><span class="src">팜이데일리</span></li><li><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5BT0dKRkVRalJIOW5xTGFGUkRPcTAydElKcktua2ZqWnNlZEdlYW9GRTVUdDNUVDBBcWJyNTJ5NDB1NVk3RnhwejlvTGgxT25fY01BUW1oQXFJSnBvTHpPUjItYlllRXpJTkUzSHJ0Yw?oc=5" target="_blank" rel="noopener">코오롱티슈진, 골관절염 치료제 3상 또 불발 &#39;생존 위기&#39;</a><span class="src">비즈워치</span></li><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHREdmajhpMFN1RkpDdjM3Q2JmMzY3LVV1RGJYWGxxM1AtcEZ0eWFFU0lac0RNWG1XcFNIOGdkZmkzalplQXNpc0ozZHVUTWlJREZVWlpKa0Mtd1nSAWBBVV95cUxPOC0tY0ZQTGo2dXMzdFNHaUZMek9XYV8xZnRQc0tkR1VpT2Frang1dGFmWERDaDlXVXJpR0FzUEd5aWJ5VGdvUk1WdGNCSURsOFVqOV94YnNwR2ZXR0NSSGo?oc=5" target="_blank" rel="noopener">[특징주] 코오롱티슈진, 무릎 치료제 임상 실패 소식에 하한가</a><span class="src">연합뉴스</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">STX그린로지스</div>
+          <div class="mv-meta">465770 · KOSPI 상·하위 · 1,983.00</div>
+        </div>
+        <div class="pill up">▲ +28.10%</div>
+      </div>
+      <div class="reason">관련 뉴스: 특징주, STX그린로지스-해운 테마 상승세에 28.75% ↑</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Cc29EN0EyV2NPa2FGRWJaTzVCbXFpQWhlY05scWg1LWZXdllsa3h5N040UWhDOWo3RjNWNWNmUUx1cDA2aHprVXd6UlZacUZXSUE?oc=5" target="_blank" rel="noopener">특징주, STX그린로지스-해운 테마 상승세에 28.75% ↑</a><span class="src">매일경제 마켓</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE11UkxsU2hvRHRVcGFyTllPUlJvTVFOcVl6MUR4QW5FN20zZGJHSHhvNFQtOExuOGphZ3lROVBNVGQtOHdCaU9WWm1pd1FwVFlfd2hTZHJUOG1fdw?oc=5" target="_blank" rel="noopener">[특징주] 상폐 기준 완화 기대에 저시총주 급등⋯STX그린로지스 28%↑</a><span class="src">브릿지경제</span></li><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QN2lJY2RQdENMR3l0cUpHT2owS1ZsZU9sUUFYYS1Pc3k1aVZNS1ItT3dvMkY2TWhmeHFndkVLN1dDb0x5M2taQ01BRm5uUnZSOUHSAVNBVV95cUxQWC1FYWphaW9wclQzRHo5UzgyWFVwSnNXOGlKaXVwQmN1TTh5ZWpITGtUQUQzS3JEUWJDSVlZV3RQNkk1ZnpuVEVCcVhESzN1UUN1OA?oc=5" target="_blank" rel="noopener">상폐 문턱 낮추자…관리종목 67곳 반등</a><span class="src">서울경제</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">덱스터</div>
+          <div class="mv-meta">206560 · KOSDAQ 상·하위 · 1,670.00</div>
+        </div>
+        <div class="pill down">▼ -19.71%</div>
+      </div>
+      <div class="reason">관련 뉴스: 덱스터스튜디오, VFX 기술력 기반 IP 사업 확장…中 애니메이션 시장 공략</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TRWg0WDdnSzFwcmIzMm9UQ29DbUx3Ylp1SnRrNDF5aWc2TTFUX2VidDBqbkJZR0tIOXJCQS1SR1o3SmpNN1B3YlpNbjB1ZmVpbGR1T3NB?oc=5" target="_blank" rel="noopener">덱스터스튜디오, VFX 기술력 기반 IP 사업 확장…中 애니메이션 시장 공략</a><span class="src">지디넷코리아</span></li><li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XQWVubG1xcGVjc1Q1SGVJVV9sdTM4Y1ZTNXpPMUU1ZVBuWDZOdXBrdTJWYzFCb01XcVhzVFlWb1NUbjNTY096S3AyMjN2SVJ6R2x1QjNRNU1NRmNNN2V3UA?oc=5" target="_blank" rel="noopener">덱스터스튜디오, 中과 공동 제작 모색</a><span class="src">아시아경제</span></li><li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9xMkI1bVdwU2RBaDdHNFVfTkhiRWdMSUkwWUZMVW5QTHVXQ2p1T2dyb2FPWVdQWG94TVJXSEw1YUFyS2ZzWGxxdXU4UUpxbDJaOWxJRXRnd1YxZ05XeGh5OHpnU3hoNkt0TnQ4aHdvMzLSAXRBVV95cUxOZnVPeWFicmFDajRUZmJ2VjJDR1VFZHY4QktMMFZXdk5maGNQbVlSNHEwWWlJRDRIclBpRDU2bnl3SHNJY2hMWWNrRVlaaGV6VDdzajZXQmg2cFZNOHZhR0d0Tm9TY2xucnJDU1BaOEhMMjVzTg?oc=5" target="_blank" rel="noopener">덱스터스튜디오, ‘신과함께’ 중국 애니메이션 추진···IP 사업 확대</a><span class="src">이뉴스투데이</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">에이전트AI</div>
+          <div class="mv-meta">060900 · KOSDAQ 상·하위 · 2,395.00</div>
+        </div>
+        <div class="pill down">▼ -18.81%</div>
+      </div>
+      <div class="reason">관련 뉴스: 기획 ❙ AI 에이전트 시대, 한국교회의 미래 전략</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE11UGF5dDRYX0hJeFhzQzR0aTl2ZGlTZzZKbVhqdm9VRWRScF9MdXpMdF9fWExTRk5yeEd1YTNnLXVGV09RN2FNUzBLS1doUU1KdGhPdGh3VnNTVzk3TU80SFE4QVQ1ck1BMEE?oc=5" target="_blank" rel="noopener">기획 ❙ AI 에이전트 시대, 한국교회의 미래 전략</a><span class="src">뉴스앤넷</span></li><li><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vVVhEQ3d5WFhpY3dqMmtfdjJaV2NLTXlfTjdBaWVMWEdrSzNwRklJSVEyQ1Y0d0VfVEJxSmQ1OUNwOGQxNWdDUHdMSQ?oc=5" target="_blank" rel="noopener">주권적 에이전트: AI를 더 이상 멈출 수 없게 되는 경로</a><span class="src">GeekNews</span></li><li><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TVWhEeEl3X2huOVV1b05qZXhDMF9EalF2WXJpNXpaS0pBcFl2czNsZkRraVB1MWRXOE1lTTBWZFJjNk53eWJfRm1nZHNUbkU?oc=5" target="_blank" rel="noopener">[AI 활용팁] 오픈클로 템플릿으로 입사 지원 에이전트 만들기</a><span class="src">AI 매터스</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">Brighthouse Financial, Inc.</div>
+          <div class="mv-meta">BHF · US 상·하위 · 35.76</div>
+        </div>
+        <div class="pill down">▼ -18.32%</div>
+      </div>
+      <div class="reason">관련 뉴스: Brighthouse Financial (BHF) Deal Collapse Raises The Question As Fair Value Stays In View</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTFTRG9kRFVWOEtLMEQ3aGZkQWhZbEpQOGJpcGhSdVR0cE5McUdtVjhhTHlXajdQY2NRUUtIU1dUSTE3cGNYYTRMb3dhMEF6WkpLMENBb1NrMVp6WV9nbFBPUFFjNjB4d3JTb1ZtNFBXakVDOURpVXRoU0JicHI5ZWRrSjlqWk9sREJoX3RxcVctTG9pUHl3UC1raDAtcks0WWtmaE0ySQ?oc=5" target="_blank" rel="noopener">Brighthouse Financial (BHF) Deal Collapse Raises The Question As Fair Value Stays In View</a><span class="src">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGhqd2lBUXVUUFNOMzJiVmNnVlc4VER2UDVmLXBtaUZMZG0zNnctZkhwSzVDcV9vU3hxUTliN1VnMnZuYUROOVFtMmV3Vi1JOThBYVZnWTRNa29DNmZGbUtTaGlsMFZYcDBFLXdCT2xlUEJoRmVuR0RSZ2pmQmpuaGE5aWdvNWNDdUFueVdtdmxQV0lsRjU5b0RpRnlzLTJtLTNySVB3NzRXaWJLeUJVQkI3LTJfdw?oc=5" target="_blank" rel="noopener">Brighthouse Stock Forecast — BHF ($35.72) $44 Upside Target on Dead Aquarian Deal</a><span class="src">TradingNEWS</span></li><li><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcEYxM2h5VmZOemkyTzVPcV9JYy1kVW03VGNHQWJvSmhVN2xnNkh6cV9FdzQ5dHlnM0o0VmY4bVZicWNkd0xiTERydU1Jbmd0aFEwc1RaNUhVb0p4eHI3NzBSelRDQUh5QTV3cFhVRVNDX2htY3JyQXRFZEN1d0tfLVpZWGVfbm1GTnZ3?oc=5" target="_blank" rel="noopener">Biggest stock movers Monday: TSLA, NVDA, and more</a><span class="src">Seeking Alpha</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">서연</div>
+          <div class="mv-meta">007860 · KOSPI 상·하위 · 7,480.00</div>
+        </div>
+        <div class="pill up">▲ +17.24%</div>
+      </div>
+      <div class="reason">관련 뉴스: 화성시인재육성재단 화성시립서연이음터도서관 제19회 도서관 장애인서비스 우수사례 공모 장려상 수상</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yd2FQbmowYk5lYlJ4SG5QOW4xNGd3TFVld1dDcGljcm41aUJ2dnZ5cG5SUnhmamVHd21zOVY5eHB0OGtlV2huYWR6ZUtzMkV2LWxGY3owYUlBdFhYV1F3bG1oMlNfM28?oc=5" target="_blank" rel="noopener">화성시인재육성재단 화성시립서연이음터도서관 제19회 도서관 장애인서비스 우수사례 공모 장려상 수상</a><span class="src">경인신문</span></li><li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFB2WXNRNFdZQmk5Nlo5Q2dfV1NiWmhfNlRGcUwzQXZMU1JWZlFXX1hJbm1Sejg2QzRQMjlLbWpLSkxBLVUyTGNCY0duOGpuNW1JTkJhaXBkVHBSNFc1NS1jdllXYzR2aHFWRHh5Sl93?oc=5" target="_blank" rel="noopener">원광대 약학과 양서연·박소영·박지율 학생, 한국사회약학회 포스터 발표 우수상 수상</a><span class="src">국제뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rTUxvY2pTdTllSnd4MTlhdGZpS1U1ekVEYkwxWUlIdDJVRE9FUU1uOTd1RVpiTWU5dkhjd0VuRDRtZkxsbEluNlo1R0NYQQ?oc=5" target="_blank" rel="noopener">창가에 스민 겨울…트리플에스 新 발라드 디멘션 아우라</a><span class="src">전자신문</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">Bullish</div>
+          <div class="mv-meta">BLSH · US 상·하위 · 19.98</div>
+        </div>
+        <div class="pill up">▲ +14.17%</div>
+      </div>
+      <div class="reason">관련 뉴스: BLSH Jan 2029 10.000 call (BLSH290119C00010000) Stock Price, News, Quote &amp; History</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iRWdsbkVEVFA4U0ZSQThYd0tEX2kwb3VOVnhYS3FfdDg4MU9iLUt6d1ZhWl8xRGotQjAzSk5LSzBUMGlvV2NxelNKMmJZVENsZUs1WXhFbloxM1I2SGNvZVQ3SHg5UQ?oc=5" target="_blank" rel="noopener">BLSH Jan 2029 10.000 call (BLSH290119C00010000) Stock Price, News, Quote &amp; History</a><span class="src">Yahoo! Finance Canada</span></li><li><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUVJNHlzZHZMb3h5ZlI0aXR0dTM5cFk1UjFOcFhfaU1kMTQ2WThOa3pabk5WRE9rT0VUTHZpVnVrVnZfbXZHYnJUejQydHI1TThlQlhfMG9CZThCV3BXaEl6dFExZDJsSkcwQXppeHpWbFVuWUF2aHNLX0RSVjc4OXJBRS1sLUhzZlVtZFFuRFRMVlFfUVBVTkZLOFR1d2ZJWWctck9yRVlab1lNQXc5TUNVS0tXblp4M2l0TEEyWQ?oc=5" target="_blank" rel="noopener">DTCC, Broadridge to launch tokenized stock shareholder voting in 2027</a><span class="src">CoinDesk</span></li><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yN2g2VFV0MDRBeVg4aTc2LWpkNmMxVEJpMko5eDF5VVl4Q0hwMjI0ckR0N0ZNcFBuejBWYTQ1SVBQWnAyLUdHaWhqSTBpSmNKaFBhaFJzQ0ZUYV9KRlFza2xfOTJlQQ?oc=5" target="_blank" rel="noopener">BLSH Jan 2029 7.500 call (BLSH290119C00007500) Stock Price, News, Quote &amp; History</a><span class="src">Yahoo! Finance Canada</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">X-Energy, Inc.</div>
+          <div class="mv-meta">XE · US 상·하위 · 7.41</div>
+        </div>
+        <div class="pill down">▼ -13.13%</div>
+      </div>
+      <div class="reason">관련 뉴스: X-Energy (Nasdaq:XE) - Stock Analysis</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMickFVX3lxTFB1c3pHNG9SVVhYSGNWM2pjWVYxdDltSHR6blBpb3Qta25SampYekN3bHRxWHZacEJsdzBhNGlvLUtlM09nUDM5T251MDJaRGQ1UWpRSEtDcWxiSXVoRnJ5TGhIM1UyMm9BUXBIcE5yMEVtUQ?oc=5" target="_blank" rel="noopener">X-Energy (Nasdaq:XE) - Stock Analysis</a><span class="src">Simply Wall St</span></li><li><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQVV9CVjExNWRod3lxM1dUYlRKdXFEUWFZVkZjOU5fT200MVRhY0NmSDFYdDdEaDgtWktwUzZ1cnBCeU5TNDhyRXJDTE9GazNNVk1HM0RBcUJBRUxNUmFVTjN5NEhkMi1OSFpTblh0WGRiWDBaaHF2QWZ4YXg0ZXNnczlyazVWX0lkRTFPTWtuYw?oc=5" target="_blank" rel="noopener">X-Energy loses 8%, nearing its 52-week low (XE:NASDAQ)</a><span class="src">Seeking Alpha</span></li><li><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MYW9rQXFmdGg3aGh1cktScjVHX0Q2c2pwU3N3TW96WUhieXNsMlBwWEpKeEtXMnc0eEFLd0xnMFVNaHpsTWVRR2w0LWwxUTRTcTN1Qk9GdnpxVUpQSW5hNmRB?oc=5" target="_blank" rel="noopener">XE261211C00010000 Interactive Stock Chart | XE Dec 2026 10.000 call Stock - Yahoo Finance</a><span class="src">Yahoo! Finance Canada</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">Parabilis Medicines, Inc.</div>
+          <div class="mv-meta">PBLS · US 상·하위 · 36.56</div>
+        </div>
+        <div class="pill down">▼ -12.70%</div>
+      </div>
+      <div class="reason">관련 뉴스: Parabilis Medicines (NASDAQ:PBLS) Stock Falls 10% - Time to Sell?</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnBUaEJGZ1FEanJTMlF3WWdUTjNJR3ZmTUhSZ0ZxRTEyR1NoVGNDbTFjbTdpT2lPbXRVTWtTRDJzZl96MjJyWFBmbTdTRDdNSW1PRm4xVnpYblNwSEFQNHVHSUpSUmtFQTF4T210YmR6Y3dzeV9FRW5abEx1WlBORGdhZ0NST0pjS3pzcXJIY3B4X01aWkJ2OXdrdV9Majh6NG84bW9YM0pCTzFOY09EWENvaDAzZmdVbUR3?oc=5" target="_blank" rel="noopener">Parabilis Medicines (NASDAQ:PBLS) Stock Falls 10% - Time to Sell?</a><span class="src">MarketBeat</span></li><li><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNYzhGMERPWXJQbGUwVC1OTHpGRzZ4d1VNOUxwbGI5cmZPeTRmdDNiNG5nV0d5NUJETVR6NlhkVzZfWDVCNEZKeHhyVEpXZmVMeVVTbjg3dko5VEllR01fVTJ0TGV1QmNycjR3eXhyUXFjS0V1OHRhdC1hQno1S2ltRHU5VTNyeFgydHlyXzVWZ2VvOUJRckw1X3ItV3l0bEFSczNhMFBlcmp0NnhoSzRGYnM2ekNGTGFFU1RuTEZMMA?oc=5" target="_blank" rel="noopener">Pollard Banknote Limited (TSX:PBL) in Focus: Small Cap Growth Stock on the S&amp;P/TSX Composite</a><span class="src">kalkine.ca</span></li><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOMjRDZUlOdGVyMk1Pc1NDUHJ2U0doRkdvUjRBX0lsWmVyMU92bC1YakFiWE8yMW5iQmR5R2h4MFhjRTQ4eXdrSkw1OFBiQTg1RHBWZW95d3JFeGdZMHZuS1JrVG5WQ2dDVkExeTFzMy1UakRfVFMzalliT3N5bElvTmhwQkY0Z2p6cDI2dXp4Z1F6WkRpeUh1aF9uczJMYVRSSjA4WXBQRVcwLTVxMGFFNA?oc=5" target="_blank" rel="noopener">Pollard Banknote (TSX:PBL) Joins the Holiday Gift Responsibly Campaign</a><span class="src">Kalkine Media</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">한미약품</div>
+          <div class="mv-meta">128940 · KOSPI 상·하위 · 436,500</div>
+        </div>
+        <div class="pill down">▼ -9.25%</div>
+      </div>
+      <div class="reason">관련 뉴스: 올해 두 번 수장 바뀌는 한미약품…대표 공백에 북경한미 숙제 산적 |</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZT1VYdkM2Sk96d1d4TFQ0cXJnYWJYb3gzcnVMSERsU21OeXNfb2FheTlSVXZ6R2c3QlRGTEEwN0FocmpZNG1rMEcwXzlldjlkcU9BSVY0OEZ3UEhIQkxRWnVsaUlnbnJ5MlViLVBiTEhfSU5L?oc=5" target="_blank" rel="noopener">올해 두 번 수장 바뀌는 한미약품…대표 공백에 북경한미 숙제 산적 |</a><span class="src">연합인포맥스</span></li><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QYjBYTXd1QjlkamtkaWhSR0lIOGdjRkRqQVFjY1NyZHZteWR2OERVTmdzaG1lTFNMYXZBMXF1SEFoWFFJdGZxS1B6UjFjV0gtcUUtMjZB?oc=5" target="_blank" rel="noopener">황상연 한미약품 대표, 취임 9개월 만에 자진 사임 결정</a><span class="src">데일리팜</span></li><li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oT0J6OFVzcnd2Y1VvMDZVMEhEUXhBTFVDMjczMnlLUnBuUTFhZHZXWm5JRTZrQ2x3SjFaRDcxcW80X1pQNWZMWXAyUTF6QmwwUlE?oc=5" target="_blank" rel="noopener">첫 외부 CEO도 9개월 만에 물러나…한미약품·한미사이언스 나란히 장중 8%대 급락</a><span class="src">매일경제 마켓</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">한진칼</div>
+          <div class="mv-meta">180640 · KOSPI 상·하위 · 194,500</div>
+        </div>
+        <div class="pill down">▼ -8.90%</div>
+      </div>
+      <div class="reason">관련 뉴스: 한진家 핵심 지분 500억에 경매로…호반, 이번에도 베팅할까[마켓인]</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQWkctRWpMU1FoXy1oRlM1dVFsSFhUdGNZdzNTSjZWdzNUb2xyeUxQNUx1dFNsMjMxa1dtR2ZMN3ZKMXl5d0d0MmlPRXdSSGowQmM1bHQ0NFpNQnhEaWhqblNROGhxSDE2c3NrZE5uNk1DV2dMV3lGU3BBVDFIVnFNag?oc=5" target="_blank" rel="noopener">한진家 핵심 지분 500억에 경매로…호반, 이번에도 베팅할까[마켓인]</a><span class="src">이데일리</span></li><li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DZ1lUeDdjOEVTTkpfSHRsVnRrRWdRUGxzM01CdThOLWgtOWdUMmNsdDFBMlBHdThnUGJaV25ieF9LU0ZnUFpweTNXYlNrSE5CTHgzQml5SmNVdl9j?oc=5" target="_blank" rel="noopener">한진칼 주가 하락 중</a><span class="src">아시아뉴스통신</span></li><li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vLWZmQmxCYTlHd3dwUHJGQWRwYzhRT0hPalZxUHQtLWs4V2YwR3FmX2FwbXFnWmJVQUUzNWUtczVZNkNLamU5NTZYV2pjc0JkTkFuTnRzeVJPVy01MVhR?oc=5" target="_blank" rel="noopener">한진칼 최대주주 재탈환 노리는 조원태…370억 주식 거래 상대방은?</a><span class="src">스마트투데이</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">한미사이언스</div>
+          <div class="mv-meta">008930 · KOSPI 상·하위 · 52,600</div>
+        </div>
+        <div class="pill down">▼ -8.52%</div>
+      </div>
+      <div class="reason">관련 뉴스: 9개월 만의 대표 퇴진…한미약품·한미사이언스 8~9% 급락[핫종목]</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEMC1oWUFMcVJWYWktaEVIdV9kTmtEblpkTmo3aVg1ZGpVbVdRaHZyVVg3QmRRMlg5c3JNN09wdnF5ZXlWSVpoVmRaUkJzZ0F0a0hQYTdlQk9EakE?oc=5" target="_blank" rel="noopener">9개월 만의 대표 퇴진…한미약품·한미사이언스 8~9% 급락[핫종목]</a><span class="src">뉴스1</span></li><li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YTVB3ZkJsa21EVzMxUVFIRmIxSS1fNzdOTUJVQ3JMQXpSQ3llUnU4NkllZ0g5Y2xvd3FuVGk5N21TeFpFeUpjejFQVnZIcTdXcTk0b2wxMUVicjll?oc=5" target="_blank" rel="noopener">[특징주] 한미약품 대표 9개월 만에 사임…한미사이언스 11%↓</a><span class="src">뉴스핌</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kM1N6R204OTF5ZDBqcUptYWVmTHV1WDl1RDNSY0tDa0t4bEd6YlBsYzIzX2xnYWExbnZjc0xHMnBHLXRVMUNxZkZHR3NSa01MN3ZKQ3FSbmNwZw?oc=5" target="_blank" rel="noopener">[특징주] 대표 사의에 한미약품·한미사이언스 동반 급락</a><span class="src">브릿지경제</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">엔비디아</div>
+          <div class="mv-meta">NVDA · 관심종목 · 138.81</div>
+        </div>
+        <div class="pill down">▼ -7.81%</div>
+      </div>
+      <div class="reason">관련 뉴스: &#34;엔비디아, 2020년 中과 비밀 합의…핵심 기술 미국 이전 금지&#34;</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5ySThIazVKSVA2TS1qaklFbTJRTEo5Zi1EQ3VkckxJNGdWcGhNOGM3Z3lEbzBjenlKVjdVd1U3Tm1jZ19WRVczRWNnbVBDc09GbDRRVWxLWENud1Y4MkJuY2VyQVppR2FDYXVrbTI1ZWQ?oc=5" target="_blank" rel="noopener">&#34;엔비디아, 2020년 中과 비밀 합의…핵심 기술 미국 이전 금지&#34;</a><span class="src">연합인포맥스</span></li><li><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbU10LWwyejVVMFZWYXRibF9WVExoQzdtT3UxYm5EQVI5YUtjcTltdE1NcTFrc0xVUHhxYXdoaUdyYndiMDVscmVaYUJxcUZtV05oZC16a1V0TENPaVRTR2J3ZGdGaElqSEpQblpZVFVscGFuSDdsRDUwVkttUkw1aS1abkhHYlBM?oc=5" target="_blank" rel="noopener">테슬라 10%·엔비디아 6% 급락… 美 기술주 휘청, 멀어지는 ‘산타 랠리’</a><span class="src">조선일보</span></li><li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYZWNYTjhLeDZOa2VoQ25zU2VjRmx0SnhMUW1Nd3dka2kwWkNxb2R1M0l2ZGpuRDhHV09tbXotbDZlN0QzdWVCMkhJa2hSN2RKLThzZS1pMnYwdEnSAWBBVV95cUxNVm9xNl9qX291QzRxRUkxajBoRXkxdjlTTG0xQkFKejVSZjJmSHI3a1pDSjd2VURpdjhieEdad2tHdGtySTRkZWN0anROUXFEM0x1NFpMc1R4d01ZMk5PNi0?oc=5" target="_blank" rel="noopener">오픈AI·MS·엔비디아, AI에이전트간 데이터 호환 연합</a><span class="src">연합뉴스</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">LG에너지솔루션</div>
+          <div class="mv-meta">373220.KS · 관심종목 · 318,000</div>
+        </div>
+        <div class="pill up">▲ +5.30%</div>
+      </div>
+      <div class="reason">관련 뉴스: LG에너지솔루션 &#34;사이버공격으로 중단된 생산시설 15곳 중 13곳 재개&#34;</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE52U2x3TXV3YU5BRXlsZVV4SGpLSHRkS1I1ejdzeWZmR3ZrZlpRSHBXUkQ2S2FHZWhnY0FNMGsxMEJlX0xaRTRZY0xjZklsTC1ESjNpNkNjajc1dVY3dXllemFVOG9qQlhTcE5JWml0T21JUkJ20gF0QVVfeXFMUGJid1Y4OU43dzNsNy05bGgxc3d1c2ZUWXFLWG5KQ3NGZXIyMHNJWHBuZ2k2T1dwVXdBcGFubFVsY1UxTG9GbkdKdFBEQ3RVOFNBSjJRdXlUOUpHeFNTQWhsUGhIaUhSWkZPamZ5bTVHelNmYW4?oc=5" target="_blank" rel="noopener">LG에너지솔루션 &#34;사이버공격으로 중단된 생산시설 15곳 중 13곳 재개&#34;</a><span class="src">MBC 뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fbHJkVHFuV0YzanRYbEltWkZNaUdLNmN5eFljWVhVVGZ4Sy1TaVJzaHo5d1Z5cF9RVXI4ZWdteFZyTm9Dd05FVXFkalR2dTRVMWRMZG9salI0TnRG?oc=5" target="_blank" rel="noopener">LG에너지솔루션, 생산시설 15곳 중 13곳 가동 재개</a><span class="src">뉴스핌</span></li><li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rM1cySzVmUHJock9LRUYzY0RWWHN0RkluWEtxU1BvSmt2Y2FISXBYU2JtVlhlZU5BaENINFhlVlR1aVNGaHJ5SDl6bzlaaHhDSERyYWxobUxIUQ?oc=5" target="_blank" rel="noopener">LG에너지솔루션, 공장 15곳 중 13곳 재가동···이르면 9일 전체 정상화</a><span class="src">경향신문</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">마이크로소프트</div>
+          <div class="mv-meta">MSFT · 관심종목 · 450.00</div>
+        </div>
+        <div class="pill down">▼ -3.66%</div>
+      </div>
+      <div class="reason">관련 뉴스: 마이크로소프트, 코파일럿 코워크와 코드에 주간 사용 한도 적용</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ta2tyam1EaDdldE45MHVIODJWWHVqaGVwaTM4R0xpOHpJVVMtc1hLeWx3RE5OZmdDMm9aczFNMllTcEtBT3dIWTd3OVJZMzd1U2FtMw?oc=5" target="_blank" rel="noopener">마이크로소프트, 코파일럿 코워크와 코드에 주간 사용 한도 적용</a><span class="src">AI 매터스</span></li><li><a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NWVBIdHlzdW41b0JISDUtYk41ejNaSDg0LUtUcHRtUW45UnFhR0RmUTZNRllxQmtTY2FfUzNTcHVNZ0RjdHVRYVNB?oc=5" target="_blank" rel="noopener">[서학개미 레이더] 마이클 버리, 마이크로소프트 2위·엔비디아 44위…평가 갈렸다</a><span class="src">코인리더스</span></li><li><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rY3F0TlF6c2FuVkVKZ3FQbWl6Xy1lSzhxMDV6MGdQZEt1WjBNZ1IwcE9kU1R3eG5NOE4ybjk3WHdWU0JrNmpUYXhmeWVwaXR6d0VGdW5CTXI3Q1NmU2dRMzRXTENLUQ?oc=5" target="_blank" rel="noopener">마이크로소프트, 1.90% 반등…엔비디아·테슬라 급락 속 나홀로 강세</a><span class="src">제민일보</span></li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <div class="mv-top">
+        <div>
+          <div class="mv-name">테슬라</div>
+          <div class="mv-meta">TSLA · 관심종목 · 410.65</div>
+        </div>
+        <div class="pill down">▼ -3.32%</div>
+      </div>
+      <div class="reason">관련 뉴스: 테슬라·스페이스X 합병 무산…테슬라 향후 주가는?</div>
+      <ul class="rel">
+        <li><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMDJDQUg0UkNtSzVwcGw0VG5CUHB3UlpZWnZRQ1N3eUZrek9fekFnaDhROFhERHhkQlpKT3dkV1B1RG5MemJvLXpyVkJBQ1VlZmR3SGsyZ0FFZV9oalRUbC1YTERMVklacG9tc1B2dlRveFhYc2FqNHpLNWpzTDVjODIxNUJhYTFvSnVR?oc=5" target="_blank" rel="noopener">테슬라·스페이스X 합병 무산…테슬라 향후 주가는?</a><span class="src">조선일보</span></li><li><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE1saXVaTUhxaDhBOEVzNjNMR2czMkZzajFSZ2pFU2NTWWhqY0hscmsxRHo0ZzNzTElWWnhldlVSY084RG1BbmV0U0ZxN0hDVEhPNmF3MzQwMTQzU05nUXdBemNFaFl2RUFMS2NONURsQmxpSkZUdUFjRWt30gF6QVVfeXFMT2hQTU5sS1Fwd2dMRy1LNmRKczFtTDZtSnRaUHhFYXQtbzVPRmN4U0ZYV0RhQlo4SGxsd1dqRzhkX3gzek1sR0M2Yk5GdnBMZEFHeEVRNzR1MmtMX0ZpZy1wRkZDRXYxcDE5cXBELV9QelJnSTF1SUZ6ZUE?oc=5" target="_blank" rel="noopener">테슬라-스페이스X 합병 무산‥뉴욕증시 일제 하락</a><span class="src">MBC 뉴스</span></li><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yZnZ4dVBNSUlPVGpITWFSVFhzdmttTDFxbXFES3FxVmZqdU1IM1JIQ2RQMUY2S2JqSDNaSmlKZmJkNUh2YkhBRGJfX3JYUDRzYzBiMkk1NzRULU5FR0ZVOF9lVS1ESkk00gFuQVVfeXFMTzRKTVE1eFJlbFNVQjdJamttaEVRQXJQTGNMOFJ3QjQwdUVmN3VDaUFpZFRaSFpuV29CblFlQy0tYTJXVlVnbWR0aGl2ZllXR3lmUG83OGtNQ1dvdzJZd2pRZUJxU2NfQkdEVl9WaEE?oc=5" target="_blank" rel="noopener">[속보]테슬라 &#34;스페이스X와 합병 논의 중단…기업가치 합의 안 돼&#34;</a><span class="src">머니투데이</span></li>
+      </ul>
+    </div>
+    
+  </div>
+  
+
+  <h2>오늘 꼭 알아야 할 뉴스 <small>정치·경제·사회·국제·IT 전반</small></h2>
+  <div class="grid news">
+    
+    <div class="card">
+      <h3>🇰🇷 국내</h3>
+      <ol>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uOWtPd09fZjk2SDR3N2MxYklxNm5yZFhBcHIzdDcwUm82UDAxVEttUWZYekowS3M1RjJBY1F3RXVNYVpuMmRZc01lVjRPVGxSRFZWR1lZclNfTlk?oc=5" target="_blank" rel="noopener">대전서 여성 돈 빼앗고 흉기로 살해한 피의자 신상공개…32살 지성오</a><span class="src">KBS 뉴스</span></div>
+          
+          
+          
+        </li>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE02dm5BaGtiZzJ4MWdZN0NueDNqZXZFeXZZaHJsOVRwaUNKWlE3NFlyUHFyQ0NOYnJHSU9QaUt1V2tBYXYxa3lNMm5sdVdVUGROMkZ2SWpvcVJwaFpmaTFhVUZmU3g?oc=5" target="_blank" rel="noopener">경북 영덕 회동저수지 제방 일부 유실…주민 대피명령</a><span class="src">한겨레</span></div>
+          
+          
+          
+        </li>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1MOTAxbVFTMnAyS1FwZ3A2cWpaelJfQ1lDMWpRNFQxQmxMOHZCYVFHT243V3piVms0eHVxejJtVzFicWhYVnF1a3RrcTlwVTYtamxvV1NsSFJaN3Fwa3psNmliM1M5bkcwRUJ0RA?oc=5" target="_blank" rel="noopener">방한객 3000만 시대 2028년으로 앞당긴다…&#39;지역관광 대전환&#39;</a><span class="src">정책브리핑</span></div>
+          
+          
+          
+        </li>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE52U2x3TXV3YU5BRXlsZVV4SGpLSHRkS1I1ejdzeWZmR3ZrZlpRSHBXUkQ2S2FHZWhnY0FNMGsxMEJlX0xaRTRZY0xjZklsTC1ESjNpNkNjajc1dVY3dXllemFVOG9qQlhTcE5JWml0T21JUkJ20gF0QVVfeXFMUGJid1Y4OU43dzNsNy05bGgxc3d1c2ZUWXFLWG5KQ3NGZXIyMHNJWHBuZ2k2T1dwVXdBcGFubFVsY1UxTG9GbkdKdFBEQ3RVOFNBSjJRdXlUOUpHeFNTQWhsUGhIaUhSWkZPamZ5bTVHelNmYW4?oc=5" target="_blank" rel="noopener">LG에너지솔루션 &#34;사이버공격으로 중단된 생산시설 15곳 중 13곳 재개&#34;</a><span class="src">MBC 뉴스</span></div>
+          
+          
+          
+        </li>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1EN2ctc1ExeEVyaWN1OGtFRnd6d0o2clFWZE51MHd3WUs3WlZtbUFmQktGZGdvT2s0bDVHcnlHSlVZTWtpUnlXd0luMVJFV1Joc0Y0WGd4SUtYa2JjVGRxU2ZlamJOOU1TYlNMV29fcmc?oc=5" target="_blank" rel="noopener">테슬라·스페이스X 합병 무산 후 투자자가 기대할 수 있는 것은</a><span class="src">연합인포맥스</span></div>
+          
+          
+          
+        </li>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQSWl6VHk3VXR6Si0tYzRrX1Z4bkFfbE1IRFZHdm9qc0JQdEUzY3Q3a2ctcEg3NlYtNzJBeExPancwYlpSa2k2RkI5REtVaXB1YTlMOXlwTVk5QnlkaUFDeS1RYXJ3Zw?oc=5" target="_blank" rel="noopener">코스피, 5200선 아래서 출발…삼전닉스 동반 하락</a><span class="src">KBS 뉴스</span></div>
+          
+          
+          
+        </li>
+        
+      </ol>
+    </div>
+    
+    <div class="card">
+      <h3>🌍 해외</h3>
+      <ol>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQY2VXRnZtUlpXUTVpNEphb1kxdFV4dnRJQmhXeG85eHVsY1l6M2kxa1MxTUhBOGkxNi1ES0UxblNXY1VXamppLU1qVElidkZIelBVQWNXend4LVRKbmt5QjRoVnozcFFiaVVsUHk2YWtNMTFpandDVGc3SngtSnNhQ2l6cUZ6R1Y0OXdBUQ?oc=5" target="_blank" rel="noopener">As Germany&#39;s far-right AfD prepares to govern its first state, resistance is growing</a><span class="src">NPR</span></div>
+          
+          
+          
+        </li>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPalgxNzRQQnJmX25MOHZySEFXRHRYY1dSWFpJRnRtTVJFY0gyUGpZMkdjLUdnVTB0cXJHM29HX0N1VmxoSUl0aDZFSi01WjVSME1ERUpweWtoUmxsUElhOG42U3NGUTdjNFJRU0NIUFZpejVkVTY0OERyX1pEeDlSUEZob3M?oc=5" target="_blank" rel="noopener">French billionaire Vincent Bolloré slapped inside courthouse</a><span class="src">Financial Times</span></div>
+          
+          
+          
+        </li>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1odUdUeFpjRXpUZGZGSGp6eG1sanY0MVhiRWV4REdLdmIwOEs3MDVDTEczTlZmclBsQm9jdWFtdlJlQWpyRmZhUWNIb0E5Q2lzQ2F2ZnEzbkJvSDZrcHpNeVRNUWpCR3BnZXptVWllRQ?oc=5" target="_blank" rel="noopener">트럼프 “셧다운 발생하면 아시아·유럽서 미군 철수”…민주당 압박</a><span class="src">한겨레</span></div>
+          
+          
+          
+        </li>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNc2F3SnA0YnU2OTUxNnhSRUFNSnZfdzd0QnNyQUxuZE5jMmQzRi1OdUpCRUYzTEZiOVRvUkotMEJPRHd2V29aVVA5M2RsYnBHZFpRSzNVRERNQW5SNnVGT2FLaHllZUt4RW1EektQbkVkaFhjT0pXMjdjc0VkUnA0MldNY3RlRW5tMEktc21naEVLeHNTcWRBTlJsdUp5UQ?oc=5" target="_blank" rel="noopener">‘실각’ 네타냐후, 트럼프도 손절하나 “통화 요청에 손사래”</a><span class="src">조선일보</span></div>
+          
+          
+          
+        </li>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MMHh4WWFxOUNkQnBYSW1oQml1dGFYU2JGUTVyYTE5M1lNNEJxTWMyclhDTG9wb1l6WV80LWJPQXhYaWZ4UVg2U2pZRndNWDBzcG1hNEhiVkxYQWPSAWBBVV95cUxNb2lVdjZBTjVZQlNDMUhrV3N0XzQ2MTJ5bjBvWmpXY2ZrMENrejdJcjlxb2hWUDZZSWJYbkxzNzN0UkdMc0c1ZDQ3NDg1ZlJhVUdsYTJyTUtrWGcyVm1RNkk?oc=5" target="_blank" rel="noopener">젤렌스키 &#34;러, 전장서 약해져…르펜 대통령 되면 걱정&#34;(종합)</a><span class="src">연합뉴스</span></div>
+          
+          
+          
+        </li>
+        
+        <li>
+          <div class="t"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBuRk9GOFZqRy1xNHBaV1RLMWl6YmEwZW5ObW8yR2pRYUZmcTlOVXlmR2xfc2lVR2NVSU90WllnemtZS1B2U2xvYjNuRG9ycXNpTWFicXh4WjVwY3BIQkNnTVRLajVENkZJX0R5aS1Ham85UThF0gF0QVVfeXFMT0FaRUN5VVBlSUtFNVVWYmU0YXpoRWNMT0RjM2hpQTVqaVlfa1JTSW1OSGYzMkZQVXlTaUJHM1g0ZlQ2eFhzbG5PcGJxNHNkRXNtdXRMS2ZJMlFUNkdaVU1oWm1jUWpZMXFYTm1fSW50ZW5JcjQ?oc=5" target="_blank" rel="noopener">뉴욕 지하철 중국계 이민자 폭행 사망‥10대 2명 살인 혐의 기소</a><span class="src">MBC 뉴스</span></div>
+          
+          
+          
+        </li>
+        
+      </ol>
+    </div>
+    
+  </div>
+
+  
+
+  <footer>
+    시세: Yahoo Finance, 네이버 증권 · 뉴스: Google News · 원인 분석은 뉴스 제목을 근거로 한 AI 추정이며 사실과 다를 수 있습니다. 투자 판단의 책임은 본인에게 있습니다.
+    · <a href="archive/">지난 브리핑</a>
+  </footer>
+</div>
+</body>
+</html>
