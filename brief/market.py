@@ -32,7 +32,9 @@ def fetch_quotes(items: list[dict], period: str = "2mo", points: int = 20) -> li
         scale = float(it.get("scale", 1))
         try:
             hist = yf.Ticker(it["symbol"]).history(period=period, interval="1d", auto_adjust=False)
-            closes = [float(x) * scale for x in hist["Close"].dropna().tolist()]
+            series = hist["Close"].dropna()
+            closes = [float(x) * scale for x in series.tolist()]
+            dates = [d.strftime("%m/%d") for d in series.index]
             if len(closes) >= 2:
                 last, prev = closes[-1], closes[-2]
                 window = closes[-points:]
@@ -47,7 +49,8 @@ def fetch_quotes(items: list[dict], period: str = "2mo", points: int = 20) -> li
                     high=max(window),
                     low=min(window),
                     spark=[round(x, 4) for x in window],
-                    as_of=hist["Close"].dropna().index[-1].strftime("%Y-%m-%d"),
+                    dates=dates[-points:],
+                    as_of=series.index[-1].strftime("%Y-%m-%d"),
                 )
             else:
                 q["error"] = "데이터 없음"
