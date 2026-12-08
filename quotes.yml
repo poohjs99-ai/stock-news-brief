@@ -1,0 +1,46 @@
+name: quotes
+
+# 시세만 갱신 (장중 30분마다). AI를 쓰지 않아 비용이 들지 않습니다.
+on:
+  schedule:
+    # UTC 기준 (KST = UTC+9). GitHub 사정으로 몇 분~수십 분 늦게 실행될 수 있습니다.
+    - cron: "*/30 0-6 * * 1-5"    # 국내장: 평일 09:00~15:30 KST
+    - cron: "*/30 13-21 * * 1-5"  # 미국장: 평일 22:30~06:00 KST (서머타임 포함)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: quotes
+  cancel-in-progress: true
+
+jobs:
+  quotes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 시세 갱신
+        run: python -m brief.main --mode quotes
+
+      - name: 사이트에 반영
+        run: |
+          git config user.name  "brief-bot"
+          git config user.email "brief-bot@users.noreply.github.com"
+          git add docs/data/quotes.json
+          git diff --cached --quiet && exit 0
+          git commit -m "quotes: $(TZ=Asia/Seoul date '+%m-%d %H:%M')"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs && git push && exit 0
+            sleep $((i * 5))
+          done
+          exit 1

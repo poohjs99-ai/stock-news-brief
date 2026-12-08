@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f5f2">
+<title>시장 브리핑</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --bg:#f6f5f2; --card:#fff; --ink:#191a1c; --sub:#6b6f76; --line:#e7e5e0; --soft:#efede8;
+    --up:#e5383b; --up-bg:#fdecec; --down:#1d6fe0; --down-bg:#e8f0fd; --flat:#8a8f98;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#121315; --card:#1b1d20; --ink:#ececee; --sub:#9a9fa7; --line:#2b2e33; --soft:#24272b;
+      --up:#ff6b6b; --up-bg:#3a1f21; --down:#5ea2ff; --down-bg:#1b2840; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+       font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none} a:hover{text-decoration:underline}
+  button{font:inherit;color:inherit}
+
+  /* 상단 */
+  .top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+  .top-in{max-width:1080px;margin:0 auto;padding:12px 18px 0}
+  .brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .brand h1{font-size:19px;margin:0;font-weight:800;letter-spacing:-.02em}
+  .stamp{font-size:12px;color:var(--sub);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .stamp .live{display:inline-flex;align-items:center;gap:5px}
+  .stamp .dot{width:7px;height:7px;border-radius:50%;background:#2fb36b}
+  .stamp button{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:0 8px;cursor:pointer;font-size:12px}
+  nav.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-top:8px}
+  nav.tabs::-webkit-scrollbar{display:none}
+  nav.tabs button{flex:0 0 auto;border:0;background:none;padding:9px 12px 10px;cursor:pointer;color:var(--sub);
+    font-size:15px;font-weight:600;border-bottom:2.5px solid transparent;white-space:nowrap}
+  nav.tabs button:hover{color:var(--ink)}
+  nav.tabs button.on{color:var(--ink);border-bottom-color:var(--ink)}
+
+  main{max-width:1080px;margin:0 auto;padding:20px 18px 60px;min-height:70vh}
+  .banner{border-radius:10px;padding:10px 14px;margin-bottom:16px;font-size:14px}
+  .banner.demo{background:#fff4d6;color:#6b4e00;border:1px solid #f0d58a}
+  .banner.arc{background:var(--soft);border:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;align-items:center}
+  .banner.arc button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:3px 10px;cursor:pointer}
+
+  h2{font-size:17px;margin:28px 0 10px;font-weight:700;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  h2:first-child{margin-top:0}
+  h2 small{font-weight:400;color:var(--sub);font-size:13px}
+  .headline{font-size:25px;line-height:1.35;margin:0 0 10px;font-weight:800;letter-spacing:-.02em}
+  .overview{margin:0;font-size:16px;max-width:820px}
+  .muted{color:var(--sub)} .small{font-size:13px}
+  .grid{display:grid;gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
+  .num{font-variant-numeric:tabular-nums}
+  .chg{font-weight:700;font-variant-numeric:tabular-nums}
+
+  /* 핵심 숫자 */
+  .kpis{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+  .kpi .n{font-size:13px;color:var(--sub)}
+  .kpi .p{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.3}
+  .kpi{cursor:pointer} .kpi:hover{border-color:var(--sub)}
+
+  /* 지수·원자재 카드 */
+  .qcards{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));align-items:start}
+  .q .n{font-size:14px;color:var(--sub)}
+  .q .p{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+  .q .row{display:flex;justify-content:space-between;align-items:baseline}
+  .periods{display:flex;gap:14px;font-size:12px;color:var(--sub);margin-top:6px;font-variant-numeric:tabular-nums}
+  .periods b{font-weight:600}
+  svg.spark{display:block;width:100%;height:40px;margin-top:8px}
+  .note{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:13px}
+  .note a{display:block;color:var(--sub);margin-top:3px}
+
+  /* 큰 차트 (환율) */
+  .fxcards{grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
+  .chart{position:relative;margin:10px 0 4px}
+  .chart svg{display:block;width:100%;height:120px;touch-action:none}
+  .chart .tip{position:absolute;top:-4px;transform:translateX(-50%);background:var(--ink);color:var(--bg);font-size:12px;
+    padding:2px 7px;border-radius:6px;white-space:nowrap;pointer-events:none;display:none;font-variant-numeric:tabular-nums}
+  .range{display:flex;justify-content:space-between;color:var(--sub);font-size:12px;font-variant-numeric:tabular-nums}
+  table.t{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  table.t td,table.t th{padding:7px 6px;border-top:1px solid var(--line);text-align:right;white-space:nowrap}
+  table.t th{font-size:12px;color:var(--sub);font-weight:500;border-top:0}
+  table.t td:first-child,table.t th:first-child{text-align:left}
+  .fx table.t td{padding:4px 0}
+
+  /* 급등락 */
+  .movers{grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
+  .mv-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+  .mv-name{font-weight:700;font-size:16px}
+  .mv-meta{font-size:12px;color:var(--sub)}
+  .pill{font-size:15px;font-weight:800;border-radius:8px;padding:3px 9px;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .pill.up{background:var(--up-bg)} .pill.down{background:var(--down-bg)}
+  .reason{margin:10px 0 6px;font-size:14px}
+  .tag{display:inline-block;font-size:11px;color:var(--sub);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:4px;vertical-align:1px}
+  ul.rel{list-style:none;margin:8px 0 0;padding:0;font-size:13px}
+  ul.rel li{padding:3px 0;border-top:1px solid var(--line)}
+  .src{color:var(--sub);font-size:12px;margin-left:4px}
+
+  /* 관심종목 표 */
+  .tablewrap{overflow-x:auto}
+  .watch td.sp{width:110px} .watch svg{width:100px;height:26px;display:block;margin-left:auto}
+  .watch .nm{font-weight:600} .watch .sy{color:var(--sub);font-size:12px;margin-left:4px}
+
+  /* 뉴스 */
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+  .chips button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:3px 12px;cursor:pointer;font-size:13px}
+  .chips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .news{grid-template-columns:1fr 1fr;align-items:start}
+  @media (max-width:760px){ .news{grid-template-columns:1fr} .headline{font-size:21px} }
+  .news h3{font-size:15px;margin:0 0 4px}
+  .news ol{margin:0;padding:0;list-style:none}
+  .news li{padding:12px 0;border-top:1px solid var(--line)}
+  .news li:first-child{border-top:0}
+  .news .tt{font-weight:600}
+  .news .s{font-size:14px;margin-top:3px}
+  .news .w{font-size:13px;color:var(--sub);margin-top:2px}
+  .news .o{font-size:12px;color:var(--sub)}
+  .cat{display:inline-block;font-size:11px;font-weight:600;color:var(--sub);background:var(--soft);border-radius:6px;padding:0 6px;margin-right:6px;vertical-align:1px}
+
+  .compact li{padding:7px 0}
+  .watchpts li{margin:4px 0}
+  .arch a{display:flex;justify-content:space-between;gap:12px;padding:11px 2px;border-top:1px solid var(--line);cursor:pointer}
+  .arch a:first-child{border-top:0}
+  .empty{color:var(--sub);font-size:14px;padding:8px 0}
+  footer{max-width:1080px;margin:0 auto;padding:0 18px 40px;color:var(--sub);font-size:12px}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <div class="brand"><h1>📊 시장 브리핑</h1><div class="stamp" id="stamp"></div></div>
+  <nav class="tabs" id="tabs">
+    <button data-tab="home">요약</button>
+    <button data-tab="indices">주요지수</button>
+    <button data-tab="fx">환율</button>
+    <button data-tab="movers">급등락·원인</button>
+    <button data-tab="watch">관심종목</button>
+    <button data-tab="macro">금리·원자재</button>
+    <button data-tab="news">뉴스</button>
+    <button data-tab="archive">지난 브리핑</button>
+  </nav>
+</div></header>
+<main id="view"><p class="empty">불러오는 중…</p></main>
+<footer>시세: Yahoo Finance, 네이버 증권 (무료 데이터라 지연될 수 있음) · 뉴스: Google News · 등락 원인은 뉴스 제목을 근거로 한 AI 추정이며 사실과 다를 수 있습니다. 투자 판단의 책임은 본인에게 있습니다.</footer>
+<!--DATA-->
+<script>
+(() => {
+  // ───────── 상태 ─────────
+  let B = window.__BRIEF__ || null;      // AI 분석·뉴스 (하루 2회)
+  let Q = window.__QUOTES__ || null;     // 시세 (장중 30분마다)
+  let ARC = window.__ARCHIVE__ || null;  // 지난 브리핑 목록
+  let archiveLabel = null;               // 지난 브리핑 보는 중이면 그 이름
+  let tab = (location.hash || "#home").slice(1);
+  let newsCat = "전체";
+  const STANDALONE = !!window.__BRIEF__;
+  const TABS = ["home","indices","fx","movers","watch","macro","news","archive"];
+  if (!TABS.includes(tab)) tab = "home";
+
+  // ───────── 도우미 ─────────
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const fmt = (v) => v == null ? "—" : (Math.abs(v) >= 10000
+      ? v.toLocaleString("ko-KR", {maximumFractionDigits: 0})
+      : v.toLocaleString("ko-KR", {minimumFractionDigits: 2, maximumFractionDigits: 2}));
+  const pct = (v) => v == null ? "—" : (v > 0 ? "+" : "") + v.toFixed(2) + "%";
+  const cls = (v) => v == null || v === 0 ? "flat" : (v > 0 ? "up" : "down");
+  const arrow = (v) => v == null || v === 0 ? "" : (v > 0 ? "▲ " : "▼ ");
+  const chg = (v) => `<span class="chg ${cls(v)}">${arrow(v)}${pct(v)}</span>`;
+
+  function spark(vals, w = 120, h = 40, c) {
+    if (!vals || vals.length < 2) return "";
+    const lo = Math.min(...vals), hi = Math.max(...vals), r = (hi - lo) || 1, st = w / (vals.length - 1);
+    const pts = vals.map((v, i) => `${(i * st).toFixed(1)},${(h - 3 - (v - lo) / r * (h - 6)).toFixed(1)}`).join(" ");
+    return `<svg class="spark ${c}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="1.7" vector-effect="non-scaling-stroke"/></svg>`;
+  }
+
+  function bigChart(q, key) {
+    const vals = q.spark || [], dates = q.dates || [];
+    if (vals.length < 2) return "";
+    const w = 300, h = 120, lo = Math.min(...vals), hi = Math.max(...vals), r = (hi - lo) || 1, st = w / (vals.length - 1);
+    const y = (v) => (h - 6 - (v - lo) / r * (h - 14)).toFixed(1);
+    const pts = vals.map((v, i) => `${(i * st).toFixed(1)},${y(v)}`).join(" ");
+    const c = cls(q.chg_period);
+    return `<div class="chart" data-key="${key}">
+      <svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" class="${c}">
+        <polygon points="0,${h} ${pts} ${w},${h}" fill="currentColor" opacity=".08"/>
+        <polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/>
+        <line class="cx" x1="0" x2="0" y1="0" y2="${h}" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke" opacity="0"/>
+      </svg><div class="tip"></div></div>`;
+  }
+  const chartData = {};
+
+  function timeAgo(iso) {
+    if (!iso) return "";
+    const m = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+    if (m < 1) return "방금";
+    if (m < 60) return `${m}분 전`;
+    if (m < 60 * 24) return `${Math.floor(m / 60)}시간 전`;
+    return `${Math.floor(m / 1440)}일 전`;
+  }
+
+  // ───────── 데이터 합치기 ─────────
+  function movers() {
+    const reasons = {};
+    (B?.movers || []).forEach(m => reasons[m.symbol] = m);
+    const live = (Q?.movers || []).map(m => {
+      const r = reasons[m.symbol];
+      return r ? {...m, reason: r.reason, confidence: r.confidence, related: r.related} : {...m};
+    }).sort((a, b) => Math.abs(b.change_pct || 0) - Math.abs(a.change_pct || 0));
+    const liveSet = new Set(live.map(m => m.symbol));
+    const earlier = (B?.movers || []).filter(m => !liveSet.has(m.symbol));
+    return {live, earlier};
+  }
+
+  // ───────── 탭 화면 ─────────
+  function bannerHTML() {
+    let h = "";
+    if (B?.demo) h += `<div class="banner demo">⚠️ 예시 데이터로 만든 화면입니다. 실제 시세·뉴스가 아닙니다.</div>`;
+    if (archiveLabel) h += `<div class="banner arc"><span>📁 지난 브리핑 보는 중: <b>${esc(archiveLabel)}</b></span><button id="backLatest">최신으로 돌아가기</button></div>`;
+    return h;
+  }
+
+  function moverCard(m) {
+    const kind = m.source === "market" ? `${esc(m.market || "")} 상·하위` : "관심종목";
+    const reason = m.reason
+      ? `${esc(m.reason)}${m.confidence && m.confidence !== "-" ? `<span class="tag">근거 ${esc(m.confidence)}</span>` : ""}`
+      : `<span class="muted">원인 분석은 다음 브리핑(07:40 / 16:10) 때 업데이트돼요.</span>`;
+    const rel = (m.related || []).length
+      ? `<ul class="rel">${m.related.map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a><span class="src">${esc(n.source)}</span></li>`).join("")}</ul>` : "";
+    return `<div class="card"><div class="mv-top"><div><div class="mv-name">${esc(m.name)}</div>
+      <div class="mv-meta">${esc(m.symbol)} · ${kind}${m.price != null ? " · " + fmt(m.price) : ""}</div></div>
+      <div class="pill ${cls(m.change_pct)}">${arrow(m.change_pct)}${pct(m.change_pct)}</div></div>
+      <div class="reason">${reason}</div>${rel}</div>`;
+  }
+
+  function newsItem(n, compact) {
+    const cat = n.category ? `<span class="cat">${esc(n.category)}</span>` : "";
+    const orig = n.orig_title && n.orig_title !== n.title && /^[\x00-\x7F]*$/.test(n.orig_title) ? `<div class="o">${esc(n.orig_title)}</div>` : "";
+    if (compact) return `<li>${cat}<a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`;
+    return `<li><div class="tt">${cat}<a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a><span class="src">${esc(n.source)}</span></div>${orig}
+      ${n.summary ? `<div class="s">${esc(n.summary)}</div>` : ""}${n.why ? `<div class="w">→ ${esc(n.why)}</div>` : ""}</li>`;
+  }
+
+  const views = {
+    home() {
+      const kp = [...(Q?.indices || []).slice(0, 4).map(q => [q, "indices"]), ...(Q?.fx || []).map(q => [q, "fx"])];
+      const {live} = movers();
+      return `
+        <p class="muted small" style="margin:0 0 4px">${esc(B?.date_label || "")} 브리핑 · ${B?.ai ? "AI 분석" : "기본 요약"}</p>
+        <h2 class="headline">${esc(B?.headline || "브리핑 준비 중")}</h2>
+        <p class="overview">${esc(B?.overview || "")}</p>
+        <h2>핵심 숫자 <small>누르면 자세히</small></h2>
+        <div class="grid kpis">${kp.map(([q, t]) => `<div class="card kpi" data-go="${t}"><div class="n">${esc(q.name)}${(q.unit || "").includes("100") ? " (100엔)" : ""}</div><div class="p">${fmt(q.price)}</div>${chg(q.change_pct)}</div>`).join("")}</div>
+        <h2>급등락 TOP <small><a href="#movers">전체 보기 →</a></small></h2>
+        ${live.length ? `<div class="grid movers">${live.slice(0, 4).map(moverCard).join("")}</div>` : `<p class="empty">기준 이상 움직인 종목이 없습니다.</p>`}
+        <h2>꼭 알아야 할 뉴스 <small><a href="#news">전체 보기 →</a></small></h2>
+        <div class="grid news">
+          <div class="card"><h3>🇰🇷 국내</h3><ol class="compact">${(B?.domestic_news || []).slice(0, 4).map(n => newsItem(n, true)).join("") || `<li class="empty">없음</li>`}</ol></div>
+          <div class="card"><h3>🌍 해외</h3><ol class="compact">${(B?.world_news || []).slice(0, 4).map(n => newsItem(n, true)).join("") || `<li class="empty">없음</li>`}</ol></div>
+        </div>
+        ${(B?.watch_points || []).length ? `<h2>지켜볼 점</h2><div class="card"><ul class="watchpts">${B.watch_points.map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>` : ""}`;
+    },
+
+    indices() {
+      const notes = B?.index_notes || {};
+      return `<h2>주요 지수 <small>최근 20거래일 추이</small></h2>
+        <div class="grid qcards">${(Q?.indices || []).map(q => {
+          const n = notes[q.symbol];
+          return `<div class="card q"><div class="row"><span class="n">${esc(q.name)}</span>${chg(q.change_pct)}</div>
+            <div class="p">${fmt(q.price)}</div>${spark(q.spark, 120, 40, cls(q.change_pct))}
+            <div class="periods"><span>1주 <b class="${cls(q.chg_1w)}">${pct(q.chg_1w)}</b></span><span>1개월 <b class="${cls(q.chg_1m)}">${pct(q.chg_1m)}</b></span></div>
+            ${n ? `<div class="note">💬 ${esc(n.reason)}${(n.news || []).map(x => `<a href="${esc(x.link)}" target="_blank" rel="noopener">↗ ${esc(x.title)}</a>`).join("")}</div>` : ""}</div>`;
+        }).join("")}</div>`;
+    },
+
+    fx() {
+      return `<h2>환율 추이 <small>최근 약 3개월 · 그래프에 손가락/마우스를 올리면 날짜별 값</small></h2>
+        <div class="grid fxcards">${(Q?.fx || []).map((q, i) => {
+          chartData["fx" + i] = q;
+          return `<div class="card fx"><div class="q"><div class="row"><span class="n"><b style="color:var(--ink)">${esc(q.name)}</b> ${esc(q.unit || "")}</span>${chg(q.change_pct)}</div>
+            <div class="p">${fmt(q.price)}</div></div>${bigChart(q, "fx" + i)}
+            <div class="range"><span>저 ${fmt(q.low)}</span><span>고 ${fmt(q.high)}</span></div>
+            <table class="t"><tr><td>1주</td><td class="${cls(q.chg_1w)}">${pct(q.chg_1w)}</td></tr>
+            <tr><td>1개월</td><td class="${cls(q.chg_1m)}">${pct(q.chg_1m)}</td></tr>
+            <tr><td>3개월</td><td class="${cls(q.chg_period)}">${pct(q.chg_period)}</td></tr></table></div>`;
+        }).join("")}</div>
+        ${B?.fx_note ? `<h2>환율 흐름 분석</h2><div class="card">${esc(B.fx_note)}</div>` : ""}`;
+    },
+
+    movers() {
+      const {live, earlier} = movers();
+      return `<h2>지금 급등락 종목 <small>관심종목 ±${Q?.threshold ?? 3}% 이상 + 시장별 상승·하락 상위</small></h2>
+        ${live.length ? `<div class="grid movers">${live.map(moverCard).join("")}</div>` : `<p class="empty">기준 이상 움직인 종목이 없습니다.</p>`}
+        ${earlier.length ? `<h2>브리핑 시점(${esc(B?.generated_at?.slice(11) || "")}) 급등락 <small>지금은 목록에서 빠진 종목</small></h2><div class="grid movers">${earlier.map(moverCard).join("")}</div>` : ""}`;
+    },
+
+    watch() {
+      const rows = (Q?.watchlist || []).slice().sort((a, b) => Math.abs(b.change_pct || 0) - Math.abs(a.change_pct || 0));
+      return `<h2>관심종목 <small>등락률 큰 순 · 종목은 config.yaml에서 바꿀 수 있어요</small></h2>
+        <div class="card tablewrap"><table class="t watch"><tr><th>종목</th><th>현재가</th><th>전일비</th><th>1주</th><th>1개월</th><th>20일 추이</th></tr>
+        ${rows.map(q => `<tr><td><span class="nm">${esc(q.name)}</span><span class="sy">${esc(q.symbol)}</span></td>
+          <td>${fmt(q.price)}</td><td class="${cls(q.change_pct)}"><b>${pct(q.change_pct)}</b></td>
+          <td class="${cls(q.chg_1w)}">${pct(q.chg_1w)}</td><td class="${cls(q.chg_1m)}">${pct(q.chg_1m)}</td>
+          <td class="sp">${spark(q.spark, 100, 26, cls(q.change_pct))}</td></tr>`).join("")}</table></div>`;
+    },
+
+    macro() {
+      return `<h2>금리 · 원자재 · 코인 <small>최근 20거래일 추이</small></h2>
+        <div class="grid qcards">${(Q?.macro || []).map(q => `<div class="card q"><div class="row"><span class="n">${esc(q.name)}</span>${chg(q.change_pct)}</div>
+          <div class="p">${fmt(q.price)}</div>${spark(q.spark, 120, 40, cls(q.change_pct))}
+          <div class="periods"><span>1주 <b class="${cls(q.chg_1w)}">${pct(q.chg_1w)}</b></span><span>1개월 <b class="${cls(q.chg_1m)}">${pct(q.chg_1m)}</b></span></div></div>`).join("")}</div>`;
+    },
+
+    news() {
+      const all = [...(B?.domestic_news || []), ...(B?.world_news || [])];
+      const cats = ["전체", ...new Set(all.map(n => n.category).filter(Boolean))];
+      const f = (list) => newsCat === "전체" ? list : list.filter(n => n.category === newsCat);
+      const d = f(B?.domestic_news || []), w = f(B?.world_news || []);
+      return `<h2>오늘 꼭 알아야 할 뉴스 <small>${esc(B?.generated_at || "")} 기준 · 정치·경제·사회·국제·IT 전반</small></h2>
+        <div class="chips">${cats.map(c => `<button data-cat="${esc(c)}" class="${c === newsCat ? "on" : ""}">${esc(c)}</button>`).join("")}</div>
+        <div class="grid news">
+          <div class="card"><h3>🇰🇷 국내</h3><ol>${d.map(n => newsItem(n)).join("") || `<li class="empty">해당 분야 뉴스가 없어요.</li>`}</ol></div>
+          <div class="card"><h3>🌍 해외</h3><ol>${w.map(n => newsItem(n)).join("") || `<li class="empty">해당 분야 뉴스가 없어요.</li>`}</ol></div>
+        </div>`;
+    },
+
+    archive() {
+      if (!ARC) { loadArchiveList(); return `<p class="empty">불러오는 중…</p>`; }
+      if (!ARC.length) return `<p class="empty">아직 지난 브리핑이 없어요.</p>`;
+      return `<h2>지난 브리핑 <small>누르면 그 시점의 화면을 볼 수 있어요</small></h2>
+        <div class="card arch">${ARC.map(a => `<a data-stamp="${esc(a.stamp)}" data-label="${esc(a.label)}"><span><b>${esc(a.stamp.slice(0, 10))}</b> ${esc(a.label.split(" ").pop())}</span><span class="muted small">${esc(a.headline)}</span></a>`).join("")}</div>`;
+    },
+  };
+
+  // ───────── 그리기 ─────────
+  function render() {
+    document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+    if (!B && !Q) { $("#view").innerHTML = `<p class="empty">데이터가 아직 없어요. GitHub Actions에서 daily-brief를 한 번 실행해 주세요.</p>`; return; }
+    $("#view").innerHTML = bannerHTML() + views[tab]();
+    const back = $("#backLatest");
+    if (back) back.onclick = () => { archiveLabel = null; load(); };
+    renderStamp();
+  }
+
+  function renderStamp() {
+    const s = archiveLabel ? `<span>📁 ${esc(archiveLabel)}</span>` :
+      `<span class="live"><span class="dot"></span>시세 ${esc(Q?.updated_at?.slice(11) || "—")} (${timeAgo(Q?.updated_iso)})</span>
+       <span>분석·뉴스 ${esc(B?.generated_at?.slice(5).replace("-", "/") || "—")}</span>
+       ${STANDALONE ? "" : `<button id="refresh" title="새로고침">↻</button>`}`;
+    $("#stamp").innerHTML = s;
+    const r = $("#refresh"); if (r) r.onclick = () => load(true);
+  }
+
+  // ───────── 이벤트 ─────────
+  $("#tabs").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    location.hash = b.dataset.tab;
+  });
+  window.addEventListener("hashchange", () => {
+    const t = location.hash.slice(1); if (TABS.includes(t)) { tab = t; render(); window.scrollTo(0, 0); }
+  });
+  $("#view").addEventListener("click", async e => {
+    const go = e.target.closest("[data-go]"); if (go) { location.hash = go.dataset.go; return; }
+    const c = e.target.closest("[data-cat]"); if (c) { newsCat = c.dataset.cat; render(); return; }
+    const a = e.target.closest("[data-stamp]");
+    if (a && !STANDALONE) {
+      try {
+        const snap = await (await fetch(`data/archive/${a.dataset.stamp}.json`)).json();
+        B = snap.brief; Q = snap.quotes; archiveLabel = `${a.dataset.stamp.slice(0, 10)} ${a.dataset.label}`;
+        location.hash = "home"; tab = "home"; render();
+      } catch { alert("불러오지 못했어요."); }
+    }
+  });
+  // 환율 차트: 손가락/마우스 위치의 날짜·값 표시
+  $("#view").addEventListener("pointermove", e => {
+    const ch = e.target.closest(".chart"); if (!ch) return;
+    const q = chartData[ch.dataset.key]; if (!q) return;
+    const svg = ch.querySelector("svg"), rect = svg.getBoundingClientRect();
+    const n = q.spark.length, i = Math.max(0, Math.min(n - 1, Math.round((e.clientX - rect.left) / rect.width * (n - 1))));
+    const x = i / (n - 1) * 300, line = svg.querySelector(".cx");
+    line.setAttribute("x1", x); line.setAttribute("x2", x); line.setAttribute("opacity", ".35");
+    const tip = ch.querySelector(".tip");
+    tip.style.display = "block"; tip.style.left = (i / (n - 1) * 100) + "%";
+    tip.textContent = `${(q.dates || [])[i] || ""} ${fmt(q.spark[i])}`;
+  });
+  $("#view").addEventListener("pointerleave", () => {
+    document.querySelectorAll(".chart .tip").forEach(t => t.style.display = "none");
+    document.querySelectorAll(".chart .cx").forEach(l => l.setAttribute("opacity", "0"));
+  }, true);
+
+  // ───────── 불러오기 / 자동 갱신 ─────────
+  async function getJSON(p) {
+    const r = await fetch(`${p}?t=${Date.now()}`, {cache: "no-store"});
+    if (!r.ok) throw new Error(p);
+    return r.json();
+  }
+  async function load(force) {
+    if (STANDALONE) { render(); return; }
+    if (archiveLabel && !force) return;
+    const [b, q] = await Promise.allSettled([getJSON("data/brief.json"), getJSON("data/quotes.json")]);
+    if (b.status === "fulfilled") B = b.value;
+    if (q.status === "fulfilled") Q = q.value;
+    archiveLabel = null;
+    render();
+  }
+  async function loadArchiveList() {
+    try { ARC = await getJSON("data/archive/index.json"); } catch { ARC = []; }
+    if (tab === "archive") render();
+  }
+
+  load();
+  // 화면을 보고 있는 동안 5분마다 최신 시세 반영
+  setInterval(() => { if (!document.hidden) load(); }, 5 * 60 * 1000);
+  setInterval(renderStamp, 60 * 1000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+})();
+</script>
+</body>
+</html>

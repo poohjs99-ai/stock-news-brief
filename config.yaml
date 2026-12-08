@@ -4,7 +4,7 @@
 # ─────────────────────────────────────────────
 
 # GitHub Pages 주소 (카톡 메시지의 "대시보드 보기" 버튼이 여는 곳)
-dashboard_url: "https://poohjs99-ai.github.io/stock-news-brief/"
+dashboard_url: "https://YOUR_GITHUB_ID.github.io/stock-news-brief/"
 
 # 관심 종목이 이 비율(%) 이상 오르거나 내리면 "급등락"으로 보고 원인을 분석합니다.
 mover_threshold_pct: 3.0
